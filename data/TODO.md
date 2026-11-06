@@ -14,6 +14,8 @@ Each program page (`welcome.kaznu.kz/{en,ru,kz}/education_programs/bachelor/spec
 2. **Grant (state-funded) passing scores and thresholds, by year.** Only the paid score is shown. Add a separate `admission` rule with `"track": "grant"`.
 3. **Confirm what the published "Passing score (paid education)" means.** The pages are titled "Admissions 2026", but they don't say whether the number is a UNT total (out of 140) or for which year. The data currently records it as `UNT`, `paid`, `2026`, with this caveat in `notes`. If it's wrong, fix all 20 files.
 
+4a. **Check the UNT subject vocabulary** in `src/features/majors/subjects.ts` against the official list on testcenter.kz. The codes and names there are a working vocabulary for the questionnaire, not a verified official list. In particular, check whether language and literature count as one profile subject or two.
+
 ## Also missing for every program
 4. Language(s) of instruction (`instructionLanguages`). The admissions page only says, in general, that teaching is in Kazakh and Russian, and that many programs are also taught in English.
 5. Duration and credits. The general admissions page says "BSc / BA (bachelor) – 4 academic years", but that's not stated per program, and Medicine is likely different, so it's left empty everywhere.

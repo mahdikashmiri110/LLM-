@@ -27,6 +27,15 @@ function split(text: string, chunkSize: number, separators: string[]): string[] 
     .flatMap((part) => split(part, chunkSize, rest));
 }
 
+// The last `overlap` characters of `text`, starting at a word boundary so the
+// next chunk doesn't begin with half a word ("…тов." instead of "…ответов.").
+function overlapTail(text: string, overlap: number): string {
+  const tail = text.slice(-overlap);
+  if (tail.length === text.length) return tail; // whole text fits: nothing was cut
+  const firstSpace = tail.search(/\s/);
+  return firstSpace === -1 ? tail : tail.slice(firstSpace + 1);
+}
+
 /**
  * Splits text into overlapping chunks of at most `chunkSize` characters,
  * preferring natural boundaries. Each chunk after the first starts with up to
@@ -51,7 +60,7 @@ export function chunkText(text: string, options: ChunkOptions = {}): string[] {
   for (const piece of pieces) {
     if (hasNewText && current.length + piece.length > chunkSize) {
       chunks.push(current.trim());
-      current = overlap > 0 ? current.slice(-overlap) : "";
+      current = overlap > 0 ? overlapTail(current, overlap) : "";
       hasNewText = false;
     }
     current += piece;

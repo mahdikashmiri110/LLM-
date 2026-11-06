@@ -18,9 +18,10 @@
     "rag:ingest": "tsx --env-file=.env src/features/rag/scripts/ingest.ts",
     "rag:query": "tsx --env-file=.env src/features/rag/scripts/query.ts",
     "rag:eval": "tsx --env-file=.env src/features/rag/scripts/eval.ts",
-    "majors:validate": "tsx src/features/majors/scripts/validate.ts",
-    "majors:report": "tsx src/features/majors/scripts/report.ts",
-    "majors:collect:kaznu": "node data/sources/kaznu/collect.mjs"
+    "majors:validate": "tsx --env-file=.env src/features/majors/scripts/validate.ts",
+    "majors:report": "tsx --env-file=.env src/features/majors/scripts/report.ts",
+    "majors:collect:kaznu": "node data/sources/kaznu/collect.mjs",
+    "majors:ingest": "tsx --env-file=.env src/features/majors/scripts/ingest.ts"
   },
   "dependencies": {
     "@ai-sdk/groq": "^4.0.63",
