@@ -21,7 +21,8 @@
     "majors:validate": "tsx --env-file=.env src/features/majors/scripts/validate.ts",
     "majors:report": "tsx --env-file=.env src/features/majors/scripts/report.ts",
     "majors:collect:kaznu": "node data/sources/kaznu/collect.mjs",
-    "majors:ingest": "tsx --env-file=.env src/features/majors/scripts/ingest.ts"
+    "majors:ingest": "tsx --env-file=.env src/features/majors/scripts/ingest.ts",
+    "majors:eval": "tsx --env-file=.env src/features/majors/scripts/eval.ts"
   },
   "dependencies": {
     "@ai-sdk/groq": "^4.0.63",

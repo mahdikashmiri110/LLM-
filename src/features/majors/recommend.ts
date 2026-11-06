@@ -12,15 +12,19 @@ import type { LocalizedText } from "./db/schema";
 // ---------------------------------------------------------------------------
 // Tuning knobs. Set with `npm run majors:eval` on the tune split only.
 
+// Values chosen by `npm run majors:eval -- --tune` on 2026-11-07 (tune split,
+// 25 synthetic cases); see plan.md for the test-split results.
+
 // A program counts as supported by evidence only if its best chunk's cosine
 // similarity to some part of the request reaches this. Below it, nothing is
 // recommended ("no evidence") instead of returning the least-bad guess.
-export const MIN_EVIDENCE_COSINE = Number(process.env.MAJORS_MIN_EVIDENCE ?? 0.8);
+export const MIN_EVIDENCE_COSINE = Number(process.env.MAJORS_MIN_EVIDENCE ?? 0.78);
 // How much each part of the request counts when ranking programs.
 export const QUERY_WEIGHTS = { question: 1, interests: 1, goals: 0.8, strengths: 0.6 } as const;
-// Drop recommendations scoring more than this below the best one, so a clear
-// single match isn't padded with weak fillers. Infinity = off (tuned in eval).
-export const RELATIVE_MARGIN = Number(process.env.MAJORS_RELATIVE_MARGIN ?? Infinity);
+// Recommendations scoring more than this below the best one are still shown
+// (up to 3), but marked as a "weaker" match, so a clear single match isn't
+// presented on equal footing with fillers.
+export const RELATIVE_MARGIN = Number(process.env.MAJORS_RELATIVE_MARGIN ?? 0.02);
 const TOP_N = 3;
 // Sections that describe admission rules, not what a program is about.
 const TOPIC_ONLY_EXCLUDE = ["requirements"];
@@ -47,6 +51,9 @@ export type ProgramResult = {
   faculty: string | null;
   isDemo: boolean;
   matchScore: number; // 0..~1.5, for ordering — not a probability
+  // "strong" = within RELATIVE_MARGIN of the best match; "weaker" = shown as an
+  // alternative. Always "strong" for the first recommendation.
+  strength: "strong" | "weaker";
   eligibility: { status: EligibilityStatus; reasons: string[] };
   reason: string; // why it fits, with [n] citations
   citations: number[];
@@ -145,8 +152,8 @@ export async function recommend(input: RecommendRequest, opts: RecommendOptions 
   }
 
   const margin = opts.relativeMargin ?? RELATIVE_MARGIN;
-  const openAll = supported.filter((r) => byId.get(r.programId)!.status !== "ineligible");
-  const open = openAll.filter((r) => r.score >= (openAll[0]?.score ?? 0) - margin).slice(0, TOP_N);
+  const open = supported.filter((r) => byId.get(r.programId)!.status !== "ineligible").slice(0, TOP_N);
+  const strongCutoff = (open[0]?.score ?? 0) - margin;
   const cutoff = open.at(-1)?.score ?? -Infinity;
   const closed = supported
     .filter((r) => byId.get(r.programId)!.status === "ineligible" && (open.length < TOP_N || r.score >= cutoff - 0.02))
@@ -183,6 +190,7 @@ export async function recommend(input: RecommendRequest, opts: RecommendOptions 
       faculty: e.faculty ? localized(e.faculty, language) : null,
       isDemo: e.isDemo,
       matchScore: Number(r.score.toFixed(3)),
+      strength: r.score >= strongCutoff ? "strong" : "weaker",
       eligibility: { status: e.status, reasons: e.reasons.map((x) => describeReason(x, language, profile.exam.name)) },
       reason: evidenceReason(sources, citations),
       citations,

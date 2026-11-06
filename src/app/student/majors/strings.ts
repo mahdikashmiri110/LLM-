@@ -52,6 +52,7 @@ export const STRINGS = {
   unknown: { en: "Check requirements", ru: "Проверьте требования", kk: "Талаптарды тексеріңіз" },
   ineligible: { en: "Not eligible", ru: "Нельзя поступить", kk: "Түсуге болмайды" },
   faculty: { en: "Faculty", ru: "Факультет", kk: "Факультет" },
+  weaker: { en: "Weaker match", ru: "Менее подходящий вариант", kk: "Әлсіздеу сәйкестік" },
   quotedNote: {
     en: "Reasons are quoted directly from the program descriptions.",
     ru: "Причины процитированы прямо из описаний программ.",

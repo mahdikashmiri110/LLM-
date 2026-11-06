@@ -7,7 +7,9 @@ import { FULL_TEXT_CONFIG, type Language } from "./config";
 import { detectLanguage } from "./language";
 
 // Tuned with `npm run majors:eval` on the *tune* split only (see eval/).
-export const MAJORS_KEYWORD_WEIGHT = Number(process.env.MAJORS_KEYWORD_WEIGHT ?? 0.5);
+// 0.1 (not the RAG module's 0.5): multilingual-e5 similarities sit in a narrow
+// band, so a larger keyword bonus overrides meaning (measured in majors:eval).
+export const MAJORS_KEYWORD_WEIGHT = Number(process.env.MAJORS_KEYWORD_WEIGHT ?? 0.1);
 const CANDIDATES_PER_LIST = 80; // per query, from each of the vector and keyword lists
 
 export type ChunkHit = {

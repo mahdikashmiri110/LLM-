@@ -250,6 +250,9 @@ function ProgramCard({ program: p, rank, lang }: { program: ProgramResult; rank?
         {p.code && <span className="text-xs text-neutral-500">{p.code}</span>}
         <span className={`rounded px-2 py-0.5 text-xs font-medium ${STATUS_STYLE[p.eligibility.status]}`}>{s(p.eligibility.status, lang)}</span>
         {p.isDemo && <span className="rounded bg-purple-100 px-2 py-0.5 text-xs font-medium text-purple-800">{s("demo", lang)}</span>}
+        {rank && p.strength === "weaker" && (
+          <span className="rounded bg-neutral-100 px-2 py-0.5 text-xs font-medium text-neutral-600">{s("weaker", lang)}</span>
+        )}
       </div>
       {p.faculty && (
         <p className="text-xs text-neutral-500">

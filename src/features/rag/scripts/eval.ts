@@ -1,5 +1,6 @@
 // Usage: npm run rag:eval              vector vs hybrid, with the current RAG_EMBEDDER
 //        npm run rag:eval -- --rerank  also each of those + the cross-encoder reranker
+//        npm run rag:eval -- --suite=majors   the major recommender's eval (src/features/majors)
 //
 // Ingests the labelled benchmark in src/features/rag/eval under sourceType
 // "eval" (kept apart from real documents by the filter below), then measures
@@ -49,6 +50,11 @@ function summarize(label: string, results: Ranked[]) {
 }
 
 async function main() {
+  // `npm run rag:eval -- --suite=majors` runs the major recommender's eval instead.
+  if (process.argv.includes("--suite=majors")) {
+    await (await import("../../majors/scripts/eval")).runMajorsEval();
+    return;
+  }
   const model = await getEmbedder().identify();
   console.log(`Embedder: ${model}`);
 
