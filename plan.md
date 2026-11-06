@@ -36,7 +36,7 @@ Every folder below has its own `plan.md` scoped to *only* that folder — read t
 | `src/app/admin/` | Admin-only routes |
 | `src/app/teacher/` | Teacher-only routes |
 | `src/app/student/` | Student-only routes |
-| `src/app/login/` | Login (no sign-up — accounts are admin-provisioned) |
+| `src/app/login/` | Login. Students self-register at `src/app/signup/`; teachers are admin-provisioned |
 | `src/features/auth/` | Password hashing, sessions, role guards, admin bootstrap |
 | `src/features/users/` | Admin's create/remove teacher & student accounts |
 | `src/features/projects/` | Project CRUD business logic |

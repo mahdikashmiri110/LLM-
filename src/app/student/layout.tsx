@@ -23,6 +23,7 @@ export default async function StudentLayout({ children }: { children: ReactNode 
         <nav className="flex gap-4 text-sm font-medium text-neutral-700">
           <Link href="/student">Browse Projects</Link>
           <Link href="/student/submissions">My Results</Link>
+          <Link href="/student/majors">Find a Major</Link>
         </nav>
         <form action={logoutAction}>
           <SubmitButton pendingText="Signing out…" className="text-sm text-neutral-500 hover:text-neutral-900 disabled:opacity-50">

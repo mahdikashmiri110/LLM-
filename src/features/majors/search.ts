@@ -1,4 +1,4 @@
-import { and, asc, cosineDistance, desc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, cosineDistance, desc, eq, inArray, notInArray, sql } from "drizzle-orm";
 import { getRagDb } from "@/features/rag/db";
 import { getEmbedder } from "@/features/rag/embedder";
 import { fuseScores } from "@/features/rag/retrieve";
@@ -34,7 +34,16 @@ export async function searchChunks(
   queryVector: number[],
   queryText: string,
   programIds: number[],
-  opts: { embeddingModel: string; keywordWeight?: number; language?: Language | null; limit?: number }
+  opts: {
+    embeddingModel: string;
+    keywordWeight?: number;
+    language?: Language | null;
+    limit?: number;
+    // e.g. ["requirements"]: generated admission text is near-identical across
+    // programs, so it says nothing about *topic* and only adds noise when
+    // matching interests (it is still searched for explicit questions).
+    excludeSections?: string[];
+  }
 ): Promise<ChunkHit[]> {
   if (programIds.length === 0) return [];
   const db = getRagDb();
@@ -56,7 +65,11 @@ export async function searchChunks(
     distance: sql<number>`${distance}`,
     keyword,
   };
-  const scope = and(inArray(programChunks.programId, programIds), eq(programChunks.embeddingModel, opts.embeddingModel));
+  const scope = and(
+    inArray(programChunks.programId, programIds),
+    eq(programChunks.embeddingModel, opts.embeddingModel),
+    opts.excludeSections?.length ? notInArray(programChunks.section, opts.excludeSections) : undefined
+  );
 
   const [vectorRows, keywordRows] = await Promise.all([
     db.select(columns).from(programChunks).where(scope).orderBy(asc(distance)).limit(limit),

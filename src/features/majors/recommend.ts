@@ -22,6 +22,8 @@ export const QUERY_WEIGHTS = { question: 1, interests: 1, goals: 0.8, strengths:
 // single match isn't padded with weak fillers. Infinity = off (tuned in eval).
 export const RELATIVE_MARGIN = Number(process.env.MAJORS_RELATIVE_MARGIN ?? Infinity);
 const TOP_N = 3;
+// Sections that describe admission rules, not what a program is about.
+const TOPIC_ONLY_EXCLUDE = ["requirements"];
 const MAX_WHY_NOT = 2;
 const EVIDENCE_PER_PROGRAM = 2;
 
@@ -96,7 +98,8 @@ export async function recommend(input: RecommendRequest, opts: RecommendOptions 
       { kind: "goals", text: profile.goals },
       { kind: "strengths", text: profile.strengths },
     ] as Query[]
-  ).filter((q) => q.text.length >= 3);
+  // Needs at least a couple of real letters — "????" or "123" is not something to match on.
+  ).filter((q) => (q.text.match(/\p{L}/gu)?.length ?? 0) >= 3);
 
   const language = pickLanguage(profile, queries);
   const base = { language, university: UNIVERSITY.name, recommendations: [], whyNot: [], answer: null, sources: [], explainedBy: "evidence" as const };
@@ -119,7 +122,13 @@ export async function recommend(input: RecommendRequest, opts: RecommendOptions 
   const { vectors, model } = await embedQueries([...queries.map((q) => q.text), combined]);
   const combinedVector = vectors.pop()!;
   const hitsPerQuery = await Promise.all(
-    queries.map((q, i) => searchChunks(vectors[i], q.text, allIds, { embeddingModel: model, keywordWeight: opts.keywordWeight }))
+    queries.map((q, i) =>
+      searchChunks(vectors[i], q.text, allIds, {
+        embeddingModel: model,
+        keywordWeight: opts.keywordWeight,
+        excludeSections: q.kind === "question" ? [] : TOPIC_ONLY_EXCLUDE,
+      })
+    )
   );
 
   // 3. Rank programs: weighted average over request parts of the program's best chunk score.
@@ -157,6 +166,8 @@ export async function recommend(input: RecommendRequest, opts: RecommendOptions 
       embeddingModel: model,
       keywordWeight: opts.keywordWeight,
       limit: 20,
+      // Requirements text is evidence only when the student asked a question.
+      excludeSections: question ? [] : TOPIC_ONLY_EXCLUDE,
     });
     const preferred = hits.filter((h) => h.language === language);
     const chosen = (preferred.length ? preferred : hits).slice(0, EVIDENCE_PER_PROGRAM);

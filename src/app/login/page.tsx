@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import Link from "next/link";
 import { SubmitButton } from "@/components/submit-button";
 import { loginAction } from "./actions";
 
@@ -22,16 +23,27 @@ async function LoginError({
   );
 }
 
+async function LoginSuccess({ searchParams }: { searchParams: Promise<{ success?: string }> }) {
+  const { success } = await searchParams;
+  if (success !== "registered") return null;
+  return (
+    <p role="status" className="rounded-md bg-green-50 px-3 py-2 text-sm text-green-700">
+      Account created. Sign in with your email and password.
+    </p>
+  );
+}
+
 export default function LoginPage({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string }>;
+  searchParams: Promise<{ error?: string; success?: string }>;
 }) {
   return (
     <main className="mx-auto flex min-h-screen max-w-sm flex-col justify-center gap-6 px-4">
       <h1 className="text-2xl font-semibold text-neutral-900">Sign in</h1>
 
       <Suspense fallback={null}>
+        <LoginSuccess searchParams={searchParams} />
         <LoginError searchParams={searchParams} />
       </Suspense>
 
@@ -63,6 +75,13 @@ export default function LoginPage({
           Sign in
         </SubmitButton>
       </form>
+
+      <p className="text-sm text-neutral-600">
+        New student?{" "}
+        <Link href="/signup" className="text-blue-600 hover:underline">
+          Create an account
+        </Link>
+      </p>
     </main>
   );
 }

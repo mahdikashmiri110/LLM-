@@ -1,7 +1,7 @@
 # src/app/login/ — Plan
 
 ## Scope
-Authentication only — the login page (URL `/login`) and a logout action. **No sign-up/registration page**: the admin account is seeded from `.env` and teacher/student accounts are created by the admin (see `src/app/admin/plan.md`), so there is nowhere for a visitor to self-register.
+Authentication only — the login page (URL `/login`) and a logout action. Students can self-register at `/signup` (`src/app/signup`, added with the major recommender): it always creates a **student** account (the role is fixed in the action, never read from the form), then sends them to `/login?success=registered`. The admin is still only seeded from `.env`, and teachers are still created by the admin.
 
 This was originally planned as a route-group folder `(auth)`. Corrected to a plain `login` folder: Next.js route groups (parens) don't contribute a URL segment, but this folder's own plan always specified literal redirect targets `/admin`, `/teacher`, `/student` — a plain folder is what actually produces `/login` as a real path, and there was no shared-layout-without-shared-prefix need that would have justified the route-group form here.
 

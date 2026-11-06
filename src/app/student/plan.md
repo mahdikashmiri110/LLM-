@@ -4,7 +4,7 @@
 Student-only routes/pages only (URL prefix `/student`). No business logic here — that lives in `src/features/*`.
 
 ## Who gets here
-`users.position === 'student'`. Student accounts are created by the admin (see `src/app/admin/plan.md`) — there is no self-registration.
+`users.position === 'student'`. Student accounts are created by the admin (see `src/app/admin/plan.md`) or by the student at `/signup`. `/student/majors` is the major recommender (`src/features/majors`; API `POST /api/majors/recommend`).
 
 ## What lives here
 - **Browse projects** — list published projects (`projects.publishDate` set/passed), filterable by `field` and sortable by `deadline`. Backed by `src/features/projects`.
