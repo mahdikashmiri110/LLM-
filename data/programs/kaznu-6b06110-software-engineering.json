@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06110-software-engineering",
+  "university": "kaznu",
+  "code": "6B06110",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Software Engineering",
+    "ru": "Программная инженерия",
+    "kk": "Бағдарламалық инженерия"
+  },
+  "faculty": {
+    "slug": "kaznu-information-technology-and-artificial-intelligence",
+    "name": {
+      "en": "Information Technology and Artificial Intelligence",
+      "ru": "Информационных технологий и искусственного интеллекта",
+      "kk": "Ақпараттық технологиялар және жасанды интеллект"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2636",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2636",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2636",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Is to train competitive professionals with strong theoretical knowledge and practical skills in designing, developing, testing, and maintaining modern software, in line with the demands of the digital economy, science, and technological advancement.",
+      "ru": "Подготовка конкурентоспособных специалистов с глубокими теоретическими знаниями и практическими навыками в области проектирования, разработки, тестирования и сопровождения современного программного обеспечения в условиях развития цифровой экономики, науки и технологий.",
+      "kk": "Цифрлық экономиканың, ғылым мен технологияның даму талаптарына сәйкес келетін, заманауи бағдарламалық қамтамасыз етуді. жобалау, әзірлеу, тестілеу және сүйемелдеу салаларында терең теориялық білім мен практикалық дағдылары бар бәсекеге қабілетті мамандарды даярлау."
+    },
+    "outcomes": {
+      "en": "1.Applies fundamental knowledge of mathematical analysis, linear algebra, discrete mathematics, probability theory, and graph theory for mathematical modeling, analysis, and solving applied and engineering problems in the field of information technology.\n2.Develops and analyzes algorithms of varying complexity, uses efficient data structures, including spatial ones, considering time and memory optimization, and applies them in software projects.\n3.Demonstrates confident proficiency in modern programming paradigms, including object-oriented, asynchronous, and reactive programming, using current languages and development technologies.\n4.Carries out the full software development lifecycle, including architecture design, coding, testing, debugging, and maintenance of software products, following \"Clean Code\" principles, CI/CD practices, containerization, and performance profiling.\n5.Applies key principles and methods of software security, including vulnerability detection and prevention, data protection, and secure interaction with external systems.\n6.Uses team development tools, API design, version control systems, productivity tools, and workflow automation for effective implementation of individual and group projects.\n7.Designs and implements applied, web, and mobile software solutions using databases, cloud platforms, frameworks, and modern architectural approaches, ensuring functionality, reliability, and scalability.\n8.Performs data collection, preprocessing, analysis, and visualization using modern tools, libraries, and platforms, applying statistical and graphical methods to make informed decisions.\n9.Applies methods of machine learning, geostatistics, and probability theory to build models, make predictions, and identify patterns in structured and unstructured data.\n10.Develops software solutions in the field of geographic information systems, including programming for geodata processing, spatial algorithms, satellite image analysis, and evaluating the efficiency of urban infrastructure and transport.\n11.Applies signal processing techniques, including Fourier transform and spectral analysis, to interpret and process time and frequency characteristics of digital data.\n12.Uses knowledge in economics, financial engineering, cryptocurrencies, and blockchain analytics to analyze financial data, build risk assessment models, detect fraud, and make decisions in fintech.\n13.Participates in IT project management, demonstrating skills in planning, requirements analysis, risk assessment, resource allocation, and team interaction using modern systems analysis and project management approaches.\n14.Demonstrates the ability for independent research and project activity by integrating acquired knowledge and skills while completing a Capstone project aimed at solving real practical or scientific problems.\n15.Demonstrates a holistic understanding of the philosophical, cultural, legal, environmental, and social foundations of modern society, including the ideas of Al-Farabi and Abai, principles of sustainable development, inclusion, anti-corruption culture, safety, entrepreneurship, financial literacy, and scientific methods, with the aim of fostering civic responsibility and personal development.",
+      "ru": "1.Применяет фундаментальные знания математического анализа, линейной алгебры, дискретной математики, теории вероятностей и графов для математического моделирования, анализа и решения прикладных и инженерных задач в области информационных технологий.\n2.Разрабатывает и анализирует алгоритмы различной сложности, использует эффективные структуры данных, включая пространственные, с учетом оптимальности по времени и памяти, а также применяет их в программных проектах.\n3.Демонстрирует уверенное владение современными парадигмами программирования, включая объектно-ориентированное, асинхронное и реактивное программирование, с использованием актуальных языков и технологий разработки.\n4.Осуществляет полный цикл разработки программного обеспечения, включая проектирование архитектуры, написание кода, тестирование, отладку и сопровождение программных продуктов с соблюдением принципов \"Clean code\", использования CI/CD-практик, контейнеризации и профилирования производительности.\n5.Применяет ключевые принципы и методы обеспечения безопасности программных систем, включая выявление и предотвращение уязвимостей, защиту данных и безопасность взаимодействия с внешними системами.\n6.Использует инструменты командной разработки, API-дизайн, системы контроля версий, средства повышения продуктивности и автоматизации рабочих процессов для эффективной реализации индивидуальных и групповых проектов.\n7.Разрабатывает и внедряет прикладные, веб- и мобильные программные решения с использованием баз данных, облачных платформ, фреймворков и современных архитектурных подходов, обеспечивая функциональность, надёжность и масштабируемость.\n8.Выполняет сбор, предварительную обработку, анализ и визуализацию данных с использованием современных инструментов, библиотек и платформ, применяя статистические и графические методы для принятия обоснованных решений.\n9.Применяет методы машинного обучения, геостатистики и теории вероятностей для построения моделей, прогнозирования и выявления закономерностей в структурированных и неструктурированных данных.\n10.Разрабатывает программные решения в области геоинформационных систем, включая программирование для работы с геоданными, пространственные алгоритмы и обработку спутниковых изображений, а также анализ эффективности городской инфраструктуры и транспорта.\n11.Применяет методы обработки сигналов, включая преобразование Фурье и спектральный анализ, для анализа, интерпретации и обработки временных и частотных характеристик цифровых данных.\n12.Использует знания в области экономики, финансового инжиниринга, криптовалют и блокчейн-аналитики для анализа финансовых данных, построения моделей оценки рисков, обнаружения мошенничества и принятия решений в сфере финтеха.\n13.Участвует в управлении ИТ-проектами, демонстрируя навыки планирования, анализа требований, оценки рисков, распределения ресурсов и взаимодействия в команде с применением современных подходов к системному анализу и менеджменту проектов.\n14.Демонстрирует способность к самостоятельной исследовательской и проектной деятельности, интегрируя знания и навыки, полученные в ходе обучения, при выполнении итогового (Capstone) проекта, направленного на решение реальных практических или научных задач.\n15.Демонстрирует целостное понимание философских, культурных, правовых, экологических и социальных основ современного общества, включая идеи Аль-Фараби и Абая, принципы устойчивого развития, инклюзии, антикоррупционной культуры, основ безопасности, предпринимательства, финансовой грамотности и научных методов, с целью формирования гражданской ответственности и личностного развития.",
+      "kk": "1.Ақпараттық технологиялар саласындағы қолданбалы және инженерлік есептерді шешу үшін математикалық талдау, сызықтық алгебра, дискретті математика, ықтималдықтар және мен графтар теориясының фундаметенталды білімін қолданады.\n2.Әртүрлі күрделілік деңгейіндегі алгоритмдерді әзірлейді және талдайды, уақыт пен жад бойынша тиімділікті ескере отырып, кеңістіктік құрылымдарды қоса алғанда, тиімді деректер құрылымдарын қолданады, сондай-ақ оларды бағдарламалық және зерттеу жобаларында пайдаланады.\n3.Жаңа бағдарламау тілдері мен әзірлеу технологияларын пайдалана отырып, объектіге бағытталған, асинхронды және реактивті бағдарламалауды қоса алғанда, заманауи бағдарламалау парадигмаларының сенімді қолдана алатынын көрсетеді.\n4.Бағдарламалық қамтамасыз етуді әзірлеудің толық циклін жүзеге асырады, оның ішінде архитектуралық дизайн, код жазу, тестілеу, жөндеу және бағдарламалық өнімдерді «Clean code» қағидаттарына сәйкес жөндеу, CI/CD тәжірибесін пайдалану, контейнерлеу және өнімділік профилін жасау.\n5.Бағдарламалық жүйелердің қауіпсіздігін қамтамасыз ету үшін, соның ішінде осалдықтарды анықтау және алдын алу, деректерді қорғау және сыртқы жүйелермен қауіпсіз өзара әрекеттесулерді қамтамасыз ету үшін негізгі принциптер мен әдістерді қолданады.\n6.Жеке және топтық жобаларды тиімді жүзеге асыру үшін топтық әзірлеу құралдарын, API дизайнын, нұсқаларды басқару жүйелерін, өнімділік құралдарын және жұмыс процесін автоматтандыруды пайдаланады.\n7.Дерекқорларды, бұлттық платформаларды, фреймворктарды және заманауи архитектуралық тәсілдерді қолдану арқылы қолданбалы, веб және мобильді бағдарламалық қамтамасыз ету шешімдерін функционалдылықты, сенімділікті және ауқымдылықты қамтамасыз ете отырып әзірлейді.\n8.Саналы шешімдер қабылдау үшін статистикалық және графикалық әдістерді қолдана отырып, заманауи құралдарды, кітапханаларды және платформаларды пайдалана отырып, деректерді жинауды, алдын ала өңдеуді, талдауды және визуализацияны жүзеге асырады.\n9.Модельдер құру, болжамдар жасау және құрылымдық және құрылымдалмаған деректердегі үлгілерді табу үшін машиналық оқытуды, геостатистиканы және ықтималдық теориясын қолданады.\n10.Геоақпараттық жүйелер саласындағы бағдарламалық шешімдерді әзірлейді, оның ішінде геодеректермен жұмыс істеуге арналған бағдарламалау, кеңістіктік алгоритмдер және спутниктік суреттерді өңдеу, сондай-ақ қалалық инфрақұрылым мен көлік қызметінің тиімділігін талдау.\n11.Фурье түрлендіруі мен спектрлік талдауды қолдана отырып, цифрлық сигналдарды өңдеу мен талдау жүргізеді.\n12.Қаржылық деректерді талдау, тәуекелдерді бағалау үлгілерін құру, алаяқтықты анықтау және финтех секторында шешім қабылдау үшін экономика, қаржы инженериясы, криптовалют және блокчейн аналитикасы туралы білімдерін пайдаланады.\n13.АТ жобаларын басқаруға қатысады, жоспарлау, талаптарды талдау, тәуекелдерді бағалау, ресурстарды бөлу және жүйелік талдау мен жобаларды басқарудың заманауи тәсілдерін қолдана отырып, топтық жұмыс жасау дағдыларын көрсетеді.\n14.Нақты практикалық немесе ғылыми мәселелерді шешуге бағытталған қорытынды (Capstone) жобасын аяқтай отырып, оқу барысында алған білімдері мен дағдыларын біріктіре отырып, ғылыми-зерттеу және жобалық жұмыстарды өз бетінше жүргізу қабілетін көрсетеді.\n15.Қазіргі қоғамның философиялық, мәдени, құқықтық, экологиялық және әлеуметтік негіздерін, оның ішінде әл-Фараби мен Абайдың идеяларын, тұрақты даму, инклюзия, сыбайлас жемқорлыққа қарсы мәдениет, қауіпсіздік негіздері, кәсіпкерлік, қаржылық сауаттылық және ғылыми әдістерді қамтитын, жеке тұлғаның жауапкершілігін дамыту және дамыту мақсатында біртұтас түсінігін көрсетеді."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2636",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

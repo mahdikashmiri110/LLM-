@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Raw HTML cached by data collectors (re-downloadable; not source data)
+data/sources/*/raw/

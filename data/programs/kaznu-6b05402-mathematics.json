@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05402-mathematics",
+  "university": "kaznu",
+  "code": "6B05402",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Mathematics",
+    "ru": "Математика",
+    "kk": "Математика"
+  },
+  "faculty": {
+    "slug": "kaznu-mechanics-and-mathematics",
+    "name": {
+      "en": "Mechanics and Mathematics",
+      "ru": "Механико-математический",
+      "kk": "Механика-математика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1681",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1681",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1681",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "High-quality training of specialists for educational centers and research institutions, capable of solving theoretical and practical problems of mathematics, adhering to the presented quantitative, spatial or multiple conditions, based on continuous mathematical thought, analysis and logical inference using, if necessary, modern information technologies.",
+      "ru": "Качественная подготовка специалистов для образовательных центров и научно-исследовательских учреждений, способных решать теоретические и практические задачи математики, придерживаясь представленных количественных, пространственных либо множественных условий, на основе непрерывной математической мысли, анализа и логического вывода с применением, при необходимости, современных информационных технологий.",
+      "kk": "Білім беру орталықтары мен ғылыми-зерттеу мекемелер үшін сапалы мамандарды дайындау, сондай-ақ, үздіксіз математикалық ойлау, талдау және логикалық қорытынды негізінде, қажет болған жағдайда заманауи ақпараттық технологияларды қолданып берілген сандық, кеңістіктік немесе жиындық шарттарын ұстана отырып, математиканың теориялық және практикалық мәселелерін шешуге қабілетті маман тұлғасын қалыптастыруға бағытталған."
+    },
+    "outcomes": {
+      "en": "1.To evaluate the phenomena and processes of the social and spiritual life of society, the socio-ecological problems of our time based on a philosophical understanding of the development of nature and society.\n2.To evaluate socio-cultural projects and draw historical analogies, analysis of the socio-economic context, using various methods of analysis and structuring of information.\n3.Formulate clear definitions of mathematical objects, their properties, and the following logical statements, adhering to the presented quantitative, spatial or multiple conditions, based on continuous mathematical thought, analysis and logical inference.\n4.Use the algorithm of mathematical methods, revealing the laws of the process of constructing a theory, applying them in the proofs of statements, theorems, formulas and solving practical problems.\n5.Compose mathematical models based on the choice of a convenient, optimal method (analytical, numerical, experimental) for solving a theoretical or practical problem, using the appropriate theory of the field of mathematics.\n6.Use modern programming methods and opportunities of information technologies and artificial intelligence in solving and analyzing mathematical problems for optimization of computational processes.\n7.To construct new approaches and directions in solving problems based on theoretical and practical knowledge and be capable of self-education and self-development.\n8.To summarize the results of research and analytical work in the relevant fields of science in the form of participation in research proPrepare analytical reviews, collect, objects and phenomena based on general scientific and specialized methods, systematizing information on modern scientific publications and related literature in the subject area.jects and speeches at conferences.\n9.Prepare analytical reviews, collect, objects and phenomena based on general scientific and specialized methods, systematizing information on modern scientific publications and related literature in the subject area.",
+      "ru": "1.Оценивать явления и процессы социальной и духовной жизни общества, прослеживая социально-экологические проблемы современности на основе философского понимания развития природы и общества.\n2.Давать оценку социально-культурным проектам, делая исторические аналогии, анализ социально-экономического контекста, используя различные методы анализа и структурирования информации\n3.Формулировать четкие определения математических объектов, их свойств и следующих логических утверждений, придерживаясь представленных количественных, пространственных либо множественных условий, на основе непрерывной математической мысли, анализа и логического вывода.\n4.Использовать алгоритм математических методов, выявляя закономерности процесса построения теории, применяя их в доказательствах утверждений, теорем, формул и решении практических задач.\n5.Составлять математические модели, основываясь на выборе удобного, оптимального метода (аналитический, численный, экспериментальный) решения теоретической либо практической проблемы, применяя соответствующую теорию области математики\n6.Использовать современные методы программирования и возможности информационных технологий и искусственного интеллекта в решении и анализе математических задач для оптимизации вычислительных процессов.\n7.Конструировать новые подходы и направления в решении проблем на основе полученных теоретических и практических знаний и быть способным к самообразованию и саморазвитию.\n8.Обобщать результаты научно-исследовательской и аналитической работы в соответствующих областях науки в виде участия в научно-исследовательских проектах и выступлениях на конференциях.\n9.Готовить аналитические обзоры, сбор и классификацию объектов, явлений на основе общенаучных и специализированных методов, систематизируя сведения по современным научным публикациям и соответсвующей литературе в предметной области.",
+      "kk": "1.Қоғамның әлеуметтік және рухани өміріндегі құбылыстар мен процестерді, біздің заманымыздың әлеуметтік-экологиялық мәселелерін табиғат пен қоғам дамуының философиялық түсінігі негізінде бақылау арқылы бағалау\n2.Ақпаратты талдау және жинақтау әр түрлі әдістерін қолданып, әлеуметтік-мәдени жобаларды бағалау және қорытындылау, тарихи ұқсастықтарды жүргізу, әлеуметтік-экономикалық жағдайды талдау.\n3.Үздіксіз математикалық ойлау, талдау және логикалық қорытынды негізінде берілген сандық, кеңістіктік немесе жиындық шарттарын ұстана отырып, математикалық объектілердің анықтамаларын, олардың қасиеттерінің және қорытынды логикалық салдарын нақты тұжырымдау.\n4.Математикалық әдістердің алгоритмін қолдана отырып, теорияны құру процесінің заңдылықтарын ашып, оларды тұжырымдарды, теоремаларды, формулаларды дәлелдеуде және практикалық мәселелерді шешуде қолдану.\n5.Математика саласының тиісті теориясын қолдана отырып, теориялық немесе практикалық есепті шешудің оптималдық (аналитикалық, сандық, эксперименттік) әдісін таңдау негізінде математикалық модельдер құру.\n6.Есептеу процестерін оптимизациялау үшін математикалық есептерді шешуге, талдауға, анализ жасауға заманауи бағдарламалау әдістерін, ақпараттық технологиялар мен жасанды интеллектті қолдану.\n7.Теориялық және практикалық білімдер негізінде мәселелерді шешудің жаңа тәсілдері мен бағыттарын құру және өздігінен білім алуға және өзін-өзі дамытуға қабілетті болу.\n8.Ғылыми жобаларға қатысу және конференцияларда сөз сөйлеу түрінде ғылымның тиісті салаларындағы зерттеу және талдау жұмыстарының нәтижелерін қорытындылау.\n9.Заманауи ғылыми жарияланымдар мен тақырыптық әдебиеттегі ақпараттарды жүйелеу арқылы, жалпы ғылыми және мамандандырылған әдістер негізінде объектілер мен құбылыстарды жинақтау мен классификациялау арқылы аналитикалық шолулар дайындау."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 95,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 95\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1681",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b04106-finance",
+  "university": "kaznu",
+  "code": "6B04106",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Finance",
+    "ru": "Финансы",
+    "kk": "Қаржы"
+  },
+  "faculty": {
+    "slug": "kaznu-high-school-of-economics-and-business",
+    "name": {
+      "en": "High School of Economics and Business",
+      "ru": "Высшая школа экономики и бизнеса",
+      "kk": "Экономика және бизнес жоғары мектебі"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1583",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1583",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1583",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the program is to train specialists in demand in the financial market, possessing financial, accounting, analytical, economic and managerial knowledge, able to use modern technologies to solve professional problems, possessing professional competencies in the financial sector and in various sectors of the economy of Kazakhstan.",
+      "ru": "Целью программы является подготовка специалистов, востребованных на финансовом рынке, обладающих финансовыми, учетно-аналитическими, экономическими и управленческими знаниями, умеющими использовать современные технологии для решения профессиональных задач, владеющими профессиональными компетенциями в финансовой сфере и в различных секторах экономики Казахстана.",
+      "kk": "Білім беру бағдарламасының мақсаты – қаржы нарығында сұранысқа ие, қаржылық, есепке алу-талдау, экономикалық және басқарушылық білімі бар, кәсіби міндеттерді шешу үшін заманауи технологияларды қолдана алатын, қаржы саласында және Қазақстан экономикасының түрлі секторларында кәсіби құзыреттерге ие мамандарды даярлау болып табылады"
+    },
+    "outcomes": {
+      "en": "1.Apply knowledge to timely carry out financial transactions, make financial and investment decisions.\n2.To determine the content of the modern financial policy of the state, the region, as well as trends in the development of the system of financial relations in the Republic of Kazakhstan, using methods of financial risk management.\n3.Apply scientific methods and approaches to assess the efficiency and cyclicality of financial processes in various sectors of the global and national economies, based on statistical and economic analysis.\n4.Demonstration of fundamental economic knowledge in the field of organization of monetary circulation and Finance, foundations of organization and functioning of financial system of the country as a whole, its individual areas and links, as well as foundations and features of the implementation of credit relations in the domestic and international markets.\n5.Apply and analyze legislation in the field of taxes, the banking system, insurance organizations, the securities market, financial management, apply the acquired economic knowledge in financial, monetary, insurance and credit institutions.\n6.Demonstrate competent knowledge of the basic methods, methods and means of obtaining, storing, and processing financial information.\n7.Plan the activities of enterprises, analyzing the effectiveness of its financial operations and the use of financial resources.\n8.Understand the specifics of the implementation of financial relations in commercial organizations of various organizational and legal forms, having a systematic understanding of the trends in the development of state and local finance, insurance, finance of business entities.\n9.Demonstrate the ability to work in a team, possessing positive communication skills based on the principles of patriotism, citizenship, inclusion and tolerance.\n10.Practice the ability for analytical thinking, logic, analysis, as well as scientific reasoning and creative problem-solving in the field of economic science, including the systematization and synthesis of information for the implementation and management of commercial, trade, currency, transport and customs, banking, financial, and other operations.\n11.Analyze the impact of modern digital finance, FinTech, and artificial intelligence (AI) on the development of Kazakhstan&#x27;s national economy, its individual sectors, industries, and enterprises.\n12.Apply acquired theoretical knowledge and skills in the analysis, accounting, and control of companies’ financial performance, taking into account the Sustainable Development Goals (SDGs), as well as ESG principles and standards.",
+      "ru": "1.Применять знания для своевременного осуществления финансовых операций, принимать финансовые и инвестиционные решения.\n2.Определять содержание современной финансовой политики государства, региона, а также тенденции развития системы финансовых отношений в Республике Казахстан, применяя методы управления финансовыми рисками.\n3.Использовать научные методы и приемы для оценки эффективности и цикличности финансовых процессов в различных сферах мировой и национальных экономик, на основе статистического и экономического анализа.\n4.Демонстрировать фундаментальные экономические знания в области организации денежного обращения и финансов, основ организации и функционирования финансовой системы страны в целом, ее отдельных сфер и звеньев, а также основ и особенностей реализации кредитных отношений на внутреннем и международном рынках.\n5.Применять и анализировать нормы законодательства в области налогов, банковской системы, страховых организаций, рынка ценных бумаг, финансового менеджмента, применять полученные экономические знания в финансовых, валютно-финансовых, страховых и кредитных учреждениях.\n6.Демонстрировать грамотное владение основными методами, способами и средствами получения, хранения, переработки финансовой информации.\n7.Планировать деятельностью предприятий, анализируя эффективность его финансовых операций и использования финансовых средств.\n8.Понимать особенности реализации финансовых отношений в коммерческих организациях различных организационно - правовых форм, имея системное представление о тенденциях развития государственных и местных финансов, страхования, финансов субъектов хозяйствования.\n9.Демонстрировать способность работать в команде, владея позитивными коммуникативными навыками, основанными на принципах патриотизма, гражданственности, инклюзии и толерантности.\n10.Практиковать способность к аналитическому мышлению, логике, анализу к научным обоснованиям и творческому решению проблем в области экономической науки, систематизации и обобщения информации для осуществления и управления коммерческих, торговых, валютных, транспортно-таможенных, банковских, финансовых и других операций\n11.Анализировать влияние современных цифровых финансов, FinTech и AI (искусственного интеллекта) на развитие национальной экономики Казахстана, ее отдельных сфер, отраслей и предприятий.\n12.Применять полученные теоретические знания и навыки в анализе, учете и контроле результатов финансовой деятельности компаний с учетом целей устойчивого развития, принципов и стандартов ESG.",
+      "kk": "1.Қаржылық операцияларды уақтылы жүргізу, қаржылық және инвестициялық шешімдер қабылдау үшін білімдерін қолдану.\n2.Қаржылық тәуекелдерді басқару әдістерін қолдана отырып, мемлекеттің, өңірдің қазіргі заманғы қаржы саясатының мазмұнын, сондай-ақ Қазақстан Республикасындағы қаржы қатынастары жүйесінің даму үрдістерін айқындау.\n3.Әлемдік және ұлттық экономикалардың әртүрлі салаларындағы қаржы үдерістерінің тиімділігі мен циклділігін бағалау үшін статистикалық және экономикалық талдау негізінде ғылыми әдістер мен тәсілдерді қолдану.\n4.Ақша айналымы мен қаржыны ұйымдастыру саласындағы іргелі экономикалық білімдерді, тұтастай алғанда елдің қаржы жүйесін ұйымдастыру және жұмыс істеу негіздерін, оның жекелеген салалары мен буындарын, сондай-ақ ішкі және халықаралық нарықтарда кредиттік қатынастарды іске асыру негіздері мен ерекшеліктерін көрсету.\n5.Салық, банк жүйесі, сақтандыру ұйымдары, бағалы қағаздар нарығы, қаржы менеджменті саласындағы заңнаманың нормаларын қолдану және талдау, алынған экономикалық білімді қаржы, валюта-қаржы, сақтандыру және несие мекемелерінде қолдану.\n6.Қаржылық ақпаратты алудың, сақтаудың, өңдеудің негізгі әдістерін, тәсілдері мен құралдарын сауатты меңгергендігін көрсету.\n7. Кәсіпорындардың қызметін жоспарлау, оның қаржылық операцияларының тиімділігін және қаржыны пайдалануды талдау.\n8.Мемлекеттік және жергілікті қаржының, сақтандырудың, шаруашылық жүргізуші субъектілердің қаржысының даму тенденциялары туралы жүйелі түсінікке ие бола отырып, әртүрлі ұйымдық - құқықтық нысандардағы коммерциялық ұйымдарда қаржылық қатынастарды іске асырудың ерекшеліктерін түсіну.\n9.Патриотизм, азаматтық, инклюзиялық және толеранттылық қағидаттарына негізделген оң коммуникативтік дағдыларды меңгере отырып, командада жұмыс істеу қабілетін көрсету.\n10.Экономикалық ғылым саласында, сондай-ақ коммерциялық, сауда, валюталық, көлік-кеден, банк, қаржы және басқа да операцияларды жүзеге асыру мен басқаруда ақпаратты жүйелеу және қорытындылау үшін аналитикалық ойлау, логика, талдау қабілеттерін, ғылыми дәлелдер келтіру мен мәселелерді шығармашылық тұрғыда шешу дағдыларын тәжірибеде қолдану.\n11.Қазіргі заманғы цифрлық қаржы, FinTech және жасанды интеллект (AI) технологияларының Қазақстан ұлттық экономикасының, оның жекелеген салалары, секторлары мен кәсіпорындарының дамуына әсерін талдау.\n12.Теориялық білім мен дағдыларды компаниялардың қаржылық қызметінің нәтижелерін тұрақты даму мақсаттарын, ESG қағидаттары мен стандарттарын ескере отырып талдау, есепке алу және бақылау үдерістерінде қолдану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1583",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

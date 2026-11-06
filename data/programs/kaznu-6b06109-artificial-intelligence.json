@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06109-artificial-intelligence",
+  "university": "kaznu",
+  "code": "6B06109",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Artificial Intelligence",
+    "ru": "Искусственный интеллект (СЗПУ)",
+    "kk": "Жасанды интеллект"
+  },
+  "faculty": {
+    "slug": "kaznu-information-technology-and-artificial-intelligence",
+    "name": {
+      "en": "Information Technology and Artificial Intelligence",
+      "ru": "Информационных технологий и искусственного интеллекта",
+      "kk": "Ақпараттық технологиялар және жасанды интеллект"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2640",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2640",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2640",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The goal of the educational program “Artificial Intelligence” is to train highly qualified, responsible, and creative specialists with solid theoretical knowledge and practical skills in data analysis, model building, decision-making, programming, and the development of intelligent systems based on modern AI methods and technologies. Graduates of the program will be able to work effectively in interdisciplinary and intercultural environments and develop reliable, interpretable, and ethical AI solutions.",
+      "ru": "Цель образовательной программы «Искусственный интеллект» — подготовка высококвалифицированных, ответственных и креативных специалистов, обладающих глубокими теоретическими знаниями и практическими навыками в области анализа данных, построения моделей, принятия решений, программирования и разработки интеллектуальных систем на основе современных методов и технологий искусственного интеллекта. Выпускники программы способны эффективно работать в междисциплинарной и межкультурной среде, разрабатывать надёжные, интерпретируемые и этичные ИИ-решения.",
+      "kk": "«Жасанды интеллект» білім беру бағдарламасының мақсаты – заманауи жасанды интеллект әдістері мен технологиялары негізінде деректерді талдау, модель құру, шешім қабылдау, бағдарламалау және интеллектуалды жүйелерді әзірлеу бойынша терең теориялық білім мен практикалық дағдыларға ие, жоғары білікті, жауапты және креативті мамандарды даярлау. Бағдарлама түлектері пәнаралық және мәдениетаралық ортада тиімді жұмыс істей алатын, сенімді, интерпретацияланатын және этикалық ЖИ шешімдерді әзірлей алатын мамандар ретінде қалыптасады."
+    },
+    "outcomes": {
+      "en": "ON1 Apply fundamental knowledge in mathematics, logic, and probability theory to build formal models and analyze problems in artificial intelligence.\nON2 Design, implement, and optimize algorithms and data structures using modern programming languages and algorithmic thinking techniques.\nON3 Train and deploy machine learning and deep learning models, including neural network-based, probabilistic, and hybrid approaches for processing diverse data types.\nON4 Analyze, preprocess, and visualize data, forming pipelines for building effective AI models and supporting data-driven decision-making.\nON5 Develop intelligent software and hardware-software systems, including embedded AI solutions, edge AI, and IoT components.\nON6 Apply methods to ensure reliability, interpretability, and validation of AI models, including explainable AI, A/B testing, quality metrics, and model robustness.\nON7 Design and manage MLOps processes, including automation of the model lifecycle from training and deployment to monitoring and updates.\nON8 Take into account ethical, legal, and social aspects of AI system development, ensuring principles of fairness, impartiality, transparency, and privacy.\nON9 Design human–AI interaction, ensuring usability, safety, and user trust in intelligent systems (UX/HCI).\nON10 Engage in professional and research activities in AI, demonstrating skills in project work, scientific analysis, digital literacy, and innovative thinking.\nON11 Analyze the characteristics of social, political, and cultural institutions in the context of their role in the modernization of Kazakhstani society; describe the stages of independent statehood formation of Kazakhstan in the context of global and Eurasian historical processes.\nON12 Effectively interacts in a team, shows respect for social and cultural diversity, critically evaluates both personal and group performance, demonstrates self-regulation, tolerance, and responsible behavior in interdisciplinary and intercultural environments, and applies basic economic knowledge to make rational decisions in social and professional activities.",
+      "ru": "ON1 Применять фундаментальные знания в области математики, логики и теории вероятностей для построения формальных моделей и анализа задач искусственного интеллекта.\nON2 Проектировать, реализовывать и оптимизировать алгоритмы и структуры данных, используя современные языки программирования и методы алгоритмического мышления.\nON3 Обучать и внедрять модели машинного и глубокого обучения, включая нейросетевые, вероятностные и гибридные подходы для обработки данных разной природы.\nON4 Анализировать, предобрабатывать и визуализировать данные, формировать пайплайн для построения эффективных ИИ-моделей и принятия решений на основе данных.\nON5 Разрабатывать интеллектуальные программные и аппаратно-программные системы, включая встраиваемые ИИ-решения, edge AI и IoT-компоненты.\nON6 Применять методы обеспечения надёжности, интерпретируемости и валидации ИИ-моделей, включая explainable AI, A/B тестирование, метрики качества и устойчивость моделей.\nON7 Проектировать и сопровождать MLOps-процессы, включая автоматизацию жизненного цикла модели: от обучения и развертывания до мониторинга и обновлений.\nON8 Учитывать этические, правовые и социальные аспекты разработки ИИ-систем, обеспечивать принципы справедливости, непредвзятости, прозрачности и приватности.\nON9 Проектировать взаимодействие человек–ИИ, обеспечивая удобство, безопасность и доверие пользователей к интеллектуальным системам (UX/HCI).\nON10 Осуществлять профессиональную и исследовательскую деятельность в сфере ИИ, демонстрируя навыки проектной работы, научного анализа, цифровой грамотности и инновационного мышления.\nON11 Анализировать особенности социальных, политических, культурных институтов в контексте их роли в модернизации казахстанского общества, описывать этапы становления независимой казахстанской государственности в контексте всемирного и евразийского исторического процесса.\nON12 Эффективно взаимодействует в команде, уважительно относится к социальному и культурному разнообразию, критически оценивает как собственную, так и коллективную деятельность, демонстрирует навыки саморегуляции, толерантности и ответственного поведения в междисциплинарной и межкультурной среде, а также применяет основы экономических знаний для принятия рациональных решений в социальной и профессиональной деятельности.",
+      "kk": "ON1 Жасанды интеллект мәселелерін формальды модельдеу және талдау үшін математика, логика және ықтималдық теориясы саласындағы іргелі білімдерді қолдану.\nON2 Заманауи бағдарламалау тілдері мен алгоритмдік ойлау әдістерін пайдалана отырып, алгоритмдер мен деректер құрылымдарын жобалау, іске асыру және оңтайландыру.\nON3 Әртүрлі табиғаттағы деректерді өңдеуге арналған машиналық және терең оқыту модельдерін, соның ішінде нейрожелілік, ықтималдық және гибридтік тәсілдерді оқыту және енгізу.\nON4 Деректерді талдау, алдын ала өңдеу және визуализациялау, тиімді жасанды интеллект модельдерін құру және деректерге негізделген шешім қабылдау үшін пайплайн қалыптастыру.\nON5 Енгізілген ЖИ-шешімдер, edge AI және IoT-компоненттерді қоса алғанда, интеллектуалды бағдарламалық және аппараттық-бағдарламалық жүйелерді әзірлеу.\nON6 Түсіндірілетін ЖИ, A/B тестілеу, сапа метрикалары және модельдің тұрақтылығын қоса алғанда, ИИ-модельдердің сенімділігі, түсініктілігі және тексерілуі әдістерін қолдану.\nON7 Модельді оқыту, ендіру, мониторинг және жаңарту кезеңдерін автоматтандыруды қоса алғанда, MLOps үдерістерін жобалау және сүйемелдеу.\nON8 ЖИ жүйелерін әзірлеу кезінде этикалық, құқықтық және әлеуметтік аспектілерді ескеру, әділеттілік, бейтараптық, ашықтық және құпиялық қағидаттарын қамтамасыз ету.\nON9 Пайдаланушы тәжірибесі (UX) мен адам–ЖИ өзара әрекеттесуін жобалау, интеллектуалды жүйелерге пайдаланушылардың сенімділігі мен қауіпсіздігін қамтамасыз ету.\nON10 Жобалық жұмыс, ғылыми талдау, цифрлық сауаттылық және инновациялық ойлау дағдыларын көрсете отырып, ЖИ саласында кәсіби және ғылыми-зерттеу қызметін жүзеге асыру.\nON11 Қазақстан қоғамын жаңғыртудағы әлеуметтік, саяси, мәдени институттардың рөлін талдау, әлемдік және еуразиялық тарихи үдеріс контекстінде тәуелсіз қазақстандық мемлекеттіліктің қалыптасу кезеңдерін сипаттау.\nON12 Топта тиімді өзара әрекеттеседі, әлеуметтік және мәдени әртүрлілікке құрметпен қарайды, жеке және ұжымдық қызметті сыни тұрғыдан бағалайды, пәнаралық және мәдениетаралық ортада өзін-өзі реттеу, төзімділік және жауапты мінез-құлық дағдыларын көрсетеді, сондай-ақ әлеуметтік және кәсіби қызметте ұтымды шешімдер қабылдау үшін экономикалық білімнің негіздерін қолданады."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2640",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

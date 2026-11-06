@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b03201-journalism",
+  "university": "kaznu",
+  "code": "6B03201",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Journalism",
+    "ru": "Журналистика",
+    "kk": "Журналистика"
+  },
+  "faculty": {
+    "slug": "kaznu-journalism",
+    "name": {
+      "en": "Journalism",
+      "ru": "Журналистики",
+      "kk": "Журналистика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1346",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1346",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1346",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The aim of the proposed educational programme is to train highly qualified specialists capable of professionally reporting on topical contemporary issues. The programme aims to provide students with in-depth knowledge and competence in journalism specific to the media sphere, including an understanding of creative and ethical aspects, as well as skills in working with multimedia tools. Graduates will be able to interact effectively with media structures, providing reliable and relevant information.",
+      "ru": "Цель предлагаемой образовательной программы заключается в подготовке высококвалифицированных специалистов, способных профессионально освещать актуальные темы современности. Программа направлена на формирование у студентов глубоких знаний и компетенции в области журналистики, специфичных для медиасферы, включая понимание творческих и этических аспектов, а также навыков работы с мультимедийными инструментами. Выпускники смогут эффективно взаимодействовать с медиасруктурами, предоставляя достоверную и актуальную информацию.",
+      "kk": "Білім беру бағдарламасының мақсаты - заманның өзекті тақырыптарын кәсіби жариялауға қабілетті жоғары білікті мамандарды даярлау. Бағдарлама студенттердің журналистика мен медиасфераға қажетті терең білімі мен құзіретін қалыптастыруға, сондай-ақ мультимедиалық құралдармен жұмыс істеу дағдыларын игеруге бағытталған. Түлектер шынайы және өзекті ақпарат жариялай отырып, медиақұрылымдармен тиімді қарым-қатынас орната алады."
+    },
+    "outcomes": {
+      "en": "1. Work in a team, use social and ethnic norms of interaction in a team, have high citizenship, uphold and express your thoughts, build promising strategies for personal and professional development..\n2. Create a media product focused on different audiences and having different informational goals using computer, photo, audio and video technologies.\n3. Analyze, generalize and structure information flows, select relevant and relevant information from them to solve the conceptual tasks of a particular media.\n4. To analyze the specifics of a journalistic text, its semantic and structural-compositional identity in accordance with the requirements for media information (accuracy, reliability, links to information sources, differentiation of facts and estimates, pluralism of opinions and points of view, etc., apply these principles when preparation of publications).\n5. Create artistic layouts and illustrations for the technical and artistic design of a magazine / newspaper using creative and innovative technologies.\n6. Analyze economic, political and social situation, using the tools of business journalism, as well as research methods, design and case studies.\n7. Apply fundamental knowledge about entrepreneurship, legal foundations of anti-corruption, ecology and historical development of philosophy as a worldview in professional activity.\n8. Use technologies for creating, editing and rewriting a journalistic text based on the type and nature of information in accordance with the conceptual and technological specifics of the media platform, also with the application of artificial intelligence.\n9. Interpret research results for making logical decisions based on testing communication channels using sociological methods and modern media communication technologies.\n10. Develop mechanisms for interaction with various state structures, with media persons on the basis of legal and ethical standards of society.\n11. Interpret information in a form accessible to the target audience, including the use of artificial intelligence. To process objective information from open sources.\n12. Develop programs of interaction with the interlocutor as a source of information, to ensure their implementation, to translate the received information into a text format with strong influence.",
+      "ru": "1. Работать в команде, использовать социально-этнические нормы взаимодействия в коллективе, обладать высокой гражданственностью, отстаивать и выражать свои мысли, выстраивать перспективные стратегии личностного и профессионального развития.\n2. Создавать медиа продукт, ориентированный на разные аудитории и имеющий различные информационные цели, с использованием компьютерных, фото, аудио- и видео технологий.\n3. Анализировать, обобщать и структурировать информационные потоки, отбирать из них актуальную и релевантную информацию для решения концептуальных задач конкретного СМИ.\n4. Анализировать специфику журналистского текста, его смысловое и структурно-композиционное своеобразие в соответствии с предъявляемыми требованиями к информации СМИ (точность, достоверность, ссылки на источники информации, разграничение фактов и оценок, плюрализм мнений и точек зрения и т.п., применять эти принципы при подготовке публикаций).\n5. Создавать художественные макеты и иллюстрации для технического и художественного оформления журнала/газеты, используя креативные и инновационные технологии.\n6. Анализировать экономическую, политическую и социальную ситуацию, используя инструментарий деловой журналистики, а также исследовательские методы, проектный и кейс-стади.\n7. Применять в профессиональной деятельности фундаментальные знания о предпринимательской деятельности, правовых основах противодействия коррупции, об экологии и историческом развитии философии как мировоззрения.\n8. Использовать технологии создания, редактирования и рерайтинга журналистского текста на основе типа и характера информации в соответствии с концептуальной и технологической спецификой медийной платформы, также с применением искусственного интеллекта.\n9. Интерпретировать результаты исследований для принятий логически выверенных решений на основе тестирования каналов коммуникации, используя социологические методы и современные технологии медиа коммуникации.\n10. Разрабатывать механизмы взаимодействия с различными государственными структурами, медийными лицами на основе правовых и этических норм общества.\n11. Интерпретировать информацию в доступной для целевой аудитории форме, в том числе с применением искусственного интеллекта. Обрабатывать объективную информацию из открытых источников.\n12. Разрабатывать программы взаимодействия с собеседником как источником информации, обеспечивать их реализацию, переводить полученную информацию в формат текста, обладающего силой воздействия.",
+      "kk": "1. Командада жұмыс істеу, ұжымдағы өзара іс-қимылдың әлеуметтік-этникалық нормаларын пайдалану, жоғары азаматтыққа ие болу, өз ойларын қорғау және білдіру, тұлғалық және кәсіби дамудың перспективалық стратегиясын құру.\n2. Түрлі аудиторияларға бағытталған және компьютерлік, фото, аудио - және бейне технологияларды пайдалана отырып, түрлі ақпараттық мақсаттары бар медиа өнімді жасау.\n3. Нақты БАҚ-тың тұжырымдамалық міндеттерін шешу үшін ақпараттық ағындарды талдау, жинақтау және құрылымдау, олардан өзекті және релеванттық ақпаратты таңдау.\n4. Журналистік мәтіннің ерекшелігін, оның мағыналық және құрылымдық-композициялық ерекшелігін БАҚ ақпаратына қойылатын талаптарға сәйкес талдау (нақтылық, дәлел, ақпарат көздеріне сілтеме жасау, фактілер мен бағалардың ара-жігін ажырату, пікірлер мен көзқарастар плюрализмі және т. б.), жарияланымдарды дайындау кезінде осы қағидаларды қолдану).\n5. Креативті және инновациялық технологияларды пайдалана отырып, журналды/газеттерді техникалық және көркем безендіру үшін көркем макеттер мен иллюстрациялар жасау.\n6. Іскерлік журналистика құралдарын, сондай-ақ зерттеу әдістерін, жобалық және кейс-стадияларды пайдалана отырып, экономикалық, саяси және әлеуметтік жағдайды талдау.\n7.Кәсіби қызметте кәсіпкерлік қызмет туралы, сыбайлас жемқорлыққа қарсы іс-қимылдың құқықтық негіздері туралы, экология және философияның дүниетаным ретінде тарихи дамуы туралы іргелі білімді қолдану.\n8. Медиалық платформаның концептуалдық және технологиялық ерекшелігіне сәйкес ақпараттың түрі мен сипаты негізінде журналистік мәтін жазу, редакциялау және рерайтинг, сондай-ақ жасанды интеллект технологияларын қолдану.\n9. Әлеуметтік әдістер мен медиа коммуникацияның қазіргі заманғы технологияларын пайдалана отырып, коммуникация арналарын тестілеу негізінде логикалық дәлелденген шешімдер қабылдау үшін зерттеу нәтижелерін түсіндіру.\n10. Қоғамның құқықтық және этикалық нормалары негізінде түрлі мемлекеттік құрылымдармен, медиалық тұлғалармен өзара іс-қимыл тетіктерін әзірлеу.\n11. Мақсатты аудиторияға қолжетімді формада, соның ішінде жасанды интеллект қолдану арқылы ақпаратты түсіндіру. Ашық көздерден объективті ақпаратты өңдеу.\n12. Ақпарат көзі ретінде әңгімелесушімен өзара іс-қимыл бағдарламасын әзірлеу, олардың іске асырылуын қамтамасыз ету, алынған ақпаратты әсер ету күші бар мәтін форматына аудару."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1346",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

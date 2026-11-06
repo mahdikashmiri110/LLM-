@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05102-biology",
+  "university": "kaznu",
+  "code": "6B05102",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Biology",
+    "ru": "Биология",
+    "kk": "Биология"
+  },
+  "faculty": {
+    "slug": "kaznu-biology-and-biotechnology",
+    "name": {
+      "en": "Biology and Biotechnology",
+      "ru": "Биологии и биотехнологии",
+      "kk": "Биология және биотехнология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1448",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1448",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1448",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The program is aimed at the formation of a Bachelor of natural Sciences with practical skills and competencies in the field of biology, able to work in research, environmental protection, sanitary-epidemiological and other institutions.",
+      "ru": "Программа направлена на формирование бакалавра естествознания, обладающего, практическими навыками, компетенциями в области биологии, способного работать в научно-исследовательских, природоохранных, санитарно-эпидемиологических и др. учреждениях.",
+      "kk": "Бағдарлама биология саласында практикалық дағдылары, құзыреттілігі бар, ғылыми-зерттеу, табиғатты қорғау, санитарлық-эпидемиологиялық және басқа да мекемелерде жұмыс істеуге қабілетті жаратылыстану бакалаврын қалыптастыруға бағытталған."
+    },
+    "outcomes": {
+      "en": "1. To master solutions to social problems with the analysis of the main ecological patterns of conservation of environmental biodiversity, the evolution of their development, the teachings of Al-Farabi, Abai, directions of socio-cultural development with the basics of entrepreneurial and financial literacy;\n2. Apply knowledge and understanding of the main areas of biological science: in botany, zoology, cytology and histology, anatomy and physiology of humans and animals, biology of individual development, biochemistry, genetics, microbiology, molecular biology, biophysics, ecology when performing professional activities;\n3. Demonstrate skills in the collection and preparation of scientific materials, processing the results of field and experimental research;\n4. To master the methods of microscopic, botanical, zoological, embryological, genetic, molecular biological, physiological, biophysical, ecological, etc. types of biological analysis, to practice them in conditions of research and teaching activities;\n5. Plan experiments in laboratories of research institutes and educational institutions, on biological objects to identify the mechanisms of their vital activity in accordance with international requirements and principles of bioethics;\n6. To collect, process, and interpret biological material in field and laboratory conditions using biostatistics methods;\n7. Analyze the scientific literature, write reviews, write abstracts, articles, report and defend the results of research at scientific conferences and public hearings in a reasoned way;\n8. Assess the quality and safety of biological, genetic and biotechnological products and manufactures obtained for compliance with GLP rules;\n9. To carry out diagnostics, examination, monitoring of biological objects in the conditions of biological and biotechnological and other laboratories to solve environmental problems, control GMOs;\n10. Master the methods of biochemical, molecular genetic, cytological, histological analysis for use in biomedical practice;\n11. To take biological material (blood, smear, biopsy, etc.) for diagnostic studies in medical laboratories;\n12. Carry out professional self-education, design a further educational route and professional career.",
+      "ru": "1. Осваивать решения социальных проблем с анализом основных экологических закономерностей сохранения биоразнообразия окружающей среды, эволюции их развития, учения Аль-Фараби, Абая, направлений социально-культурного развития с основами предпринимательской и финансовой грамотности;\n2. Применять знания и понимание об основных направления биологической науки: ботаники, зоологии, анатомии и физиологии человека и животных, цитологии и гистологии, биологии индивидуального развития, биохимии, генетике, микробиологии, молекулярной биологии, биофизике, экологии при выполнении профессиональной деятельности;\n3. Демонстрировать навыки по сбору и подготовке научных материалов, обработке результатов полевых и экспериментальных исследований;\n4. Осваивать методы микроскопического, ботанического, зоологического, эмбриологического, генетического, молекулярно-биологического, физиологического, биофизического, экологического и др. видов биологического анализа, практиковать их в условиях выполнения научно-исследовательской деятельности;\n5. Планировать эксперименты в лабораториях НИИ и учебных заведениях, на биообъектах для выявления механизмов их жизнедеятельности в соответствии с международными требованиями и принципами биоэтики;\n6. Осуществлять сбор, обработку, интерпретацию биологического материала в полевых и лабораторных условиях с использованием методов биостатистики;\n7. Анализировать научную литературу, составлять обзоры, писать тезисы, статьи, докладывать и аргументировано отстаивать результаты исследований на научных конференциях, публичных слушаниях;\n8. Оценивать качество и безопасность полученных биологических, генетических и биотехнологических продуктов и производств на соответствие правилам GLP;\n9. Осуществлять диагностику, экспертизу, мониторинг биообъектов в условиях биологических и биотехнологических и других лабораторий для решения задач экологии, контроля ГМО;\n10. Осваивать методы биохимического, молекулярно-генетического, цитологического, гистологического анализа для использования в биомедицинской практике;\n11. Осуществлять забор биологического материала (кровь, мазок, биопсия и др.) для диагностических исследований в медицинских лабораториях;\n12. Осуществлять профессиональное самообразование, проектировать дальнейший образовательный маршрут и профессиональную карьеру.",
+      "kk": "1. Қоршаған ортаның биоалуантүрлілігін сақтаудың негізгі экологиялық заңдылықтарын, олардың даму эволюциясын, Әл-Фараби, Абай ілімдерін, кәсіпкерлік және қаржылық сауаттылық негіздерімен әлеуметтік-мәдени даму бағыттарын талдай отырып, әлеуметтік проблемаларды шешу жолдарын игеру;\n2. Биология ғылымының адам мен жануарлардың анатомиясы мен физиологиясы, жеке даму биологиясы, биохимия, генетика, микробиология, молекулярлық биология, биофизика, экология, ботаника, зоология, биотехнология, экология сияқты негізгі бағыттарынан алған білімін кәсіби қызмет барысында қолдана білу;\n3. Ғылыми материалдарды жинауға және дайындауға дағдылану, далалық және эксперименталды зерттеулер нәтижелерін өңдеу;\n4. Биологиялық талдаудың микроскопиялық, ботаникалық, зоологиялық, эмбриологиялық, генетикалық, молекулалық-биологиялық, физиологиялық, биофизикалық, экологиялық және басқа түрлерінің әдістерін меңгеру, оларды ғылыми-зерттеуді орындауда қолдану;\n5. Биоэтиканың халықаралық талаптары мен принциптеріне сәйкес олардың қызмет ету тетіктерін анықтау мақсатында биологиялық объектілер бойынша ғылыми-зерттеу институттарының зертханаларында эксперименттерді жоспарлау;\n6. Биостатистика әдістерін пайдалана отырып, далалық және зертханалық жағдайларда биологиялық материалды жинауды, өңдеуді, түсіндіруді жүзеге асыру;\n7. Ғылыми әдебиеттерге талдау жасау, әдебиеттерге шолуды құрастырып жазу, тезистер, баяндамалар жазу, ғылыми конференцияларда, қоғамдық тыңдамаларда зерттеу нәтижелерін баяндау және негізді түрде қорғау;\n8. Алынған биологиялық, генетикалық және биотехнологиялық өнімдердің сапасын, қауіпсіздігін және өндірістің GLP ережелеріне сәйкес болуын бағалау;\n9. Биологиялық және биотехнологиялық жағдайдағы және басқада зертханаларға экологиялық мәселелерді, ГМО бақылау мәселелерін шешу үшін биообъектілерге мониторинг жүргізу, диагностика, экспертиза жасау;\n10. Биомедициналық тәжірибелерде қолдану үшін биохимиялық, молекула-генетикалық, цитологиялық, гистологиялық талдаулар жасау үшін әдістерді меңгеру;\n11. Медициналық зертханаларда диагностикалық зерттеулер жүргізу үшін биологиялық материалдар (қан, жағынды, биопсия және т.б.) алу;\n12. Кәсіби өзін-өзі тәрбиелеу, одан әрі білім беру жолын және кәсіби мансабын жобалау."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1448",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

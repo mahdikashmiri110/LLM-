@@ -33,5 +33,7 @@ export type DegreeLevel = (typeof DEGREE_LEVELS)[number];
 
 // Sections a program file is split into before chunking. Each chunk starts
 // with the program name so a chunk read alone still says what it's about.
-export const PROGRAM_SECTIONS = ["overview", "requirements", "curriculum", "careers", "faq"] as const;
+// "outcomes" = what graduates can do (many catalogues publish this as a
+// "graduate model" / learning outcomes list).
+export const PROGRAM_SECTIONS = ["overview", "outcomes", "requirements", "curriculum", "careers", "faq"] as const;
 export type ProgramSection = (typeof PROGRAM_SECTIONS)[number];

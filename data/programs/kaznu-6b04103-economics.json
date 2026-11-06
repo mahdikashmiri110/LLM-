@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b04103-economics",
+  "university": "kaznu",
+  "code": "6B04103",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Economics",
+    "ru": "Экономика",
+    "kk": "Экономика"
+  },
+  "faculty": {
+    "slug": "kaznu-high-school-of-economics-and-business",
+    "name": {
+      "en": "High School of Economics and Business",
+      "ru": "Высшая школа экономики и бизнеса",
+      "kk": "Экономика және бизнес жоғары мектебі"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1514",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1514",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1514",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the educational program is the qualitative preparation of graduates who are able to professionally use the methods of economic analysis, planning and management in various areas of the economy, in accordance with the current level of development of society and the requirements of the labor market.",
+      "ru": "Целью образовательной программы является качественная подготовка выпускников, способных профессионально использовать методы экономического анализа, планирования и управления бизнес-процессами в различных областях экономики, в соответствии с современным уровнем развития общества и требованиями рынка труда.",
+      "kk": "Білім беру бағдарламасының мақсаты - заманауи қоғам дамуының деңгейіне және еңбек нарығының талаптарына сай келетін, экономиканың әр түрлі салаларында экономикалық талдау, бизнес-процесстерді жоспарлау және басқару әдістерін кәсіби қолдана алатын бітірушілерді сапалы дайындау."
+    },
+    "outcomes": {
+      "en": "1. Know the main categories, patterns of economic development and analyze the impact of social institutions on the behavior of economic entities; to systematize the evolution of economic doctrines and theories.\n2. Analyze the main indicators of the functioning of the economy, generate databases and model economic processes at the international, macro, meso and micro levels.\n3. Identify the features of the functioning of various markets and the behavior of economic agents using econometric and mathematical methods.\n4. Understand the psychological aspects and risks of economic behavior of subjects and assess the creative potential of the individual and its impact on the innovative creative development of the economy\n5. Collection and processing of primary data on the financial and economic activities of an organization when analyzing and assessing risks in entrepreneurial activity, financing of investment projects to make optimal management decisions\n6. Use management skills, knowledge in the field of finance, accounting, marketing and logistics, risk management in the activities of the enterprise\n7. Evaluate the impact of fiscal and monetary policy on the sustainable development of regions, industry markets and the national economy\n8. Prepare, analyze and interpret financial, accounting and other information contained in the reporting organization, use the received information to make management, marketing and logistics decisions\n9. Choose and apply statistical, economic and mathematical methods and methods of marketing research, logistics to develop business ideas for creating innovative enterprises\n10. Know the history and theory of modern economics, use the scientific methods of its analysis, possess the skills of academic writing\n11. Substantiate the legal framework governing the activities of economic entities, сreate the conditions for the development of a safe and inclusive economy\n12. Use scientific research methods and arrange the results in the form of scientific texts; navigate in the historical, economic and philosophical context of modern society, understand the role of the teachings of al-Farabi and Abai in the formation of the spiritual and moral foundations of Kazakhstani society; analyze the impact of social and legal institutions, environmental processes on the economy",
+      "ru": "1. Знать основные категории, закономерности экономического развития и анализировать влияние социальных институтов на поведение экономических субъектов; систематизировать эволюцию экономических учений и теорий.\n2. Анализировать основные показатели функционирования экономики, генерировать базы данных и моделировать экономические процессы на международном, макро-, мезо- и микроуровнях.\n3. Выявлять особенности функционирование различных рынков и поведения экономических агентов с использованием эконометрических и математических методов.\n4. Понимать психологические аспекты и риски экономического поведения субъектов и оценивать творческий потенциал человека и его влияние на инновационное креативное развитие экономики\n5. Сбор и обработка первичных данных финансово-хозяйственной деятельности организации при анализе и оценке рисков в предпринимательской деятельности, финансировании инвестиционных проектов для принятия оптимальных управленческих решений\n6. Использовать управленческие навыки, знания в области финансов, бухгалтерского учета, маркетинга и логистики, управления рисками в деятельности предприятия\n7. Оценивать влияние фискальной и денежно-кредитной политики на устойчивое развитие регионов, отраслевых рынков и национальной экономики\n8. Составлять, анализировать и интерпретировать финансовую, бухгалтерскую и иную информацию, содержащуюся в отчетности организации, использовать полученные сведения для принятия управленческих, маркетинговых и логистических решений\n9. Выбирать и применять статистические, экономико-математические методы и методы маркетингового исследования, логистики для разработки бизнес-идей создания инновационных предприятий\n10. Знать историю и теорию современной экономики, использовать научные методы ее анализа, обладать навыками академического письма\n11. Обосновать нормативно-правовую базу, регулирующую деятельность субъектов экономики, создавать условия для развития безопасной и инклюзивной экономики\n12. Использовать методы научных исследований и оформлять результаты в виде научных текстов; ориентироваться в историко-экономическом и философском контексте современного общества, понимать роль учений аль-Фараби и Абая в формировании духовно-нравственных основ казахстанского общества; анализировать влияние социальных и правовых институтов, экологических процессов на экономику",
+      "kk": "1. Экономикалық дамудың негізгі категорияларын, заңдылықтарын білу және экономикалық субъектілердің мінез-құлқына әлеуметтік институттардың әсерін талдау; экономикалық ілімдер мен теориялардың эволюциясын жүйелеу.\n2. Экономиканың әрекет етуінің негізгі көрсеткіштерін талдау, мәліметтер базасын құру және халықаралық, макро, мезо және микро деңгейлердегі экономикалық процестерді моделдеу.\n3. Эконометрикалық және математикалық әдістерді қолдана отырып экономикалық агенттердің мінез-құлқының және әртүрлі нарықтардың әрекет ету ерекшеліктерін анықтау.\n4. Субъектілердің экономикалық мінез-құлқының психологиялық аспектілері мен тәуекелдерін түсіну және адамның шығармашылық әлеуеті мен оның экономиканың инновациялық креативті дамуына әсерін бағалау\n5. Оңтайлы басқару шешімдерін қабылдау үшін инвестициялық жобаларды қаржыландыру кезінде, кәсіпкерлік қызметте тәуекелдерді талдау және бағалауда ұйымның қаржы-шаруашылық қызметі туралы бастапқы деректерді жинау және өңдеу\n6. Кәсіпорын қызметінде қаржы, бухгалтерлік есеп, маркетинг және логистика, тәуекелдерді басқару саласындағы білімдерді, басқару дағдыларын пайдалану\n7. Фискалдық және ақша-несие саясатының өңірлердің, салалық нарықтардың және ұлттық экономиканың тұрақты дамуына әсерін бағалау\n8. Ұйым есептерінде қамтылған қаржылық, бухгалтерлік және басқа да ақпараттарды жасау, түсіндіру және талдау, алынған мәліметтерді басқарушылық, маркетинг және логистикалық шешімдер қабылдау үшін пайдалану\n9. Инновациялық кәсіпорындар құрудың бизнес-идеяларын әзірлеу үшін логистиканың, маркетингтік зерттеулер тәсілдерін, статистикалық, экономика-математикалық әдістерін таңдау және қолдану\n10. Қазіргі заман экономикасының тарихы мен теориясын білу, оны талдаудың ғылыми әдістерін қолдану, академиялық жазу дағдыларына ие болу\n11. Экономика субъектілерінің қызметін, оны есепке алуды жүргізуді және ұлттық экономиканың түрлі салаларын, қауіпсіз және инклюзивті экономиканы дамыту үшін жағдай жасау\n12. Ғылыми зерттеу әдістерін қолдану және нәтижелерді ғылыми мәтіндер түрінде ресімдеу; қазіргі қоғамды тарихи-экономикалық және философиялық тұрғыдан бағдарлау, әл-Фараби мен Абай ілімдерінің қазақстандық қоғамның рухани-адамгершілік негіздерін қалыптастырудағы рөлін түсіну; әлеуметтік және құқықтық институттардың, экологиялық процестердің экономикаға әсерін талдау"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1514",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

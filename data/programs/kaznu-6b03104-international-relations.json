@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b03104-international-relations",
+  "university": "kaznu",
+  "code": "6B03104",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "International Relations",
+    "ru": "Международные отношения",
+    "kk": "Халықаралық қатынастар"
+  },
+  "faculty": {
+    "slug": "kaznu-international-relations",
+    "name": {
+      "en": "International Relations",
+      "ru": "Международных отношений",
+      "kk": "Халықаралық қатынастар"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1683",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1683",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1683",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the discipline is to construct students&#x27; general cultural and professional competencies in the field of international relations and diplomacy, information and analytical activities according to the requirements of the internal and international labor market as well as the development perspectives of the country and region.",
+      "ru": "Формирование у студентов общекультурных и профессиональных компетенций в области международных отношений и дипломатии, информационно-аналитической деятельности в соответствии с требованиями отечественного и международного рынка труда и работодателей, в соответствии перспективами развития страны и региона.",
+      "kk": "Отандық және халықаралық еңбек нарығы мен жұмыс берушілердің талаптарына сай әрі елдің және өңірдің даму перспективаларына сәйкес халықаралық қатынастар мен дипломатия, ақпараттық-талдау қызметі саласында студенттердің жалпы мәдени және кәсіби құзыреттерін қалыптастыру."
+    },
+    "outcomes": {
+      "en": "Graduates of this program would result in being able to:\n1 Assess information about cultural, social, political and economic relations by studying world politics, specific international situations within diplomatic, international and civil service framework.\n2 Assess the information about various stages of international relations development in the context of social science methodology within framework of professional activity in governmental and non-governmental organisations.\n3 Compare key concepts of different theories to analyse global processes and the development of international relations system in their historical, economic and legal contexts in order to apply these skills in professional activity along the lines of international politics.\n4 Analyse the specifics of foreign policy and national security of Kazakhstan and other countries by exercising the duties of junior and medium level officials in the system of MFA, including the application of the studies methods and skills of the diplomacy and foreign languages.\n5 Apply professional empirical skills of analytical work in foreign languages at the diplomatic service of the Republic of Kazakhstan and other international organisations.\n6 Apply the knowledge of two foreign languages and translation skills in the context of professional activities in the international organisations, and other international agencies and structures.\n7 Integrate interdisciplinary knowledge of mechanisms and factors of development of modern international relations system for systemization of processes occurring in world politics in the context of professional activities in civil service organisations, private business corporations and NGOs.\n8 Implement expert, consulting and analytical services under the guidance of experienced specialist in the field of social, cultural, political interactions in the area of international relations by applying the skills of international political analysis and foreign languages.\n9 Draft international political research programs under the guidance of experienced specialist for solving problem situations by applying professional skills of geopolitical analysis at the diplomatic and civil service and think-tanks.\n10 Generate ways of solving contemporary issues in the field of international relations, world economy, international and regional security in the context of professional activities in the governmental and non-governmental structures.\n11 Provide argument for independent academic views based on received professional knowledge concerning forecasting of development of geopolitical, integrational processes during the work in analytical structures.\n12 Arrange international events, meetings, conferences, international negotiations in foreign languages by applying the skillset of business correspondence, diplomatic protocol and etiquette by exercising the duties of medium level officials in the system of MFA.",
+      "ru": "По завершении данной образовательной программы ожидается, что студенты будут способны:\n1. Оценивать информацию о системе культурных, социальных, политических, экономических отношений через изучение процессов в мировой политике, конкретных международных ситуаций в рамках дипломатической, международной гражданской службы.\n2. Оценивать информацию о различных этапах развития международных отношений в контексте методологических подходов социальных наук в рамках профессиональной деятельности в государственных и негосударственных учреждениях\n3. Сравнивать основные положения различных теорий и концепций для анализа глобальных процессов и развития системы международных отношений в их исторической, экономической и правовой обусловленности с целью использования данных навыков в профессиональной экспертной деятельности международно-политической направленности.\n4. Анализировать особенности внешней политики и национальной безопасности Казахстана и других государств, выполняя обязанности младшего и старшего звена исполнителей в учреждениях системы МИД РК с использованием изученных методов и приемов дипломатии, иностранных языков.\n5. Использовать полученные практические профессиональные навыки информационно-аналитической работы с использованием иностранных языков на дипломатической службе в учреждениях РК и международных организациях.\n6. Использовать знание двух иностранных языков, навыки осуществления перевода в рамках профессиональной деятельности в международных организациях, в работе подразделений учреждений и организаций международного профиля.\n7. Интегрировать междисциплинарные знания механизмов и факторов развития современной системы международных отношений для систематизации процессов, происходящих в мировой политике в рамках профессиональной деятельности в государственных учреждениях, бизнес-корпорациях и неправительственных организациях.\n8. Осуществлять под руководством опытного специалиста экспертные, консалтинговые, аналитические услуги в области социальных, культурных, политических, межгосударственных взаимодействий в области международных отношений, применяя навыки международно-политического анализа и знание иностранных языков.\n9. Разрабатывать под руководством опытного специалиста программы международно-политических исследований для решения проблемных ситуаций, применяя практические профессиональные навыки геополитического анализа на дипломатической, государственной службе, в аналитических структурах.\n10. Генерировать пути решения современных проблем в области международных отношений, мировой экономики, международной и региональной безопасности в рамках профессиональной деятельности в государственных и негосударственных структур.\n11. Обосновывать собственное научное мнение на основе полученных профессиональных знаний относительно прогнозирования развития геополитических, интеграционных процессов в ходе работы в экспертных и аналитических структурах.\n12. Организовывать международные мероприятия, встречи, конференции, международные переговоры на иностранных языках, применяя навыки деловой переписки, дипломатического протокола и этикета в качестве исполнителей среднего звена системы МИД РК, в государственных структурах РК",
+      "kk": "Білім беру бағдарламасын аяқталғаннан кейін студенттер келесідей қабілеттерге ие болады деп күтілуде:\n1. Әлемдік саясаттағы процестерді, дипломатиялық, халықаралық азаматтық қызмет шеңберінде нақты халықаралық жағдайларды зерделеу арқылы мәдени, әлеуметтік, саяси, экономикалық қатынастар жүйесі туралы ақпаратты бағалау.\n2. Мемлекеттік және мемлекеттік емес мекемелерде кәсіби қызметтің шеңберінде қоғамдық ғылымдардың әдіснамалық тәсілдерінің контекстінде халықаралық қатынастардың дамуының түрлі кезеңдері туралы ақпаратты бағалау.\n3. Халықаралық-саяси бағыттағы кәсіби сараптама қызметінде осы дағдыларды пайдалану мақсатында жаһандық процестерді талдауға және халықаралық қатынастар жүйесін олардың тарихи,экономикалық және құқықтық шарттарындағы дамытуға арналған тұжырымдамалар мен түрлі теориялардың негізгі ережелерін салыстыру;\n4. Зерделенген дипломатиялық әдістер және шет тілдерін үйрену тәсілдерін пайдаланып ҚР СІМ-нің институттарында кіші және жоғары лауазымды тұлғалардың міндеттерін атқара отырып Қазақстан Республикасы мен басқа елдердің сыртқы саясатының және ұлттық қауіпсіздігінің ерекшеліктерін сараптау;\n5. Қазақстан Республикасының мекемелерінде және халықаралық ұйымдарда дипломатиялық қызметте шет тілдерін қолдана отырып меңгерілген ақпараттық-сараптамалық жұмыстың практикалық кәсіби дағдыларын пайдалану;\n6. Халықаралық ұйымдардағы кәсіби қызметтің шеңберінде, шетелдік мекемелер мен ұйымдар бөлімшелерінің жұмысында екі шет тілін қолданып, аударма дағдыларын пайдалану;\n7. Мемлекеттiк мекемелерде, бизнес-корпорацияларда және үкiметтiк емес ұйымдарда кәсiби қызмет шеңберiнде әлемдiк саясатта процесстердi жүйелеу үшiн халықаралық қатынастардың қазiргi заманғы жүйесiнiң даму тетiктерi мен факторларының пәнаралық бiлiмдерiн интеграциялау;\n8. Халықаралық-саяси талдау және шет тілдерін білу дағдыларын қолданып тәжірибелі маманның жетекшілігімен халықаралық қатынастар саласындағы әлеуметтік, мәдени, саяси, мемлекетаралық өзара іс-қимыл саласындағы эксперттік, консалтингтік, аналитикалық қызметтерді жүзеге асыру;\n9. Геосаяси талдаудың практикалық кәсіби дағдыларын қолданып дипломатиялық, мемлекеттік қызметте және аналитикалық құрылымдарда тәжірибелі маманның жетекшілігімен проблемалық жағдайларды шешу үшін халықаралық саяси зерттеулер бағдарламасын әзірлеу;\n10. Мемлекеттiк және мемлекеттiк емес құрылымдардағы кәсiптiк қызмет шеңберiнде халықаралық қатынастар, әлемдік экономика, халықаралық және өңiрлiк қауiпсiздiк саласындағы қазiргi проблемаларды шешу жолдарын қалыптастыру;\n11. Сараптамалық және аналитикалық құрылымдардағы жұмыс барысында геосаяси, интеграциялық процестерді болжау туралы алынған кәсіби білімдердің негізінде өздерінің ғылыми пікірлерін негіздеу;\n12. ҚР СІМ-нің орта деңгейдегі басшылары, ҚР мемлекеттік құрылымдарында іскерлік хат алмасу қабілетін, дипломатиялық хаттамалар мен этикетті қолдану арқылы халықаралық іс-шаралар, кездесулер, конференциялар, шет тілдерінде халықаралық келіссөздер жүргізу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1683",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

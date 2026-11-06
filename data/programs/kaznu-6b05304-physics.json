@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05304-physics",
+  "university": "kaznu",
+  "code": "6B05304",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Physics",
+    "ru": "Физика",
+    "kk": "Физика"
+  },
+  "faculty": {
+    "slug": "kaznu-of-physics-and-technology",
+    "name": {
+      "en": "of Physics and Technology",
+      "ru": "Физико-технический",
+      "kk": "Физика-техникалық"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1436",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1436",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1436",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of highly qualified specialists in the field of physics who have solid knowledge and are able to clearly and easily present the received basic knowledge on the main fundamental laws of nature, able to use modern knowledge in the field of theoretical and experimental physics to solve applied and innovative problems in research activities, as well as in other areas of science and technology.",
+      "ru": "Подготовка высококвалифицированных специалистов в области физики, обладающих прочными знаниями и способных четко и доступно излагать полученные базовые знания по основным фундаментальным законам природы, способных использовать современные знания в области теоретической и экспериментальной физики для решения прикладных и инновационных задач в научно-исследовательской деятельности, а также в других областях науки и техники.",
+      "kk": "Физика саласында терең білімі бар және табиғаттың негізгі іргелі заңдары бойынша алған нақты білімдерін түсінікті және жеңіл түрде жеткізе алатын, теориялық және эксперименттік физика бойынша заманауи білімдерін ғылыми-зерттеу қызметінде, сондай-ақ ғылым мен техниканың басқа салаларында қолданбалы және инновациялық мәселелерді шешу үшін пайдалана алатын физика саласындағы жоғарғы біліктілікті мамандар дайындау."
+    },
+    "outcomes": {
+      "en": "ON1 – to use knowledge about the role of science in the modern scientific picture of the world, understanding the essence of physical phenomena and processes, the role of physics in the formation of the worldview and human Outlook for practical activities;\nON2 – to classify and explain the fundamental laws and principles of physics underlying the modern scientific picture of the world for the interpretation and analysis of the content of scientific literature in the specialty;\nON3 – to analyze the results of measurements, to detect the relationship between the values, to use the results for their interpretation and to draw conclusions;\nON4 – to conduct experimental studies of various physical phenomena and processes, to determine the properties of matter and the parameters of the States of physical systems;\nON5 – solve standard problems in the specialty, build mathematical models of physical processes, build graphs and make animations to visualize the results;\nON6 – to use in pedagogical activity modern scientific developments in the field of physics and methods of teaching physics for formation of competences of pupils; to carry out physics lessons in secondary educational institutions with use of modern methods of teaching;\nON7 – to use information and communication technologies in professional activity; to use methods of analytical and numerical calculation of tasks, computer methods of data collection, storage and processing;\nON8 – to formulate and solve a practical problem, to operate with fundamental concepts, laws, laws and theories, to use scientific terminology and symbols confidently, to master the basic methods of scientific knowledge used in physics;\nON9 – to integrate fundamental knowledge of the specialty to ensure continuous self-education; to apply in practice professional knowledge of the theory and methods of scientific research;\nON10 – to organize the collection and interpretation of scientific information, to work in a team and independently, to manage the audience&#x27;s attention;\nON11 – to assess the essence and social significance of their future profession, to show a steady interest in it; to achieve the proper level of preparedness necessary for the further development of professional skills in the process of studying at the University;\nON12 – ability to continue education at the next level of the educational program (master&#x27;s degree), to use a foreign language in the professional field and in the international arena.",
+      "ru": "ON1 – использовать знание о роли науки в формировании представлении современной физической картины мира, понимание сущности физических явлений и процессов, роли физики в формировании мировоззрения и кругозора человека для осуществления практической деятельности;\nON2 – классифицировать и объяснить фундаментальные законы и принципы физики, лежащие в основе современной научной картины мира для интерпретации и анализа содержания научной литературы по специальности;\nON3 – анализировать результаты измерений, обнаруживать зависимость между величинами, использовать полученные результаты для их интерпретации и делать выводы и заключения;\nON4 – проводить экспериментальные исследования различных физических явлений и процессов, определять свойства вещества и параметры состояний физических систем;\nON5 – решать стандартные задачи по специальности, строить математические модели физических процессов, строить графики и делать анимации для визуализации полученных результатов;\nON6 – использовать в педагогической деятельности современные научные разработки в области физики и методики преподавания физики для формирования компетенций учащихся; проводить уроки физики в средних общеобразовательных учебных заведениях с использованием современных методов преподавания;\nON7 – использовать информационно-коммуникационные технологии в профессиональной деятельности; использовать методы аналитического и численного расчета задач, компьютерных методов сбора, хранения и обработки информации;\nON8 – сформулировать и решить практическую задачу, оперировать основополагающими понятиями, закономерностями, законами и теориями, уверенно использовать научную терминологию и символы, владеть основными методами научного познания, используемыми в физике;\nON9 – интегрировать фундаментальные знания по специальности для обеспечения непрерывного самообразования; применять на практике профессиональные знания теории и методов научных исследований;\nON10 – организовывать сбор и интерпретацию научной информации, работать в команде и самостоятельно, управлять вниманием аудитории;\nON11 – оценить сущность и социальную значимость своей будущей профессии, проявлять к ней устойчивый интерес; достигать должного уровня подготовленности, необходимого для дальнейшего освоения профессиональных умений в процессе обучения в вузе;\nON12 – способность продолжать обучение на следующей ступени образовательной программы (магистратура), использовать иностранный язык в профессиональной сфере деятельности и на международной арене.",
+      "kk": "ON1 әлемнің қазіргі физикалық бейнесін қалыптастырудағы ғылымның рөлі туралы білімді қолдану; физикалық құбылыстар мен процестердің мәнін түсіну, практикалық қызметті жүзеге асыру үшін қажет дүниетаным мен ой-өрісті қалыптастырудағы физиканың рөлін бағалау;\nON2 – мамандық бойынша ғылыми әдебиеттің мазмұнын талдау және интерпретациялау үшін әлемнің қазіргі ғылыми көрінісі негізінде жатқан физиканың іргелі заңдары мен принциптерін жіктеу және түсіндіру;\nON3 – өлшеу нәтижелерін талдау, шамалар арасындағы тәуелділікті анықтау, алынған нәтижелерді түсіндіру және қорытынды жасау;\nON4 – әр түрлі физикалық құбылыстар мен үдерістерге тәжірибелік зерттеулер жүргізу, заттың қасиеттері мен физикалық жүйелер жағдайының параметрлерін анықтау;\nON5 – мамандық бойынша стандартты есептерді шешу, физикалық процестердің математикалық моделін құру, алынған нәтижелерді визуализациялау үшін графика құру және анимация жасау;\nON6 – педагогикалық қызметте оқушылардың құзыреттілігін қалыптастыру үшін физика және физиканы оқыту әдістемесі саласындағы заманауи ғылыми әзірлемелерді қолдану; оқытудың заманауи әдістерін қолдану арқылы орта жалпы білім беретін оқу орындарында физика сабақтарын өткізу;\nON7 – кәсіби қызметте ақпараттық-коммуникациялық технологияларды қолдану; есептерді аналитикалық және сандық есептеу әдістерін, ақпаратты жинау, сақтау және өңдеудің компьютерлік әдістерін қолдану;\nON8 – практикалық тапсырманы тұжырымдау және шешу, негізгі ұғымдарға, заңдылықтарға, заңдар мен теорияларға сүйену, ғылыми терминология мен символдарды сенімді қолдану, физикада қолданылатын ғылыми танымның негізгі әдістерін меңгеру;\nON9 – өз бетінше ары қарай үздіксіз білім алуды қамтамасыз ету үшін мамандық бойынша іргелі білімді интеграциялау; ғылыми зерттеулердің теориясы мен әдістерін практикада қолдану;\nON10 – ғылыми ақпаратты жинау және түсіндіруді ұйымдастыру, командада жұмыс істеу және аудиторияның назарын басқару;\nON11 – болашақ мамандығының мәні мен әлеуметтік маңыздылығын бағалау, оған тұрақты қызығушылық таныту; ЖОО-да оқу үрдісінде кәсіби шеберлікті одан әрі дамыту үшін қажетті дайындық деңгейіне жету;\nON12 – білім беру бағдарламасының келесі сатысында (магистратура) оқуды жалғастыру, кәсіби қызмет саласында және халықаралық аренада шет тілін қолдануға қабілетті болуға."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1436",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

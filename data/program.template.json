@@ -1,0 +1,87 @@
+{
+  "slug": "demo-uni-6b00000-example-program",
+  "university": "demo-uni",
+  "code": "6B00000",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Example Program",
+    "ru": "Пример программы",
+    "kk": "Мысал бағдарлама"
+  },
+  "faculty": {
+    "slug": "demo-uni-example-faculty",
+    "name": {
+      "en": "Example Faculty"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [
+    "kk",
+    "ru"
+  ],
+  "durationYears": 4,
+  "credits": 240,
+  "isDemo": true,
+  "sources": [],
+  "sections": {
+    "overview": {
+      "en": "What the program is about, in 2-5 sentences."
+    },
+    "outcomes": {
+      "en": "1. What graduates can do.\n2. ..."
+    },
+    "curriculum": {
+      "en": "Main subject areas and notable courses."
+    },
+    "careers": {
+      "en": "Typical jobs and employers."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "grant",
+      "subjectCombinations": [
+        [
+          "math",
+          "physics"
+        ]
+      ],
+      "minTotalScore": null,
+      "minSubjectScores": null,
+      "notes": "Replace with the official rule and its source.",
+      "sourceUrl": null,
+      "collectedAt": null,
+      "isDemo": true
+    }
+  ],
+  "courses": [
+    {
+      "name": {
+        "en": "Example Course"
+      },
+      "semester": 1,
+      "credits": 5,
+      "sourceUrl": null,
+      "collectedAt": null,
+      "isDemo": true
+    }
+  ],
+  "careers": [
+    {
+      "slug": "example-career",
+      "name": {
+        "en": "Example Career"
+      },
+      "onetCode": null,
+      "escoUri": null,
+      "iscoCode": null,
+      "sourceUrl": null,
+      "collectedAt": null,
+      "isDemo": true
+    }
+  ],
+  "skills": [],
+  "faq": []
+}

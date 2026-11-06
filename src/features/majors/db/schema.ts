@@ -95,6 +95,8 @@ export const admissionRequirements = pgTable(
       .references(() => programs.id, { onDelete: "cascade" }),
     year: integer("year").notNull(),
     exam: text("exam").notNull(), // e.g. "UNT"
+    // State-grant and paid places can have different minimum scores.
+    track: text("track").notNull().default("any"), // grant | paid | any
     subjectCombinations: jsonb("subject_combinations").$type<string[][]>().notNull().default([]),
     minTotalScore: integer("min_total_score"), // null = unknown, not "no minimum"
     minSubjectScores: jsonb("min_subject_scores").$type<Record<string, number>>(),
@@ -102,7 +104,7 @@ export const admissionRequirements = pgTable(
     ...provenance,
   },
   (t) => [
-    uniqueIndex("admission_program_year_exam_idx").on(t.programId, t.year, t.exam),
+    uniqueIndex("admission_program_year_exam_track_idx").on(t.programId, t.year, t.exam, t.track),
     index("admission_year_exam_idx").on(t.year, t.exam),
   ]
 );

@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b03107-psychology",
+  "university": "kaznu",
+  "code": "6B03107",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Psychology",
+    "ru": "Психология",
+    "kk": "Психология"
+  },
+  "faculty": {
+    "slug": "kaznu-philosophy-and-political-science",
+    "name": {
+      "en": "Philosophy and Political Science",
+      "ru": "Философии и политологии",
+      "kk": "Философия және саясаттану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1355",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1355",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1355",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "To provide training of competent specialists capable of synthesizing general professional and specialized knowledge (including innovative ones) into practice in the field of professional psychological activity; to carry out a wide range of applied activities (psychological, counseling, rehabilitation, etc.) in the fields of education, business, healthcare, services, in military and specialized organizations, centers and services.",
+      "ru": "Обеспечить подготовку компетентных специалистов, способных синтезировать общие профессиональные и специализированные знания (в том числе и инновационные) в практику в области профессиональной психологической деятельности; осуществлять широкий спектр прикладной деятельности (психологической, консультативной, реабилитационной и др.) в сферах образования, бизнеса, здравоохранения, услуг, в военных и специализированных организациях, центрах и службах.",
+      "kk": "Кәсіптік психологиялық қызмет саласындағы практикаға жалпы кәсіптік және мамандандырылған білімді (соның ішінде инновациялық) синтездеуге және білім беру, бизнес, денсаулық сақтау, қызмет көрсету салаларында, әскери және мамандандырылған ұйымдарда, орталықтар мен қызметтерде қолданбалы қызметтің кең спектрін (психологиялық, консультациялық, оңалту және т.б.) жүзеге асыруға қабілетті білікті мамандарды даярлауды қамтамасыз ету."
+    },
+    "outcomes": {
+      "en": "1. To reproduce the system of philosophical and educational ideas of thinkers of the past centuries, basic knowledge of the social and humanitarian profile, including the basic patterns and trends of the historical development of scientific knowledge, the main psychological paradigms, the main branches, approaches, theories, directions and scientific schools of psychology.\n2.Demonstrate an understanding of the origins and continuity of the Kazakh statehood; social concepts and phenomena; current trends and policies in the field of entrepreneurship, environmental safety; fundamentals of the fight against corruption and financial literacy.\n3. To characterize the fundamental laws of the psyche, its development, mental processes, states, properties in norm and pathology in accordance with the accepted classification.\n4.To analyze and evaluate information about the brain, psyche and consciousness, psychological features and patterns of personality development and functioning in the study of psychological phenomena.\n5.To analyze the specifics of human mental functioning taking into account age, gender, social, cultural, ethnic, individual characteristics, factors of ontogenetic development, family development and organizational and psychological conditions.\n6.Use psychodiagnostic and experimental methods and techniques that correspond to the goals of the situation, with subsequent skills of quantitative and qualitative data processing, including with the help of ICT, the ability to interpret them, formulate a psychological conclusion.\n7.Demonstrate the ability to conduct psychological research and experiment based on the application of general scientific and specifically psychological research methods.\n8.To take into account in practical work the general and particular psychological patterns of changes and restoration of mental activity, the psychophysiological state in normal and in various pathological conditions and developmental anomalies.\n9.To carry out psychological activities as part of psychological services in the field of mass and inclusive education, business, production, healthcare, military, political and law enforcement agencies based on knowledge of languages, branches of psychology and taking into account factors of personality development, gender identity, national psychological characteristics, socio-cultural differences and the specifics of ontogenesis.\n10.Apply procedures for providing psychological assistance to an personality and a group using psychodiagnostics, counseling, psychotherapy, psychocorrection, training, coaching, mediation and negotiation technologies, organizational and psychological methods and supervision.\n11.To implement methods of psychoprophylaxis, psychohygiena, crisis psychotherapy and rehabilitation under stress, for suicidal behavior, disorders associated with emergency and crisis situations.\n12.Correctly express and reasonably solve emerging professional problems in accordance with the legislation of the Republic of Kazakhstan, the Code of professional ethics of a psychologist, universal values of tolerance and support based on sustainable professional motivation.",
+      "ru": "1.Воспроизводить систему философско-просветительских идей мыслителей прошлого, базовые знания общественно-гуманитарного профиля, в т.ч. об основных закономерностях и тенденциях исторического развития научных знаний, об основных психологических парадигмах, основных отраслях, подходах, теориях, направлениях и научных школах психологии.\n2.Демонстрировать понимание истоков и преемственности казахской государственности; социальных понятий и феноменов; современных тенденций и политики в области предпринимательства, экологической безопасности; основ борьбы с коррупцией и финансовой грамотности.\n3. Характеризовать фундаментальные закономерности психики, ее развития, психических процессов, состояний, свойств в норме и патологии в соответствии с принятой классификацией.\n4.Осуществлять анализ и оценку информации о мозге, психике и сознании; психологических особенностях и закономерностях развития и функционирования личности в исследовании психологических феноменов.\n5.Анализировать специфику психического функционирования человека с учётом возрастных, гендерных, социальных, культурных, этнических, индивидуальных особенностей, факторов онтогенетического развития, развития в семье и организационно-психологических условий.\n6.Использовать психодиагностические и экспериментальные методы и методики, соответствующие целям ситуации, с последующими навыками количественной и качественной обработки данных, в т.ч. с помощью ИКТ, умением их интерпретировать, формулировать психологическое заключение.\n7.Демонстрировать способности проведения психологических исследований и эксперимента на основе применения общенаучных и конкретно психологических методов исследования.\n8.Учитывать в практической работе общие и частные психологические закономерности изменений и восстановления психической деятельности, психофизиологического состояния в норме и при различных патологических состояниях и аномалиях развития.\n9.Осуществлять психологическую деятельность в составе психологических служб сферы массового и инклюзивного образования, бизнеса, производства, здравоохранения, военных, политических и силовых структур на основе знания языков, отраслей психологии и с учетом факторов развития индивидуальности, гендерной идентичности, национально-психологических особенностей, социально-культурных отличий и специфики онтогенеза.\n10.Применять процедуры оказания психологической помощи личности и группе с использованием психодиагностики, консультирования, психотерапии, психокоррекции, тренинга, коучинга, технологий медиации и переговоров, организационно-психологических методов и супервизии.\n11.Реализовывать методы психопрофилактики, психогигиены, кризисной психотерапии и реабилитации при стрессе, суицидальном поведении, расстройствах, связанных с чрезвычайными и кризисными ситуациями.\n12.Корректно выражать и аргументированно решать возникающие профессиональные проблемы в соответствии с законодательством РК, кодексом профессиональной этики психолога, общечеловеческих ценностей толерантности и поддержки на основе устойчивой профессиональной мотивации.",
+      "kk": "1.Өткен ғасырлар ойшылдарының философиялық-ағартушылық идеяларының жүйесін; әлеуметтік-гуманитарлық бейіннің, оның ішінде ғылыми білімнің тарихи дамуының негізгі заңдылықтары мен тенденцияларын, негізгі психологиялық парадигмалар, негізгі салалар, тәсілдер, теориялар, психологияның бағыттары мен ғылыми мектептері туралы, негізгі білімдерін жаңғырту.\n2.Қазақ мемлекеттілігінің бастауы мен сабақтастығын; әлеуметтік ұғымдар мен құбылыстарды; кәсіпкерлік, экологиялық қауіпсіздік саласындағы заманауи үрдістер мен саясатты; сыбайлас жемқорлыққа қарсы күрес және қаржылық сауаттылықтың негіздері жайлы түсініктерді көрсету.\n3. абылданған классификацияға сәйкес психиканың негізгі заңдылықтарын, оның дамуын, психикалық процестерін, күйлерін, қалыпты және патологиялық жағдайдағы қасиеттерін сипаттау.\n4.сихологиялық құбылыстарды зерттеуде ми, психика мен сана туралы, психологиялық ерекшеліктер мен тұлғаның дамуы мен жұмыс істеу заңдылықтары туралы ақпаратты талдау және бағалау.\n5.Жасерекшелік, гендерлік, әлеуметтік, мәдени, жеке даралық, этникалық ерекшеліктерін, онтогенетикалық даму факторларын, отбасындағы даму және ұйымдастырушылық-психологиялық жағдайларды ескере отырып, адамның психикалық қызметінің ерекшелігін талдау.\n6.Жағдайдың мақсаттарына сәйкес келетін психодиагностикалық және эксперименттік әдістер мен әдістемелерді деректерді сандық және сапалық өңдеудің кейінгі дағдыларымен, оның ішінде АКТ көмегімен, оларды түсіндіре білуімен, психологиялық қорытынды тұжырымдай білуімен қолдану.\n7.Жалпы ғылыми және нақты психологиялық зерттеу әдістерін қолдану негізінде психологиялық зерттеулер мен эксперимент жүргізу қабілеттерін көрсету.\n8.Практикалық жұмыста қалыпты жағдайда және әртүрлі патологиялық жағдайларда және даму аномалияларында психикалық әрекеттің, психофизиологиялық жағдайдың өзгеруі мен қалпына келуінің жалпы және арнайы психологиялық заңдылықтарын ескеру.\n9.Жаппай және инклюзивті білім беру саласында, бизнес, өндіріс, денсаулық сақтау, әскери, саяси салаларда және күштік құрылымдардың психологиялық қызметтерінің құрамында тілдерді, психологиялық қызметті психология салаларын білу негізінде және даралықты, гендерлік сәйкестікті, ұлттық-психологиялық ерекшеліктерді, әлеуметтік-мәдени айырмашылықтарды және онтогенез ерекшеліктерін дамыту факторларын ескере отырып жүзеге асыру.\n10.Психодиагностика, кеңес беру, психотерапия, психокоррекция, тренинг, коучинг, медиация және келіссөздер технологияларды, ұйымдастырушылық-психологиялық әдістер мен супервизияны пайдалана отырып, жеке тұлға мен топқа психологиялық көмек көрсету рәсімдерін қолдану.\n11.Стресс, суицидтік мінез-құлық, төтенше және дағдарыстық жағдайларға байланысты бұзылуларды қалпына келтіру психопрофилактика, психогигиена, дағдарыстық психотерапия және оңалту әдістерін енгізу.\n12.ҚР заңнамасына, психологтың кәсіби этика кодексіне, төзімділік пен қолдаудың жалпыадамзаттық құндылықтарына сәйкес туындайтын кәсіби мәселелерді тұрақты кәсіби уәждеме негізінде дұрыс көрсету және дәлелді түрде шешу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1355",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

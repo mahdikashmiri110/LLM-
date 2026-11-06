@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06102-information-systems",
+  "university": "kaznu",
+  "code": "6B06102",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Information Systems",
+    "ru": "Информационные системы",
+    "kk": "Ақпараттық жүйелер"
+  },
+  "faculty": {
+    "slug": "kaznu-information-technology-and-artificial-intelligence",
+    "name": {
+      "en": "Information Technology and Artificial Intelligence",
+      "ru": "Информационных технологий и искусственного интеллекта",
+      "kk": "Ақпараттық технологиялар және жасанды интеллект"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1728",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1728",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1728",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The goal of the educational program in the specialty 6B06102 – \"Information Systems\" is to train qualified specialists capable of developing, implementing, and maintaining various types of information systems, including intelligent systems and machine learning-based solutions, while adhering to high professional and ethical standards",
+      "ru": "Цель образовательной программы по специальности 6В06102 — «Информационные системы» заключается в подготовке компетентных специалистов, способных разрабатывать, внедрять и сопровождать информационные системы различного назначения, включая интеллектуальные системы и решения на основе машинного обучения, соблюдая высокие профессиональные и этические стандарты.",
+      "kk": "6В06102 – «Ақпараттық жүйелер» білім беру бағдарламасының мақсаты – түрлі мақсаттағы ақпараттық жүйелерді, соның ішінде зияткерлік жүйелер мен машиналық оқытуға негізделген шешімдерді әзірлеу, ендіру және сүйемелдеуді жүзеге асыра алатын, жоғары кәсіби және этикалық стандарттарды сақтайтын білікті мамандарды даярлау."
+    },
+    "outcomes": {
+      "en": "1.To characterize the main components of the management and marketing system to account for economic and material flows in order to make effective decisions.\n2.Develop and implement natural language processing components using modern algorithms and NLP technologies.\n3.To make decisions in matters relating to the field of information systems, taking into account the basic laws of the functioning and development of nature and society, socio-economic, socio-legal, ethical, political aspects and using linguistic knowledge to solve problems in an interdisciplinary and multilingual environment.\n4.Development of management algorithms for effective organization and automation of business processes.\n5.Develop and modernize the components of the IC using various approaches and programming technologies.\n6.Design and implement telecommunications infrastructure based on the objectives and scope of the organization.\n7.Understand the principles of organizing and protecting data in order to design data warehouses that comply with the principles of integrity, consistency and uniqueness.\n8.Design the components of information systems and their interrelations with the use of modeling and design technologies.\n9.Use algorithms and data mining tools to extract information for effective decision making.\n10.To model economic and technical systems using mathematical methods and physical laws.\n11.Analyze the role of IT in an enterprise to increase business competitiveness, structure IP-related actions using IP management approaches and strategies to maximize the impact of IP on improving enterprise competitiveness.\n12.Describe the main stages and methods of machine learning, as well as the key components and architectures of neural networks for solving applied problems in various fields.",
+      "ru": "1.Характеризовать основные компоненты системы менеджмента и маркетинга для учета экономических и материальных потоков с целью принятия эффективных решений\n2.Разрабатывать и внедрять компоненты обработки естественного языка с использованием современных алгоритмов и технологий NLP\n3.Принимать решения в вопросах, касающихся области информационных систем, с учетом основных закономерностей функционирования и развития природы и общества, социально-экономических, общественно-правовых, этических, политических аспектов и с использованием языковых знаний для решения задач в междисциплинарной и полиязычной среде.\n4.Разработка алгоритмов управления для эффективной организации и автоматизации бизнес-процессов.\n5.Разрабатывать и модернизировать компоненты ИС с использованием различных подходов и технологий программирования.\n6.Проектировать и внедрять телекоммуникационную инфраструктуру исходя из задач и масштабов организации.\n7.Понимать принципы организации и защиты данных с целью проектирования хранилищ данных, соответсвующих принципам целостности, непротиворечивости и уникальности.\n8.Проектировать компоненты информационных систем и их взаимосвязи с использованием технологий моделирования и проектирования.\n9.Использовать алгоритмы и инструменты интеллектуального анализа данных с целью выделения информации для эффективного принятия решений.\n10.Моделировать экономические и технические системы с использованием математических методов и физических законов\n11.Анализировать роль ИТ в предприятии для повышения конкурентноспособности бизнеса, структурировать действия, связанные с ИС с использованием подходов и стратегий управления ИС для максимизации влияния ИС на повышение конкурентоспособности предприятия.\n12.Характеризовать основные этапы и методы машинного обучения, а также ключевые компоненты и архитектуры нейронных сетей для решения прикладных задач в различных отраслях",
+      "kk": "1.Тиімді шешімдер қабылдау мақсатында экономикалық және материалдық ағындарды есепке алу үшін менеджмент пен маркетинг жүйесінің негізгі компоненттерін сипаттау\n2.Табиғи тілді өңдеу компоненттерін қазіргі заманғы алгоритмдерді және NLP технологияларын қолданып дайындау және ендіру.\n3.Табиғат пен қоғамның дамуының негізгі заңдылықтарын, әлеуметтік-экономикалық, әлеуметтік-құқықтық, этикалық, саяси аспектілерді және пәнаралық және көп тілді ортадағы проблемаларды шешу үшін тілдік білімді пайдалануды ескере отырып, ақпараттық жүйелер саласындағы мәселелер бойынша шешімдер қабылдау.\n4.Бизнес-процестерді тиімді ұйымдастыру және автоматтандыру үшін басқару алгоритмдерін әзірлеу\n5.Әртүрлі тәсілдер мен программалау технологияларын қолдана отырып, АЖ компоненттерін жобалау және жетілдіру.\n6.Ұйым мақсаттары мен ауқымына негізделген телекоммуникациялық инфрақұрылымды жобалау және іске асыру\n7.Біртұтастық, дәйектілік және бірегейлік қағидаттарына сәйкес келетін деректер қоймаларын жобалау үшін деректерді қорғау және ұйымдастыру принциптерін түсіну.\n8.Модельдеу және жобалау технологияларын қолдана отырып, ақпараттық жүйенің компоненттерін және олардың өзара байланыстарын жобалау.\n9.Ақпаратты бөлу мақсатында тиімді шешім қабылдау үшін деректерді интеллектуалды талдаудың алгоритмдері мен құралдарын пайдалану.\n10.Математикалық әдістер мен физикалық заңдарды қолдана отырып, экономикалық және техникалық жүйелерді модельдеу.\n11.Бизнестің бәсекеге қабілеттілікті арттыру үшін кәсіпорындағы АЖ-нің рөлін талдау, кәсіпорынның бәсекеге қабілеттілігін арттыруға АЖ-нің әсерін барынша арттыру үшін АЖ-нің басқару тәсілдері мен стратегияларын пайдалана отырып, АЖ-мен байланысты әрекеттерді құрылымдау.\n12.Машиналық оқытудың негізгі кезеңдері мен әдістерін, сондай-ақ қолданбалы есептерді шешу үшін нейрондық желілердің негізгі компоненттері мен архитектураларын сипаттау."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1728",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

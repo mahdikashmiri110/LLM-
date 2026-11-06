@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05202-ecology",
+  "university": "kaznu",
+  "code": "6B05202",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Ecology",
+    "ru": "Экология",
+    "kk": "Экология"
+  },
+  "faculty": {
+    "slug": "kaznu-geography-and-environmental-sciences",
+    "name": {
+      "en": "Geography and Environmental Sciences",
+      "ru": "Географии и природопользования",
+      "kk": "География және табиғатты пайдалану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1632",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1632",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1632",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of competitive ecologists with fundamental basic knowledge in the field of environmental management, environmental protection and able to apply them in various sectors of the economy and public administration.",
+      "ru": "Подготовка конкурентоспособных экологов, обладающих фундаментальными базовыми знаниями в области рационального природопользования, охраны окружающей среды и способных применять их в различных отраслях экономики и органах государственного управления.",
+      "kk": "Табиғатты тиімді пайдалану, қоршаған ортаны қорғау саласында іргелі, базалық білімі бар және оларды экономиканың түрлі салаларында және мемлекеттік басқару органдарында қолдануға бәсекеге қабілетті экологтарды даярлау."
+    },
+    "outcomes": {
+      "en": "1. Apply the basic laws and regularities of natural science in interdisciplinary environmental research, taking into account the anthropogenic impact on the Earth&#x27;s geosphere;\n2. Analyze the processes of mass transfer and distribution of chemical elements between living organisms and the environment, taking into account the factors of chemical toxicity, the occurrence and forms of the toxic process;\n3. Apply software methods and artificial intelligence tools based on mathematical, information and cartographic technologies to assess the state of the environment, ecological zoning and geoecological study;\n4. Analyze and evaluate the environmental safety of the habitat to ensure the functioning of the green economy based on world best practices.\n5. Analyze the current state of the environment in order to preserve the biodiversity of ecosystems;\n6. To monitor the state of environmental situations at the global, regional and local levels by modern methods of laboratory and field research using physico-chemical, biological and geoecological methods;\n7. To assess the socio-ecological state of urbanized territories and human activity as a biological and social individual;\n8. Select the necessary nano-bio- and other environmental protection technologies to reduce the level of exposure to pollutants in order to achieve environmental quality standards;\n9. To carry out an environmental assessment, expertise, audit of planned and implemented economic activities for compliance with regulatory requirements of environmental legislation, as well as mastering the skills of maintaining environmental documentation of the enterprise and reporting in the field of environmental protection;\n10. Identify ecological features of the soil cover, patterns of soil formation and causes of degradation, erosion and desertification with the development of soil protection measures;\n11. Select methods of atmospheric air protection, wastewater treatment, recycling and disposal of production and consumption waste based on calculations;\n12. To be guided by the laws of socio-humanitarian development of modern society, trends in human-nature interaction, to find ways to stabilize socio-ecological relations and the formation of a healthy lifestyle, development of an inclusive approach, linguocultural education, the use of information and communication technologies in professional activities.",
+      "ru": "1. Применять основные законы и закономерности естествознания в междисциплинарных экологических исследованиях с учетом антропогенного влияния на геосферы Земли;\n2. Анализировать процессы массообмена и распределения химических элементов между живыми организмами и окружающей средой с учетом факторов химической токсичности, возникновения и форм токсического процесса;\n3. Применять методы программного обеспечения и инструментов искусственного интеллекта на основе математических, информационных и картографических технологий для оценки состояния окружающей среды, экологического районирование и геоэкологической изученности;\n4. Анализировать и оценивать экологическую безопасность среды обитания для обеспечение функционирование зеленой экономики на основе передового мирового опыта;\n5. Анализировать современное состояние окружающей среды с целью сохранения биоразнообразия экосистем;\n6. Проводить мониторинг состояния экологических ситуаций глобального, регионального и локального уровней современными методами лабораторных и полевых исследований с использованием физико-химических, биологических и геоэкологических методов;\n7. Оценивать социально-экологическое состояние урбанизированных территорий и жизнедеятельность человека как биологического и социального индивидуума;\n8. Выбирать необходимые нано- био- и другие средозащитные технологии для снижения уровня воздействия эмиссий загрязняющих веществ с целью достижения стандартов качества окружающей среды;\n9. Проводить экологическую оценку, экспертизу, аудит планируемой и реализуемой хозяйственной деятельности на соответствия нормативным требованиям природоохранного законодательства, а также освоение навыков ведения экологической документации предприятия и отчетности в сфере охраны окружающей среды;\n10. Выявлять экологические особенности почвенного покрова, закономерности формирования почв и причины деградации, эрозии и опустынивании с разработкой мероприятий по охране почв;\n11. Подбирать на основе расчетов методы защиты атмосферного воздуха, очистки сточных вод, переработки и утилизации отходов производство и потребления;\n12. Руководствоваться законами социально-гуманитарного развития современного общества, тенденциями взаимодействия человека и природы, для поиска путей стабилизации социально-экологических отношений и формирования здорового образа жизни, развивать подход, ориентированный на инклюзию, использовать лингвокультурологические знания, информационно-коммуникационные технологии в профессиональной деятельности.",
+      "kk": "1. Жердің геосфераларына антропогендік әсерді ескере отырып, пәнаралық экологиялық зерттеулерде жаратылыстану ғылымының негізгі заңдары мен заңдылықтарын қолдану;\n2. Химиялық уыттылық факторларын, уытты процестің пайда болуы мен нысандарын ескере отырып, Тірі организмдер мен қоршаған орта арасындағы химиялық элементтердің масса алмасу және таралу процестерін талдау;\n3. Қоршаған ортаның жай-күйін және геоэкологиялық зерделеуді бағалау үшін математикалық, геоақпараттық және картографиялық технологиялар негізінде бағдарламалық қамтамасыз ету әдістерін және жасанды интеллект құралдарын қолдану;\n4. Озық әлемдік тәжірибе негізінде жасыл экономиканың жұмыс істеуін қамтамасыз ету үшін тіршілік ортасының экологиялық қауіпсіздігін талдау және бағалау;\n5. Экожүйелердің биоәртүрлілігін сақтау мақсатында қоршаған ортаның қазіргі жай-күйін талдау;\n6. Физика-химиялық, биологиялық және геоэкологиялық әдістерді пайдалана отырып, зертханалық және далалық зерттеулердің қазіргі заманғы әдістерімен жаһандық, өңірлік және жергілікті деңгейлердегі экологиялық жағдайлардың жай-күйіне мониторинг жүргізу;\n7. Урбанизацияланған аумақтардың әлеуметтік-экологиялық жағдайын, биологиялық және әлеуметтік тұлға ретінде адамның өмірін бағалау;\n8. Қоршаған орта сапасының стандарттарына қол жеткізу үшін ластаушы заттар эмиссияларының әсер ету деңгейін төмендету үшін қажетті нано - био және басқа да қоршаған ортаны қорғау технологияларын таңдау;\n9. Экологиялық заңнаманың нормативтік талаптарына сәйкестігін анықтау үшін жоспарланған және іске асырылатын шаруашылық қызметке экологиялық бағалау, сараптама жүргізу, сондай-ақ кәсіпорынның экологиялық құжаттамасын әзірлеу және қоршаған ортаны қорғау саласындағы есептілік жүргізу дағдыларын меңгеру;\n10. Топырақты қорғау жөніндегі іс-шараларды әзірлей отырып, топырақ жамылғысының экологиялық ерекшеліктерін, топырақтың қалыптасу заңдылықтарын және тозу, эрозия және шөлейттену себептерін анықтау;\n11. Есептеу негізінде атмосфералық ауаны қорғау, сарқынды суларды тазарту, қалдықтарды өңдеу және кәдеге жарату, өндіру және тұтыну әдістерін таңдау;\n12. Қазіргі қоғамның әлеуметтік-гуманитарлық даму заңдарын, адам мен табиғаттың өзара әрекеттесу тенденцияларын басшылыққа алу, әлеуметтік-экологиялық қатынастарды тұрақтандыру жолдарын іздеу және салауатты өмір салтын қалыптастыру, инклюзияға бағытталған көзқарасты дамыту, лингвомәдени білім, ақпараттық және коммуникациялық технологияларды кәсіби қызметте пайдалану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1632",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

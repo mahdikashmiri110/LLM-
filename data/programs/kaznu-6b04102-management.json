@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b04102-management",
+  "university": "kaznu",
+  "code": "6B04102",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Management",
+    "ru": "Менеджмент",
+    "kk": "Менеджмент"
+  },
+  "faculty": {
+    "slug": "kaznu-high-school-of-economics-and-business",
+    "name": {
+      "en": "High School of Economics and Business",
+      "ru": "Высшая школа экономики и бизнеса",
+      "kk": "Экономика және бизнес жоғары мектебі"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1447",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1447",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1447",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The educational program is aimed at training specialists in the field of management in various fields of activity, capable of competently organizing production and business processes, building a strategy for positioning an organization in the domestic and international spaces for commercial organizations, national companies and government agencies.",
+      "ru": "Образовательная программа направлена на подготовку специалистов в области управления различными сферами деятельности, способных грамотно организовать производственные и деловые процессы, выстраивать стратегию позиционирования организации на отечественном и международном пространствах для коммерческих организаций, национальных компаний и государственных структур.",
+      "kk": "Білім беру бағдарламасы коммерциялық ұйымдар, ұлттық компаниялар мен мемлекеттік құрылымдар үшін отандық және халықаралық кеңістіктерде өндірістік және іскерлік үрдістерді сауатты ұйымдастыруға, ұйымның позициялау стратегиясын құруға қабілетті әр түрлі қызмет салаларын басқару саласында мамандарды даярлау болып табылады."
+    },
+    "outcomes": {
+      "en": "1. Prepare reports on the financial and economic activities of the organization, compile statistical reports and offer recommendations for improving the organization based on the methods and tools studied.\n2. Apply methods and tools of financial reporting analysis and financial forecasting; evaluation of investment projects; accounting and distribution of costs, calculation and analysis of production costs; organization of planning of operational (production) activities to assess the activities of the organization.\n3. Analyze the state of the macroeconomic environment, the dynamics of its change, trends in the development of industry markets to assess their impact on state and commercial organizations.\n4. Develop measures to increase production profitability, competitiveness of products, labor productivity.\n5. Collect, systematize and process source data, including large arrays (Big Data), necessary for calculating socio-economic indicators and analyzing the effectiveness of the organization, projects and business processes using modern digital business analytics tools.\n6.Develop corporate, competitive, and functional organization development strategies; analyze the industry’s competitive sphere to model and optimize business processes.\n7. Analyze and interpret financial, accounting and other information, including data from digital information systems, using business intelligence and data visualization tools to make informed management decisions.\n8. Apply the regulatory framework governing the registration process and the beginning of the enterprise in various organizational and legal forms and areas of activity, principles of organization of business planning.\n9. Build a company&#x27;s investment portfolio based on fundamental and technical market analysis and risk assessment\n10. Argumentate decisions made and explain their consequences, explain managerial decisions, motivate and motivate staff, taking into account sociocultural differences between people in their professional activities; apply rational methods and means of business communication.\n11. Build an organizational structure, draw up a staffing table taking into account the needs of the business strategy and operating model, determine the areas of responsibility of employees and departments (regulations, job descriptions / job descriptions).\n12. Choose and apply statistical, economic and mathematical methods and marketing research methods to develop business plans for the creation and development of new organizations (areas of activity, innovative products, etc.).",
+      "ru": "1. Готовить отчеты о финансово-хозяйственной деятельности организации, составлять статистическую отчетность и предлагать рекомендации по улучшению деятельности организации на основе изученных методов и инструментов.\n2. Применять методы и инструменты анализа финансовой отчетности и финансового прогнозирования; оценки инвестиционных проектов; учета и распределения затрат, калькулирования и анализа себестоимости продукции; организации планирования операционной (производственной) деятельности для оценки деятельности организации.\n3. Анализировать состояние макроэкономической среды, динамику её изменения, тенденции развития отраслевых рынков для оценки их влияния на государственные и коммерческие организации.\n4. Разрабатывать меры по повышению рентабельности производства, конкурентоспособности выпускаемой продукции, производительности труда.\n5. Собирать, систематизировать и обрабатывать исходные данные, включая большие массивы (Big Data), необходимые для расчета социально-экономических показателей и анализа эффективности деятельности организации, проектов и бизнес-процессов с использованием современных цифровых инструментов бизнес-аналитики.\n6. Разрабатывать корпоративные, конкурентные и функциональные стратегии развития организации; проводить анализ конкурентной сферы отрасли для моделирования и оптимизации бизнес-процессов.\n7. Анализировать и интерпретировать финансовую, бухгалтерскую и иную информацию, включая данные из цифровых информационных систем, с использованием инструментов бизнес-аналитики и визуализации данных для принятия обоснованных управленческих решений.\n8. Применять нормативно-правовую базу, регламентирующую процесс регистрации и начало деятельности предприятия в различных организационно- правовых формах и сферах деятельности, принципы организации бизнес-планирования.\n9. Формировать инвестиционный портфель компании на основе проведения фундаментального и технического анализа рынка и оценки рисков\n10. Аргументировать принятые решения и объяснять их последствия, объяснять управленческие решения, заинтересовывать и мотивировать персонал, учитывая социокультурные различия между людьми в профессиональной деятельности; применять рациональные методы и средства осуществления деловых коммуникаций.\n11. Выстраивать организационную структуру, составлять штатное расписание с учетом потребностей бизнес-стратегии и операционной модели, определять зоны ответственности работников и подразделений (положения, должностные инструкции/описания должностей).\n12. Выбирать и применять статистические, экономико-математических методы и методы маркетингового исследования для разработки бизнес-планов создания и развития новых организаций (направлений деятельности, инновационных продуктов и т.п.).",
+      "kk": "1. Ұйымның қаржы-шаруашылық қызметі туралы есептер дайындау, статистикалық есептілікті құру және зерттелген әдістер мен құралдар негізінде ұйымның қызметін жақсарту бойынша ұсыныстар құрастыру.\n2. Қаржылық есептілікті және қаржылық болжауды талдау әдістері мен құралдарын қолдану; инвестициялық жобаларды бағалау; шығындарды есептеу және бөлу, өнімнің өзіндік құнын калькуляциялау және талдау; ұйымның қызметін бағалау үшін операциялық (өндірістік) қызметті жоспарлауды ұйымдастыру.\n3. Макроэкономикалық ортаның жай-күйін, оның өзгеру серпінін, мемлекеттік және коммерциялық ұйымдарға әсерін бағалау мақсатында салалық нарықтардың даму үрдістерін талдау.\n4.Өндірістің рентабельділігін, шығарылатын өнімнің бәсекеге қабілеттілігін, еңбек өнімділігін арттыру бойынша шараларды әзірлеу.\n5. Заманауи цифрлық бизнес-аналитика құралдарын пайдалана отырып, әлеуметтік-экономикалық көрсеткіштерді есептеу және ұйымның, жобалардың және бизнес-процестердің тиімділігін талдау үшін қажетті бастапқы деректерді, соның ішінде үлкен массивтерді (Big Data) жинау, жүйелеу және өңдеу.\n6. Ұйымның корпоративтік, бәсекелестік және функционалдық даму стратегияларын құрастыру; бизнес-процестерді модельдеу және оңтайландыру үшін саланың бәсекелестік деңгейіне талдау жүргізу.\n7.Сандық ақпараттық жүйелерден алынған деректерді қоса, қаржылық, бухгалтерлік және басқа ақпаратты талдау және түсіндіру, бизнес-талдау және деректерді визуализациялау құралдарын пайдалана отырып, негізделген басқару шешімдерін қабылдау үшін пайдалану.\n8. Түрлі ұйымдық-құқықтық формада және қызмет салаларында кәсіпорын қызметінің басталуы мен тіркеу процесін регламенттейтін нормативтік - құқықтық базаны, бизнес-жоспарлауды ұйымдастыру принциптерін қолдану.\n9. Нарыққа іргелі және техникалық талдау жүргізу және тәуекелдерді бағалау негізінде компанияның инвестициялық портфелін қалыптастыру.\n10.Қабылданған шешімдерді жүзеге асыру және олардың салдарын түсіндіру, кәсіби қызметтегі адамдар арасындағы әлеуметтік-мәдени айырмашылықтарды ескере отырып, қызметкерлерді ынталандыру және қызықтыру; іскерлік коммуникацияларды жүзеге асырудың тиімді әдістері мен құралдарын қолдану.\n11. Ұйымның бизнес-стратегиясының және операциялық модельінің қажеттілігін ескере отырып, ұйымдық құрылымды, штаттық кестені құру, қызметкерлер мен бөлімшелердің жауапкершілік аймағын анықтау (ережелер, лауазымдық нұсқаулықтар/лауазымдардың сипаттамасы).\n12. Жаңа ұйымдарды құру мен дамытудың бизнес-жоспарларын әзірлеу үшін маркетингтік зерттеудің әдістерін, статистикалық, экономикалық-математикалық әдістерді таңдау және қолдану (қызмет бағыттары бойынша, инновациялық өнімдер және т.б.)."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1447",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

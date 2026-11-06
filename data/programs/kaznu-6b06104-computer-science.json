@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06104-computer-science",
+  "university": "kaznu",
+  "code": "6B06104",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Computer Science",
+    "ru": "Компьютерные науки",
+    "kk": "Компьютерлік ғылымдар"
+  },
+  "faculty": {
+    "slug": "kaznu-information-technology-and-artificial-intelligence",
+    "name": {
+      "en": "Information Technology and Artificial Intelligence",
+      "ru": "Информационных технологий и искусственного интеллекта",
+      "kk": "Ақпараттық технологиялар және жасанды интеллект"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1730",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1730",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1730",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The aim of the educational program 6B06104 – Computer Science is to prepare competitive, competent specialists in the field of modern technology for designing and developing software, artificial intelligence for implementing computer vision algorithms and big data analysis, development high-performance computing systems based on parallel algorithms.",
+      "ru": "Целью образовательной программы 6B06104 – Компьютерные науки является подготовка конкурентоспособных, компетентных специалистов в области современных технологии проектирования и разработки программного обеспечения, разработки новых способов применения компьютерных систем, создания эффективных способов решения вычислительных задач.",
+      "kk": "\"6B06104 - Компьютерлік ғылымдар\" білім беру бағдарламасының мақсаты программалық қамтамасыз етуді жобалау және құрудың қазіргі заманғы технологиялары саласында бәсекеге қабілетті, құзыретті мамандарды дайындауды қамтамасыз ету, компьютерлік жүйелерді қолданудың жаңа тәсілдерін құру, есептеу есептерін шешудің тиімді тәсілдерін құру болып табылады."
+    },
+    "outcomes": {
+      "en": "1.Demonstrate knowledge and understanding of mathematics basics to describe, analyze and solve problems in the field of computer science. Apply optimal algorithms for a specific task based on their characteristics and the used computing facilities.\n2.Grasp foundational AI concepts, including machine learning algorithms, neural networks, and natural language processing and to develop practical skills in AI application development, problem-solving, and ethical considerations, preparing them for roles in AI research, engineering, and innovation.\n3.Apply optimal algorithms for a specific task based on their characteristics and the used computing facilities.\n4.Carry out a comprehensive analysis of the basic requirements for the user interface, the configuration of the hardware and software applications.\n5.Know the principles of building operating systems and computer networks and be able to apply this knowledge in software development.\n6.Develop web and mobile applications with an ergonomic user interface based on a flexible methodology and principles of network security.\n7.Apply parallel and distributed computing technologies to solve for demanding tasks.\n8.Use artificial intelligence approaches and big data analysis and processing methods to solve real problems.\n9.Develop innovative solutions to integrate new technologies with existing applications or create new solutions.\n10.Work in a team, tolerantly perceiving social, ethnic and cultural differences, critically evaluate their activities, the activities of the team. Develop rational financial behavior, critically evaluate financial processes, and protect their rights as consumers using financial instruments and digital technologies.",
+      "ru": "1.Демонстрировать знания и понимания основ математики для описания, анализа и решения задач в области компьютерной науки. Применять оптимальные алгоритмы для конкретной задачи на основе их характеристик и используемых вычислительных средств.\n2.Понимать фундаментальные концепции искусственного интеллекта, включая алгоритмы машинного обучения, нейронные сети и обработку естественного языка и развивать практические навыки в разработке приложений ИИ, решении проблем и этических вопросах, подготавливая их к роли в исследованиях, разработке и инновациях в области ИИ.\n3.Выбирать и применять основные принципы проектирования, разработки, тестирования и верификации программного обеспечения с использованием современных языков программирования при реализации проектов.\n4.Осуществлять комплексный анализ основных требований к интерфейсу пользователя, конфигурации аппаратного и программного обеспечения приложений.\n5.Знать принципы построения операционных систем и компьютерных сетей и уметь применять эти знания при разработке программ.\n6.Разрабатывать веб- и мобильные приложения с эргономичным пользовательским интерфейсом на основе гибкой методологии и принципов сетевой безопасности.\n7.Применять технологии параллельных и распределенных вычислений для решения ресурсоемких задач.\n8.Использовать подходы искусственного интеллекта и методы анализа и обработки больших данных для решения реальных задач.\n9.Разрабатывать инновационные решения для интеграции новых технологий с существующими приложениями или создавать новые решения.\n10.Работать в команде, толерантно воспринимая социальные, этнические и культурные различия, критически оценивать свою деятельность, деятельность команды. Развивать рациональное финансовое поведение, критически оценивать финансовые процессы и защищать свои права как потребителей, используя финансовые инструменты и цифровые технологии.",
+      "kk": "1.Компьютерлік ғылым саласындағы есептерді сипаттау, талдау және шешу үшін математика негіздерін білу мен түсінуді көрсету. Нақты есептерге, олардың сипаттамалары мен қолданылатын есептеу құралдарын ескере отырып оңтайлы алгоритмдерді қолдану.\n2.ЖИ туралы негізгі ұғымдарды, соның ішінде машиналық оқыту алгоритмдерін, нейрондық желілерді және табиғи тілді өңдеуді түсіну. ЖИ қолданбаларын әзірлеуде, проблемаларды шешуде және этикалық көзқарастарда практикалық дағдыларды дамыту, ЖИ зерттеулеріндегі, инженериядағы және инновациялардағы рөлдерге дайындау.\n3.Жобаларды жүзеге асыру барысында заманауи программалық тілдердің көмегімен программалық қамтамасыз етуді жобалаудың, әзірлеудің, тестілеудің және верификациялаудың негізгі принциптерін таңдау және қолдану.\n4.Қолданушы интерфейсіне, қосымшаның аппараттық және программалық қамтамасыз етуіне қойылатын негізгі шарттарға кешенді талдау жасау.\n5.Операциялық жүйелер мен компьютерлік желілерді құру принциптерін білу және осы білімді бағдарламаларды жасау кезінде қолдана білу.\n6.Икемді әдіснамалар мен желілік қауіпсіздік қағидалар негізінде эргономикалық пайдаланушы интерфейсі бар веб- және мобильді қосымшаларды әзірлеу.\n7.Көп мөлшерлі ресурстарды қажет ететін есептерді шешу үшін параллель және үлестірілген есептеу технологияларын қолдану.\n8.Нақты есептерді шешу үшін жасанды интеллект тәсілдері мен үлкен мәліметтерді талдау және өңдеу әдістерін қолдану.\n9.Жаңа технологияларды қолданыста бар қосымшалармен біріктіру үшін инновациялық шешімдерді әзірлеу немесе жаңа шешімдерді құру.\n10.Командада жұмыс істеу, әлеуметтік, этникалық және мәдени айырмашылықтарды толерантты қабылдай отырып, өз қызметін, команданың қызметін сын тұрғысынан бағалау. Ұымды қаржылық мінез-құлықты дамыту, қаржылық процестерді сыни тұрғыдан бағалау және қаржылық құралдар мен цифрлық технологияларды пайдалана отырып, тұтынушылар ретінде өз құқықтарын қорғау."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1730",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

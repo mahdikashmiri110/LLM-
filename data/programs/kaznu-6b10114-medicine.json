@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b10114-medicine",
+  "university": "kaznu",
+  "code": "6B10114",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Medicine",
+    "ru": "Медицина",
+    "kk": "Медицина"
+  },
+  "faculty": {
+    "slug": "kaznu-faculty-of-medicine-and-health",
+    "name": {
+      "en": "Faculty of Medicine and Health",
+      "ru": "Медицины и здравоохранения",
+      "kk": "Медицина және денсаулық сақтау"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2443",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2443",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2443",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of qualified doctors under the program of continuing integrated medical education, who have advanced medical knowledge and skills for effective work in the field of healthcare, are able to provide individual medical care, and are capable of further professional development, training and solving clinical problems based on scientific approaches.",
+      "ru": "Подготовка квалифицированных врачей по программе непрерывного интегрированного медицинского образования, обладающих передовыми медицинскими знаниями и навыками для эффективной деятельности в сфере здравоохранения, способных обеспечить индивидуальную медицинскую помощь, способных к дальнейшему профессиональному развитию, обучению и решению клинических проблем на основе научных подходов.",
+      "kk": "Денсаулық сақтау саласында, ғылыми тәсілдер негізінде тиімді қызмет күрсету үшін озық медициналық білімі мен дағдылары бар, жеке медициналық көмекті қамтамасыз етуге қабілетті, әрі қарай кәсіби оқып дамуға және клиникалық проблемаларды шешуге қабілетті үздіксіз интеграцияланған медициналық білім беру бағдарламасы бойынша білікті дәрігерлерді даярлау."
+    },
+    "outcomes": {
+      "en": "1. Apply detailed knowledge of the typical structure and functions of the human body at the level - from molecules, cells, to organs and systems, the body as a whole\n2. Identify and solve problems affecting human health based on the application of knowledge about the underlying pathological processes and the biological damage they cause.\n3. Identify and interpret clinical symptoms and syndromes, collect information from patients and other sources of clinical significance, data from laboratory and instrumental methods of studying patients with diseases in the age aspect for disease management, including the initiation of appropriate interventions.\n4. Integrate clinical knowledge and skills to provide an individual approach in the treatment of a particular patient and the promotion of his health in accordance with his needs; make professional decisions based on the analysis of the rationality of diagnostics and applying the principles of evidence-based and personalized medicine.\n5. Effectively build dynamic relationships between the doctor and the patient that occur before, during and after medical treatment in compliance with the principles of ethics and deontology based on knowledge of human behavior, patient psychology, taking into account cultural characteristics and race\n6. Work effectively in an interprofessional / multidisciplinary team with other healthcare professionals in organizing and managing the diagnostic and treatment process; collect and communicate medical information, verbally and in writing, to provide safe and effective patient care.\n7. To provide effective and timely medical care, based on the principles of evidence-based medicine and humanity, applying legal norms, in case of diseases in patients of all age groups, paying attention to its quality, safety.\n8. Timely and effectively provide medical care in emergency and life-threatening conditions, including emergencies, natural and man-made disasters, pandemics on the principles of humanity, safety and efficiency.\n9. Apply knowledge about the rights, obligations and ways to protect the rights of the patient, including the child as a patient, in professional activities; apply knowledge of legal norms in the work of a doctor, methods and tools for healthcare workers.\n10. Analyze and maintain the necessary documentation in healthcare organizations; using modern information and digital technologies and health information systems to solve professional problems and conduct scientific research.\n11. Apply knowledge of the principles and methods of forming a healthy lifestyle for a person and family, population health; apply knowledge of a complex of factors that determine health and disease for the purpose of prevention.\n12. Be committed to the highest standards of professional responsibility and integrity; observe ethical principles in all professional interactions with patients, families, colleagues and society as a whole, regardless of ethnicity, culture, gender, economic status or sexual orientation;\n13. Contribute to the improvement of the healthcare system, formulate and solve professional problems, using modern management technologies based on the achievements of science and practice, focus on professional development and lifelong learning.\n14. Participate in scientific research aimed at promoting knowledge in the field of human health and improving the quality of life; strive for new knowledge, generate new knowledge; be capable of effective learning and transferring knowledge to others throughout their careers.",
+      "ru": "1. Применять детальные знания типичной структуры и функций организма человека на уровне - от молекул, клеток, до органов и систем, организма в целом\n2. Выявлять и решать проблемы, влияющие на здоровье человека на основе применения знания об основных патологических процессах и биологических повреждениях, которые они вызывают\n3. Выявлять и интерпретировать клинические симптомы и синдромы, собирать информацию от пациентов и других источников, имеющую клиническое значение, данные лабораторно-инструментальных методов исследования больных с заболеваниями в возрастном аспекте для управления заболеванием, включая инициирование соответствующих вмешательств.\n4. Интегрировать клинические знания и навыки для обеспечения индивидуального подхода при лечении конкретного больного и укреплении его здоровья в соответствие с его потребностями; принимать профессиональные решения на основе анализа рациональности диагностики и применяя принципы доказательной и персонализированной медицины.\n5. Эффективно выстраивать динамические отношений между врачом и пациентом, которые происходят до, во время и после медицинского обращения с соблюдением принципов этики и деонтологии на основе знаний о человеческом поведении, психологии пациента с учетом культурных особенностей и расовой принадлежности\n6. Эффективно работать в межпрофессиональной /мультидисциплинарной команде с другими специалистами здравоохранения при организации и управлении лечебно-диагностическим процессом; собирать и передавать медицинскую информацию в устной и письменной форме для оказания безопасной и эффективной помощи пациентам.\n7. Оказывать эффективную и своевременную медицинскую помощь, опираясь на принципы доказательной медицины и гуманности, применяя правовые нормы, при заболеваниях у пациентов всех возрастных групп, уделяя внимание ее качеству, безопасности.\n8. Своевременно и эффективно оказывать медицинскую помощь при неотложных и угрожаемых жизни состояниях, в том числе при чрезвычайных ситуациях, катастрофах природного и техногенного характера, пандемии на приницпах гуманности, безопасности и эффективности.\n9. Применять знания о правах, обязанностях и способах защиты прав пациента, в том числе ребёнка как пациента, в профессиональной деятельности; применять знания о правовых нормах в работе врача, способах и средствах правовой защиты сотрудников системы здравоохранения.\n10. Анализировать и вести необходимую документацию в организациях здравоохранения используя современные информационно-цифровые технологии и информационные системы здравоохранения для решения профессиональных задач и проведения научных исследований.\n11. Применять знания принципов и методов формирования здорового образа жизни человека и семьи, популяционного здоровья; применять знания комплекса факторов, определяющих здоровье и болезни с целью профилактики.\n12. Быть приверженным самым высоким стандартам профессиональной ответственности и честности; соблюдать этические принципы во всех профессиональных взаимодействиях с пациентами, семьями, коллегами и обществом в целом, независимо от этнических признаков, культуры, пола, экономического статуса или сексуальной ориентации;\n13. Способствовать совершенствованию системы здравоохранения, формулировать и решать профессиональные задачи, применяя современные управленческие технологии, основанные на достижениях науки и практики, фокусироваться на профессиональном совершенствовании и обучении на протяжении всей жизни\n14. Участвовать в научных исследованиях, направленных на продвижение знаний в области человеческого здоровья и улучшения качества жизни; стремиться к новым знаниям, генерировать новые знания; быть способным к эффективному обучению и передачи знаний другим на протяжении всей профессиональной деятельности.",
+      "kk": "1. Адам денесінің типтік құрылымы мен қызметтері туралы толық білімді молекулалардан, жасушалардан бастап, ағзалар мен жүйелерге, тұтастай алғанда дене деңгейінде қолдану;\n2. Негізгі патологиялық процестер мен олар келтіретін биологиялық зақым туралы білімдерді қолдану негізінде адам денсаулығына әсер ететін мәселелерді анықтау және шешу.\n3. Клиникалық симптомдар мен синдромдарды анықтау және интерпретациялау, пациенттерден және басқа да клиникалық маңызы бар көздерден ақпаратты жинау, ауруды емдеу үшін, оның ішінде тиісті шараларды бастау үшін жас ерекшелігі бойынша аурулары бар науқастарды зерттеудің зертханалық және аспаптық әдістерінен мәліметтер жинау;\n4. Нақты науқасты емдеуде және оның қажеттіліктеріне сәйкес оның денсаулығын нығайтуда жеке көзқарасты қамтамасыз ету үшін клиникалық білім мен дағдыларды біріктіру; диагностиканың ұтымдылығын талдау және дәлелді және дербестендірілген медицина принциптерін қолдану негізінде кәсіби шешімдер қабылдау.\n5. Адам мінез-құлқы, мәдени ерекшеліктері мен нәсілдік ерекшеліктерін ескере отырып, науқастың психологиясы туралы білімге негізделген этика мен деонтология принциптерін сақтай отырып, медициналық емдеуге дейін, оның барысында және одан кейін болатын дәрігер мен пациент арасындағы динамикалық қатынастарды тиімді құру.\n6. Емдеу-диагностикалық процесті ұйымдастыру және басқару кезінде басқа денсаулық сақтау мамандарымен кәсіби/көпсалалы топта тиімді жұмыс істеу; науқастарға қауіпсіз және тиімді көмек көрсету үшін медициналық ақпаратты ауызша және жазбаша түрде жинау және беру.\n7. Науқастардың барлық жас топтарындағы аурулар кезінде оның сапасына, қауіпсіздігіне назар аудара отырып, дәлелді медицина және адамгершілік қағидаттарына негізделген, құқықтық нормаларды қолдана отырып, тиімді және уақтылы медициналық көмек көрсету.\n8. Төтенше және өмірге қауіп төндіретін жағдайларда, оның ішінде төтенше жағдайлар, табиғи және техногендік апаттар, індеттер кезіндегі медициналық көмекті адамгершілік, қауіпсіздік және тиімділік қағидаларында уақтылы және тиімді көрсету.\n9. Кәсіби қызметте науқастың, оның ішінде науқас ретіндегі баланының құқықтары, міндеттері және құқықтарын қорғау жолдары туралы білімін қолдану; дәрiгер жұмысында құқықтық нормаларды, медицина қызметкерлерiнiң әдiстерi мен қорғау құралдарын бiлiмдi қолдану.\n10. Кәсіби мәселелерді шешу және ғылыми зерттеулер жүргізу үшін заманауи ақпараттық-цифрлық технологиялар мен денсаулық сақтаудың ақпараттық жүйелерін пайдалана отырып, денсаулық сақтау ұйымдарында қажетті құжаттаманы талдау және жүргізу.\n11. Салауатты өмір салтын қалыптастырудың принциптері мен әдістері туралы білімін адам және отбасы, халық денсаулығы үшін қолдану; алдын алу мақсатында денсаулық пен ауруды анықтайтын факторлар кешені туралы білімді қолдану.\n12. Кәсіби жауапкершілік пен адалдықтың ең жоғары стандарттарын ұстану; этникалық тегіне, мәдениетіне, жынысына, экономикалық жағдайына немесе жыныстық бағдарына қарамастан науқастармен, отбасылармен, әріптестермен және жалпы қоғаммен барлық кәсіби қарым-қатынаста этикалық принциптерді сақтау\n13. Денсаулық сақтау жүйесін жетілдіруге үлес қосу, ғылым мен тәжірибенің жетістіктеріне негізделген заманауи басқару технологияларын пайдалана отырып, кәсіби міндеттерді тұжырымдау және шешу, кәсіби даму мен өмір бойы білім алуға көңіл бөлу\n14. Адам денсаулығын сақтау және өмір сүру сапасын жақсарту саласындағы білімді насихаттауға бағытталған ғылыми зерттеулерге қатысу; жаңа білімге ұмтылу, жаңа ілімді табу; кәсіби өмір бойы тиімді оқу және білімді басқаларға беруге қабілетті болуы"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 110,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 110\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2443",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

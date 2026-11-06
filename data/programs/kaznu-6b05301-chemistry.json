@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05301-chemistry",
+  "university": "kaznu",
+  "code": "6B05301",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Chemistry",
+    "ru": "Химия",
+    "kk": "Химия"
+  },
+  "faculty": {
+    "slug": "kaznu-chemistry-and-chemical-technology",
+    "name": {
+      "en": "Chemistry and Chemical Technology",
+      "ru": "Химии и химической технологии",
+      "kk": "Химия және химиялық технология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1403",
+      "language": "en",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1403",
+      "language": "ru",
+      "collectedAt": "2026-11-07"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1403",
+      "language": "kk",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The educational program is aimed at training qualified specialists who are able to effectively solve problems in the field of theoretical and applied chemistry that are in demand on the labor market in the following areas: innovative research; analysis and control of chemical products; creation of promising chemical materials, improvement of technologies for obtaining chemicals for the needs of industry and agriculture.",
+      "ru": "Образовательная программа направлена на подготовку квалифицированных специалистов, способных эффективно решать задачи в области теоретической и прикладной химии, востребованных на рынке труда в сферах: инновационных исследований; анализа и контроля химической продукции; создания перспективных химических материалов, совершенствования технологий получения химических веществ для нужд промышленности и сельского хозяйства.\nБакалавр будет способен решать задачи по направлениям: современной теоретической и прикладной химии; химической экспертизы; зеленой химии; нанохимии и наноматериалов;разработки и дизайна композиционных материалов",
+      "kk": "Білім беру бағдарламасы келесі бағыттар бойынша еңбек нарығында сұранысқа ие теориялық және қолданбалы химия саласындағы мәселелерді тиімді шешуге қабілетті білікті мамандарды даярлауға бағытталған: инновациялық зерттеулер; химиялық өнімдерді талдау және бақылау; перспективалық химиялық материалдарды жасау, өнеркәсіп пен ауыл шаруашылығының қажеттіліктері үшін химиялық заттарды алу технологияларын жетілдіру."
+    },
+    "outcomes": {
+      "en": "1. Substantiate and interpret modern concepts about the main directions of development of chemical sciences, basic principles, laws and theories of fundamental sections;\n2. Classify physical and physico-chemical methods for studying the properties of substances and processes; methods to synthesize and obtain chemicals and materials;\n3. formulate modern ideas about the main directions of development of chemistry as a science, the basic principles, laws and theories of its fundamental sections;\n4. Solve standard professional sample preparation tasks, in compliance with the rules of current regulatory documents and methodological instructions, as well as those independently mastered based on the study of modern scientific and technical literature;\n5. Substantiate the use of synthetic and analytical methods for study the properties of substances, parameters and regularities of physico-chemical processes;\n6. Carry out chemical analyzes in accordance with state standards and relevant standards with the calculation and assessment of thermodynamic, kinetic parameters of physical and chemical systems and processes;\n7. Predict the possibility, direction and depth of the chemical process in order to obtain the product with desired characteristics and to increase its output based on the calculated and experimental data on the properties of substances and process parameters;\n8. Carry out temperature control by analyzing the reasons for the deviation of process parameters from the specified ones in order to make informed decisions on their prevention and correction;\n9. Carry out planning, organization and quality control of tests using physical, chemical, mathematical methods and subsequent processing of the results obtained;\n10. Substantiate the choice of a mathematical model, the most efficient method of synthesis, analysis and measuring instruments to solve specific research or production task;\n11. To conduct a critical analysis and systematization of the results of a study or test with the subsequent presentation of materials in the form of scientific reports, publications, presentations;\n12. Evaluate the state of systems and processes in order to improve, develop and implement methods, approaches, technologies and measures aimed at reducing environmental pollution, improving the rational use of natural resources, safety and environmental friendliness of products and technologies;\n13. To apply in professional and social life for successful personal growth the scientific and philosophical heritage of al-Farabi and Abay, administrative and legal norms in the field of combating corruption, patterns of interaction between living organisms and the environment.",
+      "ru": "1. Обосновывать и интерпритировать современные представления об основных направлениях развития химических наук, основных принципах, законах и теориях фундаментальных разделов;\n2. Классифицировать физические и физико-химические методы исследования свойств веществ и процессов, методы синтеза и получения химических веществ и материалов;\n3. Демонстрировать понимание зависимости реакционной способности веществ от строения и структуры их молекул, природы химической связи и внешних условий, закономерностей физических и химических процессов с точки зрения современных достижений теоретической и прикладной химии;\n4. Решать стандартные профессиональные задачи пробоподготовки, с соблюдением правил действующих нормативных документов и методических инструкций а также самостоятельно освоенных на основе изучения современной научной и технической литературы;\n5. Обосновывать применение синтетических и аналитических методов исследования свойств веществ, параметров и закономерностей физико-химических процессов;\n6. Проводить химические анализы согласно ГОСТам и соответствующим стандартам с расчетом и оценкой термодинамических, кинетических параметров физико-химических систем и процессов;\n7. Прогнозировать возможность, направление и глубину химического процесса с целью получения продукта с заданными характеристиками и повышения его выхода на основе рассчитанных и экспериментальных данных свойств веществ и параметров процесса;\n8. Проводить контроль температурного режима анализируя причины отклонения параметров процесса от заданных с целью принятия обоснованных решений по их предупреждению и коррекции;\n9. Осуществлять планирование, организацию и контроль качества испытаний с привлечением физико-химических, математических методов и с последующей обработкой полученных результатов;\n10. Обосновывать выбор математической модели, наиболее эффективного метода синтеза, анализа и средств измерений для решения исследовательской либо производственной задачи;\n11. Проводить критический анализ и систематизацию результатов исследования или испытания, в т.ч. с последующим представлением материалов в виде научных отчетов, публикаций и презентаций;\n12. Производить оценку состояния систем и процессов с целью совершенствования, разработки и внедрения методов, подходов, технологий и мероприятий, направленных на уменьшение загрязнения окружающей среды, повышение рациональности использования природных ресурсов, безопасности и экологичности продукции и технологий;\n13. Применять в профессиональной и социальной жизни научное и философское наследие аль-Фараби и Абая, административно-правовые нормы в сфере противодействия коррупции, закономерности взаимодействия живых организмов со средой обитания.",
+      "kk": "1. Химияны ғылым ретінде дамытудың негізгі бағыттары, негізгі принциптері, заңдары және оның іргелі бөлімдерінің теориялары туралы қазіргі заманғы түсініктерді қалыптастыру;\n2. Заттардың қасиеттерін және физикалық-химиялық процестердің зерттеудің физикалық және физикалық-химиялық әдістерін, химиялық заттар мен материалдарды синтездеу және алу әдістерін жіктеу;\n3. Заттардың реакциялық қабілеттілігінің молекулалардың құрылымы мен құрылымына, химиялық байланыс табиғатына, химиялық реакцияның өту жүйесі мен жағдайларына тәуелділігін, физикалық және химиялық процестердің заңдылықтарын теориялық және қолданбалы химияның қазіргі жетістіктері тұрғысынан түсінуді көрсету;\n4. Қолданыстағы нормативтік құжаттар мен әдістемелік нұсқаулардың ережелерін сақтай отырып, сондай-ақ заманауи ғылыми-техникалық әдебиеттерді зерделеу негізінде өз бетінше игерілген үлгілерді дайындаудың үлгілік кәсіби міндеттерін шешу;\n5. Заттардың қасиеттерін, физикалық-химиялық процестердің параметрлері мен заңдылықтарын зерттеудің синтетикалық және аналитикалық әдістерін қолдануды негіздеу;\n6. Физикалық-химиялық жүйелер мен процестердің термодинамикалық, кинетикалық параметрлерін есептеумен және бағалаумен, соның ішінде мемлекеттік стандарттар және тиісті стандарттарға сәйкес химиялық талдаулар жүргізу. қазіргі заманның қатысуымен;\n7. Заттардың қасиеттері мен процесс параметрлерінің есептелген және эксперименттік деректері негізінде берілген сипаттамалары бар өнімді алу және оның шығымын арттыру мақсатында химиялық процестің мүмкіндігін, бағытын және тереңдігін болжау;\n8. Процестердің, оның ішінде технологиялық процестердің параметрлерінің алдын алу және түзету үшін негізделген шешімдер қабылдау мақсатында берілген параметрлерінен ауытқу себептерін талдау;\n9. Физикалық, химиялық, математикалық әдістерді қолдана отырып, сынақтарды жоспарлауды, ұйымдастыруды және сапасын бақылауды және алынған нәтижелерді кейіннен өңдеуді жүзеге асыру;\n10. Нақты зерттеу немесе өндірістік есепті шешу үшін математикалық модельді, синтездің, талдаудың әдісін немесе өлшем құралдарының ең тиімді таңдауды негіздеу;\n11. Зерттеу немесе сынақ нәтижелерін сыни талдау және жүйелеу, оның ішінде кейіннен ғылыми есептер, жарияланымдар, презентациялар түрінде материалдар ұсыну;\n12. Қоршаған ортаның ластануын азайтуға, табиғи ресурстарды пайдаланудың ұтымдылығын, өнімдер мен технологиялардың қауіпсіздігі мен экологиялығын арттыруға бағытталған әдістерді, тәсілдерді, технологиялар мен іс-шараларды жетілдіру, әзірлеу және енгізу мақсатында жүйелер мен процестердің жай-күйін бағалауды жүргізу;\n13. Әл-Фараби мен Абайдың ғылыми-философиялық мұраларын, сыбайлас жемқорлықпен күрес саласындағы әкімшілік-құқықтық нормаларды, тірі ағзалардың қоршаған ортамен өзара әрекеттесу заңдылықтарын кәсіби және қоғамдық өмірде қолдану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1403",
+      "collectedAt": "2026-11-07"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}
