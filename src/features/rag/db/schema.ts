@@ -15,7 +15,7 @@ import { EMBEDDING_DIMENSIONS, FULL_TEXT_LANGUAGE } from "../config";
 
 // Drizzle has no built-in tsvector column; it's only ever read inside SQL
 // (keyword search in retrieve.ts), never selected into JS.
-const tsvector = customType<{ data: string }>({
+export const tsvector = customType<{ data: string }>({
   dataType: () => "tsvector",
 });
 

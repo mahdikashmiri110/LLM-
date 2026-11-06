@@ -4,7 +4,9 @@ import { defineConfig } from "drizzle-kit";
 // database (docker-compose `vectordb` service) with its own migrations folder.
 export default defineConfig({
   out: "./drizzle-rag",
-  schema: "./src/features/rag/db/schema.ts",
+  // The major recommender's tables live in the same database (see
+  // src/features/majors/db/schema.ts for why).
+  schema: ["./src/features/rag/db/schema.ts", "./src/features/majors/db/schema.ts"],
   dialect: "postgresql",
   dbCredentials: {
     url: process.env.VECTOR_DATABASE_URL!,
