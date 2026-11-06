@@ -55,6 +55,15 @@ type Row = {
   metadata: Record<string, unknown>;
 };
 
+/**
+ * Hybrid relevance: cosine similarity plus a weighted keyword-match bonus
+ * (ts_rank_cd normalized to 0..1). Shared with src/features/majors so both
+ * searches score the same way.
+ */
+export function fuseScores(cosine: number, keywordScore: number, keywordWeight: number = HYBRID_KEYWORD_WEIGHT): number {
+  return cosine + keywordWeight * keywordScore;
+}
+
 function toChunk(row: Row): RetrievedChunk {
   return {
     chunkId: row.chunkId,
@@ -167,7 +176,7 @@ export async function retrieve(query: string, options: RetrieveOptions = {}): Pr
       .map((row) => {
         const chunk = toChunk(row);
         const kw = Number(row.keywordScore);
-        return { ...chunk, keywordScore: kw, fusedScore: chunk.score + HYBRID_KEYWORD_WEIGHT * kw };
+        return { ...chunk, keywordScore: kw, fusedScore: fuseScores(chunk.score, kw) };
       })
       .sort((a, b) => b.fusedScore - a.fusedScore)
       .slice(0, candidateCount);
