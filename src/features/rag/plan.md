@@ -18,7 +18,7 @@ Retrieval-Augmented Generation **plumbing only**: chunk → embed → store → 
 | `RAG_RERANK` | `false` | Re-score top candidates with the cross-encoder (see results — currently hurts) |
 | `EMBEDDER_URL` | `http://localhost:8001` | Where the Python service listens |
 
-Models are chosen in `docker-compose.yml` (`EMBED_MODEL`, `RERANK_MODEL`). Defaults: `BAAI/bge-small-en-v1.5` (384-d, matches the `vector(384)` column) and `cross-encoder/ms-marco-MiniLM-L-6-v2`. `services/embedder/app.py` applies each model's query/passage prefix automatically.
+Models are chosen in `docker-compose.yml` (`EMBED_MODEL`, `RERANK_MODEL`). Defaults: `intfloat/multilingual-e5-small` (384-d, matches the `vector(384)` column; switched from `BAAI/bge-small-en-v1.5` on 2026-11-07 for Russian and Kazakh, see the root `plan.md`) and `cross-encoder/ms-marco-MiniLM-L-6-v2`. `services/embedder/app.py` applies each model's query/passage prefix automatically.
 
 ## Files
 | File | Role |
@@ -71,6 +71,16 @@ Findings:
 - **Hybrid fixes exact-term questions without hurting rephrased ones**, but only with *score* fusion (cosine + 0.5 × `ts_rank_cd`). Reciprocal rank fusion was tried first and dropped rephrased questions to 58–67% at every weight, because any keyword match at all outweighed a close vector score. Weights of 0.25 and 0.5 tie at the best result; from 1 upward, rephrased accuracy drops (75%, then 58%).
 - **Reranking stays off.** `ms-marco-MiniLM` (trained on web search queries) hurts rephrased questions. `bge-reranker-base` was a wash: better top-1 but it dropped one answer out of the top 5, the same MRR as no reranker, plus a 1.1 GB model and slower queries. It is cached in the `lms_models` volume; set `RERANK_MODEL: BAAI/bge-reranker-base` in docker-compose.yml to try it on real data.
 - The set is small (one question is about 3 points) and the weight was tuned on it. Treat it as a sanity check, and re-run on real course material before tuning further.
+
+### After switching to `multilingual-e5-small` (2026-11-07)
+Same 30 questions:
+
+| Setup | hit@1 | hit@3 | MRR | paraphrase hit@1 | exact hit@1 |
+|---|---|---|---|---|---|
+| Vector only | 87% | 100% | 0.93 | 75% | 83% |
+| Hybrid, weight 0.5 | 80% | 100% | 0.89 | 50% | 100% |
+
+With this model, hybrid search at weight 0.5 is **worse** than vector-only. e5 similarities sit in a narrow band, so the keyword bonus dominates. The major recommender uses weight 0.1, tuned on its own tune split. For this module, don't re-tune on these 30 questions, since they're its only test set. Either add a separate tuning set first, or set `RAG_HYBRID=false` / `RAG_KEYWORD_WEIGHT` based on a new set.
 
 ## Ideas to raise accuracy further
 1. **Real evaluation data:** collect actual student questions and the document that answers each one. That will say more than any of the tweaks below.

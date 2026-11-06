@@ -15,7 +15,7 @@ Exactly three, stored as `users.position` enum: `admin`, `teacher`, `student`.
 - Drizzle ORM + Postgres — local dev via Docker (`docker-compose.yml`, port 5433); **Neon** Postgres once deployed (swap `DATABASE_URL` only, same dialect).
 - **Cloudflare R2** for file storage (submission uploads, up to 100 MB). The browser uploads straight to R2 through a presigned URL, so files never pass through the server. The bucket is private, and downloads use signed URLs.
 - An AI model integration (Groq, via the Vercel AI SDK — switched from an initial OpenAI pick for cheaper/faster inference), model choice configurable by admin, default `openai/gpt-oss-20b`. `GROQ_API_KEY` is set.
-- **RAG (retrieval only, not wired into the app yet).** A standalone pgvector database (`vectordb` container, port 5434) and a local Python embedding service (`embedder` container, port 8001, `bge-small-en-v1.5`). Retrieval is hybrid: vector search plus Postgres full-text search. No external AI API is called. Details are in `src/features/rag/plan.md`.
+- **RAG (retrieval only, not wired into the app yet).** A standalone pgvector database (`vectordb` container, port 5434) and a local Python embedding service (`embedder` container, port 8001, `intfloat/multilingual-e5-small` since the major recommender; was `bge-small-en-v1.5`). Retrieval is hybrid: vector search plus Postgres full-text search. No external AI API is called. Details are in `src/features/rag/plan.md`.
 
 ## Data model (source of truth: `src/db/schema.ts`)
 - `users` — name, lastName, email, password, position (student/admin/teacher).
@@ -47,6 +47,10 @@ Every folder below has its own `plan.md` scoped to *only* that folder — read t
 | `src/features/rag/` | RAG pipeline: chunk, embed, store, hybrid retrieve, build prompt, plus eval. Has its own vector DB and migrations (`drizzle-rag/`). |
 | `services/embedder/` | Local Python (FastAPI + sentence-transformers) embedding and rerank service used by `src/features/rag` |
 | `docker/vectordb/` | Init SQL for the pgvector container |
+| `src/features/majors/` | Major recommender: eligibility, hybrid matching and grounded explanation. Its tables live in the vector DB. |
+| `src/app/student/majors/`, `src/app/api/majors/` | Recommender page (students) and `POST /api/majors/recommend` |
+| `src/app/signup/` | Student self-registration |
+| `data/` | University program data files, format docs, TODO and quality report |
 
 ## Suggested build order
 1. `src/features/auth` + `src/app/login` — login, sessions, admin bootstrap from `.env`.
@@ -60,13 +64,20 @@ Every folder below has its own `plan.md` scoped to *only* that folder — read t
 9. `src/features/rag` — connect retrieval to "Ask AI for help". Still to do: PDF/DOCX text extraction, per-user access filtering, and hosting for the vector DB and embedder. See `src/features/rag/plan.md`.
 
 ## Status
-Steps 1–7 are built. Step 8 is waiting on R2 and Neon credentials. The retrieval side of step 9 is built and measured, but it isn't connected to the app.
+Steps 1–7 are built. Step 8 is waiting on R2 and Neon credentials. The retrieval side of step 9 is built and measured, but it isn't connected to the app. The major recommender (below) is built on branch `major-recommender`.
 
 ---
 
 # Major recommender (branch `major-recommender`): Phase 0 plan
 
-Status: **plan only, nothing built yet.** It is waiting on the open questions at the end.
+Status (2026-11-07): **built, phases 0–9**, one commit per phase on branch `major-recommender`. The setup, commands and limits are in `README.md`; the internals and measured results are in `src/features/majors/plan.md`.
+
+Summary of what was measured:
+- 20 real KazNU programs, 382 chunks, 0 demo records.
+- On the test split, not used for tuning: 89% top-1 and 100% top-3, 89% of strong suggestions correct, and 100% correct handling of ineligible, off-topic and empty requests (50 synthetic cases).
+- The main open item is the UNT subject combinations (`data/TODO.md`).
+
+The rest of this section is the original Phase 0 plan, kept for the record.
 
 ## What exists today (summary)
 - **RAG module** (`src/features/rag`) runs: chunk, embed, store, hybrid retrieve, build prompt. It lives in its own pgvector database (`vectordb` container, port 5434, persistent volume `lms_vectordata`, own Drizzle migrations in `drizzle-rag/`). Documents are generic (`source_type`, `source_id`), and each document records which model embedded it.
