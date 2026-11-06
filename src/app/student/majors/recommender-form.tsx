@@ -165,6 +165,7 @@ export function RecommenderForm({ university, exam }: { university: string; exam
             <input type="checkbox" name="consent" className="mt-1" />
             {s("consent", lang)}
           </label>
+          <p className="text-xs text-neutral-500">{s("aiPrivacy", lang)}</p>
         </fieldset>
 
         <button

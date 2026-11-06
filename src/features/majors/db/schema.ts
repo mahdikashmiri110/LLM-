@@ -214,3 +214,21 @@ export const programChunks = pgTable(
     index("program_chunks_embedding_idx").using("hnsw", t.embedding.op("vector_cosine_ops")),
   ]
 );
+
+// Anonymous, consent-only log of recommendation questions, for improving the
+// eval set. Deliberately NO user id, IP, name or exact time (date only), and
+// e-mails/phone numbers are scrubbed from the text before it is stored.
+// Rows older than MAJORS_LOG_RETENTION_DAYS are deleted automatically.
+export const recommendationLogs = pgTable(
+  "recommendation_logs",
+  {
+    id: serial("id").primaryKey(),
+    createdOn: date("created_on").notNull(),
+    language: text("language").notNull(),
+    question: text("question").notNull(),
+    status: text("status").notNull(),
+    recommended: text("recommended").array().notNull().default(sql`'{}'::text[]`),
+    explainedBy: text("explained_by").notNull(),
+  },
+  (t) => [index("recommendation_logs_created_idx").on(t.createdOn)]
+);

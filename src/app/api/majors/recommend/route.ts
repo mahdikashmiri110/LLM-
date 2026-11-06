@@ -1,5 +1,6 @@
 import { getSession } from "@/features/auth/session";
 import { recommend, recommendRequestSchema } from "@/features/majors";
+import { logRecommendation } from "@/features/majors/logging";
 import { rateLimit } from "@/lib/rate-limit";
 
 // POST /api/majors/recommend — body: { profile, question?, consentToLog? }
@@ -49,6 +50,8 @@ export async function POST(request: Request) {
 
   try {
     const result = await recommend(parsed.data);
+    // Only with the student's consent, and without anything identifying them.
+    await logRecommendation(parsed.data.consentToLog, parsed.data.question, result);
     return Response.json(result);
   } catch (e) {
     console.error("Major recommender failed", e);
