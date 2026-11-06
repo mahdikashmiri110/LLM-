@@ -1,0 +1,1 @@
+ALTER TABLE "rag_documents" ADD COLUMN "embedding_model" text DEFAULT 'unknown' NOT NULL;

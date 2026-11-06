@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793805442475,
+      "tag": "0000_robust_triton",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793806968229,
+      "tag": "0001_past_runaways",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793823307340,
+      "tag": "0002_yielding_black_bolt",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+ALTER TABLE "rag_chunks" ADD COLUMN "search_vector" "tsvector" GENERATED ALWAYS AS (to_tsvector('english', content)) STORED NOT NULL;--> statement-breakpoint
+CREATE INDEX "rag_chunks_search_idx" ON "rag_chunks" USING gin ("search_vector");
