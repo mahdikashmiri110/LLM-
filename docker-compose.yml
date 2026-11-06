@@ -45,7 +45,10 @@ services:
     build: ./services/embedder
     restart: unless-stopped
     environment:
-      EMBED_MODEL: BAAI/bge-small-en-v1.5
+      # Multilingual (100+ languages incl. English, Russian, Kazakh), 384-d like
+      # the vector(384) columns. Was BAAI/bge-small-en-v1.5 (English-only); see
+      # the language check in plan.md. Override with EMBED_MODEL in the shell.
+      EMBED_MODEL: ${EMBED_MODEL:-intfloat/multilingual-e5-small}
       RERANK_MODEL: cross-encoder/ms-marco-MiniLM-L-6-v2
     ports:
       - "8001:8000"
