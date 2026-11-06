@@ -69,7 +69,7 @@ Not started yet. This file is the plan only.
 **Builds:** Cloudflare R2 wrapper — upload, get signed/download URL, delete.
 **Depends on:** nothing in-app, but requires the external Cloudflare R2 bucket to already exist.
 **New packages:** `@aws-sdk/client-s3` and `@aws-sdk/s3-request-presigner` (R2 is S3-compatible).
-**New env vars:** `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET_NAME`, `R2_PUBLIC_URL`.
+**New env vars:** `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET_NAME`. (`R2_PUBLIC_URL` was dropped later — the bucket is private and downloads use signed URLs.)
 
 ## Step 12 — Submission backend (`src/features/submissions`)
 **Builds:** create submission (stores file reference from Step 11), list by project (teacher), list own (student), list-all (admin), set `score`/`feedback`.

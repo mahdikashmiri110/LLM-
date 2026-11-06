@@ -94,18 +94,32 @@ export async function createSubmission(studentId: number, input: SubmissionInput
   const data = submissionInputSchema.parse(input);
   await assertCanSubmit(studentId, data.projectId);
 
-  const [submission] = await db
-    .insert(submissions)
-    .values({
-      title: data.title,
-      projectId: data.projectId,
-      userId: studentId,
-      file: data.file,
-      fieldOfStudy: data.fieldOfStudy || null,
-    })
-    .returning();
+  try {
+    const [submission] = await db
+      .insert(submissions)
+      .values({
+        title: data.title,
+        projectId: data.projectId,
+        userId: studentId,
+        file: data.file,
+        fieldOfStudy: data.fieldOfStudy || null,
+      })
+      .returning();
+    return submission;
+  } catch (e) {
+    // A concurrent submit won the race past assertCanSubmit; the unique index
+    // (submissions_project_user_unique) rejected this one.
+    if (isUniqueViolation(e)) throw new DuplicateSubmissionError();
+    throw e;
+  }
+}
 
-  return submission;
+// Postgres unique_violation. Drizzle may wrap the driver error, so check its cause too.
+function isUniqueViolation(e: unknown): boolean {
+  for (let err = e; err instanceof Error; err = err.cause) {
+    if ((err as { code?: unknown }).code === "23505") return true;
+  }
+  return false;
 }
 
 async function getSubmissionForReview(teacherId: number, submissionId: number) {

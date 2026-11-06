@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useTransition, type FormEvent } from "react";
+import { useRef, useState, useTransition, type FormEvent } from "react";
 import { requestUploadUrlAction, submitWorkAction } from "./actions";
 
 // Uploads go straight from the browser to R2 via a presigned URL so large files
@@ -22,16 +22,29 @@ function uploadWithProgress(url: string, file: File, contentType: string, onProg
 
 export function SubmitWorkForm({ projectId, maxFileBytes }: { projectId: number; maxFileBytes: number }) {
   const [error, setError] = useState<string | null>(null);
+  const [preparing, setPreparing] = useState(false); // waiting for the upload URL
   const [progress, setProgress] = useState<number | null>(null);
   const [isPending, startTransition] = useTransition();
-  const busy = progress !== null || isPending;
+  // A ref, not state: two fast clicks both run before React re-renders, so
+  // only a synchronously updated flag reliably blocks the second one.
+  const inFlight = useRef(false);
+  const busy = preparing || progress !== null || isPending;
   const maxMb = maxFileBytes / 1024 / 1024;
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (inFlight.current) return;
+    inFlight.current = true;
+    try {
+      await submit(new FormData(event.currentTarget));
+    } finally {
+      inFlight.current = false;
+    }
+  }
+
+  async function submit(formData: FormData) {
     setError(null);
 
-    const formData = new FormData(event.currentTarget);
     const file = formData.get("file");
     if (!(file instanceof File) || file.size === 0) {
       setError("A file is required.");
@@ -43,7 +56,16 @@ export function SubmitWorkForm({ projectId, maxFileBytes }: { projectId: number;
     }
 
     const contentType = file.type || "application/octet-stream";
-    const result = await requestUploadUrlAction({ projectId, fileName: file.name, contentType, size: file.size });
+    setPreparing(true); // disables the button while the upload URL is fetched
+    let result: Awaited<ReturnType<typeof requestUploadUrlAction>>;
+    try {
+      result = await requestUploadUrlAction({ projectId, fileName: file.name, contentType, size: file.size });
+    } catch {
+      setError("Could not start the upload. Please refresh the page and try again.");
+      return;
+    } finally {
+      setPreparing(false);
+    }
     if ("error" in result) {
       setError(result.error);
       return;

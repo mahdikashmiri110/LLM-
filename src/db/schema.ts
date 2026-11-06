@@ -7,6 +7,7 @@ import {
   boolean,
   numeric,
   timestamp,
+  uniqueIndex,
 } from "drizzle-orm/pg-core";
 import { relations } from "drizzle-orm";
 
@@ -47,7 +48,11 @@ export const submissions = pgTable("submissions", {
   aiFeedback: text("ai_feedback"),
   fieldOfStudy: text("field_of_study"),
   createdAt: timestamp("created_at").defaultNow().notNull(),
-});
+}, (t) => [
+  // One submission per student per project, enforced by the DB too — the
+  // app-level check in assertCanSubmit alone can't stop two concurrent submits.
+  uniqueIndex("submissions_project_user_unique").on(t.projectId, t.userId),
+]);
 
 // Single global row: admin-configurable AI model + site-wide enable toggle.
 // Runtime-mutable from the admin UI (Step 16), which is exactly why this is a

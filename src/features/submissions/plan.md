@@ -7,7 +7,7 @@
 `id`, `title`, `projectId` (→ `projects.id`), `userId` (→ `users.id`, the submitting student), `file`, `score`, `date`, `feedback`, `aiFeedback`, `fieldOfStudy`.
 
 ## Responsibilities
-- **Create** — a student submits work for a project they picked. The `file` column stores a reference (object key/URL) to the uploaded file; the actual upload is handled by `src/lib/storage`, not here. Resolved: one submission per student per project, hard-enforced (`DuplicateSubmissionError` on a second attempt) — the default assumption this file originally floated as undecided.
+- **Create** — a student submits work for a project they picked. The `file` column stores a reference (object key/URL) to the uploaded file; the actual upload is handled by `src/lib/storage`, not here. Resolved: one submission per student per project, hard-enforced (`DuplicateSubmissionError` on a second attempt; a DB unique index catches the concurrent-submit race and is mapped to the same error) — the default assumption this file originally floated as undecided.
 - **Score + feedback** — the owning teacher (the teacher of the submission's project) sets `score` (numeric) and `feedback` (text).
 - **AI feedback** — `aiFeedback` (text) is written here once generated, but the generation itself is `src/features/ai`'s job, not this folder's.
 - **List**:

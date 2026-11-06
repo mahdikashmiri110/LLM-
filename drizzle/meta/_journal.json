@@ -15,6 +15,13 @@
       "when": 1792078603708,
       "tag": "0001_parched_moon_knight",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793981886482,
+      "tag": "0002_cool_krista_starr",
+      "breakpoints": true
     }
   ]
 }

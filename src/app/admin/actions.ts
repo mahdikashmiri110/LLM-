@@ -45,7 +45,11 @@ export async function removeUserAction(formData: FormData) {
   await requireRole("admin");
 
   const id = Number(formData.get("id"));
-  const redirectTo = String(formData.get("redirectTo") ?? "/admin");
+  // Comes from the form, so only allow admin pages — never another site
+  // ("//evil.com" is a protocol-relative URL, hence the explicit check).
+  const requested = String(formData.get("redirectTo") ?? "");
+  const redirectTo =
+    requested === "/admin" || (requested.startsWith("/admin/") && !requested.includes("//")) ? requested : "/admin";
 
   try {
     await removeUser(id);

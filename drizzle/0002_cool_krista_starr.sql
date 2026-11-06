@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "submissions_project_user_unique" ON "submissions" USING btree ("project_id","user_id");

@@ -7,7 +7,7 @@ Data layer only — already partially implemented. This is the base layer everyt
 - `schema.ts` — Drizzle ORM schema, single source of truth for all entities:
   - `users` — name, lastName, email (unique), password, position (enum: `student`/`admin`/`teacher`).
   - `projects` — title, requirements, links, date, deadline, teacherId (→ users), publishDate, field.
-  - `submissions` — title, projectId (→ projects), userId (→ users), file, score, date, feedback, aiFeedback, fieldOfStudy.
+  - `submissions` — title, projectId (→ projects), userId (→ users), file, score, date, feedback, aiFeedback, fieldOfStudy. Unique index `(project_id, user_id)` (migration 0002) backs the one-submission-per-project rule, so concurrent submits can't both succeed.
   - `ai_usages` — submissionId (→ submissions), aiModel, usageDetail, used (boolean).
   - `settings` — single global row: aiEnabled, aiModel, updatedAt. Added in a second migration (Step 15) once `src/features/ai` needed somewhere to persist the admin's AI toggle.
   - Drizzle `relations()` are defined for the four entity tables for typed joins (`settings` is a flat singleton, no relations needed).

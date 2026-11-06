@@ -13,7 +13,7 @@ async function LoginError({
 }) {
   const { error } = await searchParams;
   if (!error) return null;
-  const message = ERROR_MESSAGES[error] ?? decodeURIComponent(error);
+  const message = ERROR_MESSAGES[error] ?? error;
 
   return (
     <p role="alert" className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
