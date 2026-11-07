@@ -9,6 +9,7 @@ program files, and set the `MAJORS_UNIVERSITY_*` values in `.env`.
 | `programs/*.json` | One file per study program. This is the source of truth that ingest loads into the database. |
 | `program.template.json` | A copy-and-fill example with every field. It isn't loaded, because it sits outside `programs/`. |
 | `QUALITY_REPORT.md` | A generated summary of program counts, missing fields and demo records. Re-create it with `npm run majors:report`. |
+| `reference/unt-subject-groups.json` | Official reference: UNT profile subjects per *group* of programs (testcenter.kz), with its source. It's used to fill `subjectCombinations` once a program's group is confirmed. |
 | `TODO.md` | Facts that couldn't be verified from official sources, to be collected from the admissions office. |
 | `sources/kaznu/collect.mjs` | A one-off helper that turned KazNU's public admissions pages into `programs/kaznu-*.json`. It isn't part of the app. |
 

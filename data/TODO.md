@@ -10,11 +10,38 @@ Each program page (`welcome.kaznu.kz/{en,ru,kz}/education_programs/bachelor/spec
 - a list of admission documents
 
 ## Highest priority (eligibility depends on these)
-1. **UNT profile subject combinations for each program.** This is the most important gap: without it, the eligibility check can only compare total scores and reports the subject check as "unknown". Kazakhstan sets these nationally per group of educational programs. Get the current official list from the admissions office, or from the Ministry of Science and Higher Education's order on profile subjects (the official legal text is on adilet.zan.kz). Put them in `admission[].subjectCombinations`, using the subject codes from `src/features/majors/subjects.ts`.
+1. **UNT profile subjects for each program.** This is the most important gap: without it, eligibility can only compare total scores, and reports the subject check as "unknown".
+   - **Already collected from the official source:** the subject pair for each *group* of programs (ГОП), from the National Testing Center's list. It's saved in `reference/unt-subject-groups.json` with its source (testcenter.kz, collected 2026-11-08).
+   - **Still missing: which group each KazNU program belongs to.** No KazNU or Ministry page read so far states this. The "likely group" column below is matched by program name, and for the IT programs it's also what aggregator sites such as univision.kz show. It is **not verified**, so it is *not* in `programs/` and eligibility doesn't use it.
+   - **To do:** ask the admissions office to confirm each row, or check the Ministry register of educational programs (epvo.kz). Then copy the subject codes into that program's `admission[].subjectCombinations`, add the confirming source, and run `npm run majors:ingest`. Note that group B042 (Journalism) uses **two creative exams** at the university instead of profile subjects.
+
+| Program | Code | Likely group (to confirm) | That group's official UNT subjects |
+|---|---|---|---|
+| International Relations | 6B03104 | B140 | Всемирная история + Иностранный язык |
+| Psychology | 6B03107 | B041 | Биология + География |
+| Journalism | 6B03201 | B042 | Творческий экзамен + Творческий экзамен |
+| Management | 6B04102 | B044 | Математика + География |
+| Economics | 6B04103 | B046 | Математика + География |
+| Finance | 6B04106 | B046 | Математика + География |
+| International Law | 6B04201 | B049 or B140? | depends on the group |
+| Jurisprudence | 6B04205 | B049 | Всемирная история + Основы права |
+| Biology | 6B05102 | B050 | Биология + Химия |
+| Biotechnology | 6B05103 | B050? | depends on the group |
+| Ecology | 6B05202 | B051 | Биология + География |
+| Chemistry | 6B05301 | B053 | Химия + Биология |
+| Physics | 6B05304 | B054 | Физика + Математика |
+| Mathematics | 6B05402 | B055 | Математика + Физика |
+| Information Systems | 6B06102 | B057 | Математика + Информатика |
+| Computer Science | 6B06104 | B057 | Математика + Информатика |
+| Data Science | 6B06107 | B057 | Математика + Информатика |
+| Artificial Intelligence | 6B06109 | B057 | Математика + Информатика |
+| Software Engineering | 6B06110 | B057 | Математика + Информатика |
+| Medicine | 6B10114 | BM086 | Биология + Химия |
+
 2. **Grant (state-funded) passing scores and thresholds, by year.** Only the paid score is shown. Add a separate `admission` rule with `"track": "grant"`.
 3. **Confirm what the published "Passing score (paid education)" means.** The pages are titled "Admissions 2026", but they don't say whether the number is a UNT total (out of 140) or for which year. The data currently records it as `UNT`, `paid`, `2026`, with this caveat in `notes`. If it's wrong, fix all 20 files.
 
-4a. **Check the UNT subject vocabulary** in `src/features/majors/subjects.ts` against the official list on testcenter.kz. The codes and names there are a working vocabulary for the questionnaire, not a verified official list. In particular, check whether language and literature count as one profile subject or two.
+4a. ~~Check the UNT subject vocabulary~~ **Done 2026-11-08:** `src/features/majors/subjects.ts` matches the official profile-subject list on testcenter.kz (page_id=15074).
 
 ## Also missing for every program
 4. Language(s) of instruction (`instructionLanguages`). The admissions page only says, in general, that teaching is in Kazakh and Russian, and that many programs are also taught in English.

@@ -1,0 +1,170 @@
+{
+  "description": "Official UNT profile subjects per group of educational programs (ГОП), Kazakhstan. Only the groups relevant to data/programs/ are transcribed; see the source for the full list.",
+  "source": "https://testcenter.kz/wp-content/uploads/2026/05/Список-специальностей-полной-формы-обучения-с-профильными-предметами.pdf",
+  "sourcePage": "https://testcenter.kz/?page_id=15562&lang=ru",
+  "publisher": "National Testing Center of the Republic of Kazakhstan (testcenter.kz)",
+  "collectedAt": "2026-11-08",
+  "notes": [
+    "Group codes are written with a Latin B here; the source uses Cyrillic В (e.g. В057).",
+    "Creative-exam groups (e.g. B042) take two creative exams at the university instead of profile subjects (testcenter.kz page_id=15074).",
+    "This table maps GROUPS to subjects. Which group each KazNU program belongs to is not stated on any official page found so far; see data/TODO.md."
+  ],
+  "groups": [
+    {
+      "code": "B041",
+      "name": "Психология",
+      "subjectsRu": [
+        "Биология",
+        "География"
+      ],
+      "subjects": [
+        "biology",
+        "geography"
+      ]
+    },
+    {
+      "code": "B042",
+      "name": "Журналистика и репортерское дело",
+      "subjectsRu": [
+        "Творческий экзамен",
+        "Творческий экзамен"
+      ],
+      "subjects": [
+        "creative_exam",
+        "creative_exam"
+      ]
+    },
+    {
+      "code": "B044",
+      "name": "Менеджмент и управление",
+      "subjectsRu": [
+        "Математика",
+        "География"
+      ],
+      "subjects": [
+        "math",
+        "geography"
+      ]
+    },
+    {
+      "code": "B046",
+      "name": "Финансы, экономика, банковское и страховое дело",
+      "subjectsRu": [
+        "Математика",
+        "География"
+      ],
+      "subjects": [
+        "math",
+        "geography"
+      ]
+    },
+    {
+      "code": "B049",
+      "name": "Право",
+      "subjectsRu": [
+        "Всемирная история",
+        "Основы права"
+      ],
+      "subjects": [
+        "world_history",
+        "law"
+      ]
+    },
+    {
+      "code": "B050",
+      "name": "Биологические и смежные науки",
+      "subjectsRu": [
+        "Биология",
+        "Химия"
+      ],
+      "subjects": [
+        "biology",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "B051",
+      "name": "Окружающая среда",
+      "subjectsRu": [
+        "Биология",
+        "География"
+      ],
+      "subjects": [
+        "biology",
+        "geography"
+      ]
+    },
+    {
+      "code": "B053",
+      "name": "Химия",
+      "subjectsRu": [
+        "Химия",
+        "Биология"
+      ],
+      "subjects": [
+        "chemistry",
+        "biology"
+      ]
+    },
+    {
+      "code": "B054",
+      "name": "Физика",
+      "subjectsRu": [
+        "Физика",
+        "Математика"
+      ],
+      "subjects": [
+        "physics",
+        "math"
+      ]
+    },
+    {
+      "code": "B055",
+      "name": "Математика и статистика",
+      "subjectsRu": [
+        "Математика",
+        "Физика"
+      ],
+      "subjects": [
+        "math",
+        "physics"
+      ]
+    },
+    {
+      "code": "B057",
+      "name": "Информационные технологии",
+      "subjectsRu": [
+        "Математика",
+        "Информатика"
+      ],
+      "subjects": [
+        "math",
+        "informatics"
+      ]
+    },
+    {
+      "code": "B140",
+      "name": "Международные отношения и дипломатия",
+      "subjectsRu": [
+        "Всемирная история",
+        "Иностранный язык"
+      ],
+      "subjects": [
+        "world_history",
+        "foreign_language"
+      ]
+    },
+    {
+      "code": "BM086",
+      "name": "Медицина",
+      "subjectsRu": [
+        "Биология",
+        "Химия"
+      ],
+      "subjects": [
+        "biology",
+        "chemistry"
+      ]
+    }
+  ]
+}
