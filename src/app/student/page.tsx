@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { listPublishedProjects } from "@/features/projects";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 export default async function BrowseProjectsPage({
   searchParams,
 }: {
@@ -11,7 +15,7 @@ export default async function BrowseProjectsPage({
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="h1">Browse Projects</h1>
+      <h1 className="h1">Projects</h1>
 
       <form method="get" className="flex items-end gap-2">
         <label className="field">

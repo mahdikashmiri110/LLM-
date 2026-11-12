@@ -19,7 +19,7 @@ export default function NewProjectPage({
 }) {
   return (
     <div className="flex max-w-lg flex-col gap-6">
-      <h1 className="h1">New Project</h1>
+      <h1 className="h1">New project</h1>
 
       <Suspense fallback={null}>
         <ErrorBanner searchParams={searchParams} />

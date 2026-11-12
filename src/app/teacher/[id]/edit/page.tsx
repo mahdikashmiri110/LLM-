@@ -5,6 +5,10 @@ import { listOwnProjects } from "@/features/projects";
 import { SubmitButton } from "@/components/submit-button";
 import { updateProjectAction } from "../../actions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 async function ErrorBanner({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const { error } = await searchParams;
   if (!error) return null;
@@ -39,7 +43,7 @@ export default async function EditProjectPage({
 
   return (
     <div className="flex max-w-lg flex-col gap-6">
-      <h1 className="h1">Edit Project</h1>
+      <h1 className="h1">Edit project</h1>
 
       <Suspense fallback={null}>
         <ErrorBanner searchParams={searchParams} />

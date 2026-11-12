@@ -3,6 +3,10 @@ import { db } from "@/db";
 import { aiUsages } from "@/db/schema";
 import { listAllSubmissions } from "@/features/submissions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 export default async function AllSubmissionsPage() {
   const submissions = await listAllSubmissions();
 
@@ -14,7 +18,7 @@ export default async function AllSubmissionsPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="h1">All Submissions</h1>
+      <h1 className="h1">All submissions</h1>
       <p className="text-sm text-muted">Read-only — scoring belongs to the owning teacher.</p>
 
       <div className="panel overflow-x-auto p-0">

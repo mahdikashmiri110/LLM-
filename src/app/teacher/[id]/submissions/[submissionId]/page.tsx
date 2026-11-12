@@ -11,6 +11,10 @@ import {
 import { SubmitButton } from "@/components/submit-button";
 import { scoreSubmissionAction } from "../../../actions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 const ERROR_MESSAGES: Record<string, string> = {
   "not-found": "That submission could not be found.",
 };

@@ -5,6 +5,10 @@ import { requireRole } from "@/features/auth/guard";
 import { listOwnProjects } from "@/features/projects";
 import { listSubmissionsByProject } from "@/features/submissions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 export default async function ProjectSubmissionsPage({
   params,
 }: {

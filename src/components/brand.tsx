@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import Link from "next/link";
 
 // The Alatau ridge — the range above Almaty — is the one signature element:
@@ -53,8 +52,6 @@ export function RidgeLine({ draw = false, className = "" }: { draw?: boolean; cl
         strokeLinejoin="round"
         vectorEffect="non-scaling-stroke"
         className={draw ? "ridge-draw" : ""}
-        style={draw ? ({ "--ridge-length": 1500 } as CSSProperties) : undefined}
-        pathLength={1500}
       />
       {/* Snow on the highest peak, appearing after the line arrives. */}
       <path

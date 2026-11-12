@@ -9,6 +9,10 @@ import { getAiSettings } from "@/features/ai";
 import { AiHelpWidget } from "../ai-help-widget";
 import { SubmitWorkForm } from "../submit-work-form";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 async function ErrorBanner({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const { error } = await searchParams;
   if (!error) return null;

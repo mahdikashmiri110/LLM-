@@ -1,13 +1,17 @@
 import { requireRole } from "@/features/auth/guard";
 import { listOwnSubmissions } from "@/features/submissions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 export default async function MyResultsPage() {
   const session = await requireRole("student");
   const submissions = await listOwnSubmissions(session.userId);
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="h1">My Results</h1>
+      <h1 className="h1">My results</h1>
 
       <ul className="flex flex-col gap-4">
         {submissions.map((s) => (

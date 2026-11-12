@@ -3,6 +3,10 @@ import { listStudents } from "@/features/users";
 import { SubmitButton } from "@/components/submit-button";
 import { createStudentAction, removeUserAction } from "../actions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 const ERROR_MESSAGES: Record<string, string> = {
   "email-exists": "A user with that email already exists.",
   "cannot-remove-admin": "The admin account cannot be removed.",

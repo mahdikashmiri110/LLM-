@@ -1,11 +1,15 @@
 import { listAllProjects } from "@/features/projects";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 export default async function AllProjectsPage() {
   const projects = await listAllProjects();
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="h1">All Projects</h1>
+      <h1 className="h1">All projects</h1>
       <p className="text-sm text-muted">Read-only — editing belongs to the owning teacher.</p>
 
       <div className="panel overflow-x-auto p-0">

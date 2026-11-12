@@ -300,18 +300,20 @@ h2 {
    ========================================================================== */
 
 /* The one automatic moment: the ridge line draws itself on the landing page. */
+/* 3000 is longer than the path at any screen width. No pathLength on the path:
+   Chrome combines it badly with non-scaling-stroke and cuts the stroke short. */
 @keyframes ridge-draw {
   from {
-    stroke-dashoffset: var(--ridge-length, 2400);
+    stroke-dashoffset: 3000;
   }
   to {
     stroke-dashoffset: 0;
   }
 }
 .ridge-draw {
-  stroke-dasharray: var(--ridge-length, 2400);
-  stroke-dashoffset: var(--ridge-length, 2400);
-  animation: ridge-draw 2.4s var(--ease-out-quint) 0.2s forwards;
+  stroke-dasharray: 3000;
+  stroke-dashoffset: 3000;
+  animation: ridge-draw 3s var(--ease-out-quint) 0.2s forwards;
 }
 
 /* Content that appears because the user did something (results, expanding). */

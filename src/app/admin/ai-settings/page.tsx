@@ -3,6 +3,10 @@ import { getAiSettings } from "@/features/ai";
 import { SubmitButton } from "@/components/submit-button";
 import { updateAiSettingsAction } from "../actions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 async function Banner({
   searchParams,
 }: {
@@ -35,7 +39,7 @@ export default async function AiSettingsPage({
 
   return (
     <div className="flex max-w-md flex-col gap-6">
-      <h1 className="h1">AI Settings</h1>
+      <h1 className="h1">AI settings</h1>
 
       <Suspense fallback={null}>
         <Banner searchParams={searchParams} />

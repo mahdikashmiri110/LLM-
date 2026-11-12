@@ -8,6 +8,10 @@ import { listOwnProjects } from "@/features/projects";
 import { SubmitButton } from "@/components/submit-button";
 import { publishProjectAction, deleteProjectAction } from "./actions";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 const ERROR_MESSAGES: Record<string, string> = {
   "not-found": "That project could not be found.",
   "deadline-passed": "Cannot publish — the deadline has already passed. Edit it first.",
@@ -59,13 +63,11 @@ export default async function TeacherProjectsPage({
   return (
     <div className="flex flex-col gap-6">
       <div className="flex items-center justify-between">
-        <h1 className="h1">My Projects</h1>
+        <h1 className="h1">My projects</h1>
         <Link
           href="/teacher/new"
           className="btn btn-primary btn-sm"
-        >
-          New Project
-        </Link>
+        >New project</Link>
       </div>
 
       <Suspense fallback={null}>

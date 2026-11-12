@@ -4,6 +4,10 @@ import { db } from "@/db";
 import { projects, submissions } from "@/db/schema";
 import { listTeachers, listStudents } from "@/features/users";
 
+// Personalized page: it reads the session and the database on every request, so it
+// is allowed to block instead of being validated for instant navigation (see layout).
+export const instant = false;
+
 async function getDashboardCounts() {
   const [teachers, students, [projectRow], [submissionRow]] = await Promise.all([
     listTeachers(),

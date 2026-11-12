@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
+import { useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
 // Types only — the recommender itself runs on the server behind /api/majors/recommend.
 import type { Language, ProgramResult, RecommendResult, Source } from "@/features/majors";
 import { s, STRINGS } from "./strings";
@@ -27,6 +27,7 @@ export function RecommenderForm({ university, exam }: { university: string; exam
   const [pending, setPending] = useState(false);
   // Bumped on every answer so the results' entrance animation replays.
   const [runId, setRunId] = useState(0);
+  const resultsRef = useRef<HTMLDivElement>(null);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -72,6 +73,10 @@ export function RecommenderForm({ university, exam }: { university: string; exam
       } else {
         setResult(data as RecommendResult);
         setRunId((n) => n + 1);
+        // On narrow screens the results sit below the long form: bring them into view.
+        if (window.matchMedia("(max-width: 1023px)").matches) {
+          requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+        }
       }
     } catch {
       setError(s("error", lang));
@@ -163,7 +168,7 @@ export function RecommenderForm({ university, exam }: { university: string; exam
           </button>
         </form>
 
-        <div className="flex flex-col gap-4 lg:sticky lg:top-20">
+        <div ref={resultsRef} className="flex scroll-mt-20 flex-col gap-4 lg:sticky lg:top-20">
           <p className="alert alert-note">{s("disclaimer", lang)}</p>
           {error && (
             <p role="alert" className="alert alert-error fade-in">

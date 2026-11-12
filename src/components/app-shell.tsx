@@ -22,13 +22,13 @@ export function AppShell({
   return (
     <div className="min-h-screen">
       <header className="sticky top-0 z-20 border-b border-line bg-surface/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center gap-6 px-5">
+        <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 sm:gap-6 sm:px-5">
           <div className="py-3">
             <Brand href={home} subtitle={role} />
           </div>
           <NavLinks items={items} />
           <form action={logoutAction} className="ml-auto">
-            <SubmitButton pendingText="Signing out…" className="btn btn-quiet text-sm">
+            <SubmitButton pendingText="Signing out…" className="btn btn-quiet shrink-0 text-sm whitespace-nowrap">
               Sign out
             </SubmitButton>
           </form>
