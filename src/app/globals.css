@@ -1,24 +1,371 @@
 @import "tailwindcss";
 
-/* The app's pages are designed light-only (dark text, light panels). The
-   create-next-app starter switched the page background to near-black in dark
-   mode, which made headings and labels on /login and /signup unreadable, so
-   the dark override is gone and the browser is told to stay light. */
+/* ==========================================================================
+   Alatau design system
+   One mountain-ridge line is the signature (components/brand.tsx); the rest
+   stays quiet. Light theme only: pages are designed dark-on-light.
+   ========================================================================== */
+
+@theme {
+  /* Palette */
+  --color-snow: #f4f7fa; /* page */
+  --color-surface: #ffffff; /* panels */
+  --color-line: #dfe5ee; /* borders */
+  --color-line-strong: #c5cfdc;
+  --color-ink: #15223b; /* text */
+  --color-ink-soft: #3e4b66; /* secondary text, ~8:1 on white */
+  --color-muted: #647089; /* tertiary text, ~4.6:1 on white */
+
+  --color-lapis: #2b59c3; /* primary */
+  --color-lapis-deep: #1f4499;
+  --color-lapis-tint: #e8eefb;
+
+  --color-sky: #1e9dbb; /* decorative only (low contrast as text) */
+  --color-sky-ink: #136a80; /* sky as text */
+  --color-sky-tint: #e3f4f8;
+
+  --color-saffron: #e0a32e; /* rare highlight, fills only */
+  --color-saffron-ink: #7a5208;
+  --color-saffron-tint: #fbf0d8;
+
+  --color-pine: #1d7f5a; /* eligible / success */
+  --color-pine-tint: #e2f3eb;
+  --color-clay: #b93a48; /* ineligible / error */
+  --color-clay-tint: #fbe8ea;
+
+  /* Type */
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-unbounded), var(--font-onest), ui-sans-serif, sans-serif;
+
+  /* Radius follows hierarchy: controls < panels; pills only for status. */
+  --radius-control: 0.375rem;
+  --radius-panel: 0.875rem;
+
+  /* Motion */
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 :root {
-  --background: #fafafa;
-  --foreground: #171717;
   color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+body {
+  background: var(--color-snow);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+/* Type scale (major third, 1.25). Display face for page headings only. */
+h1,
+.h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+}
+h2 {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-lapis);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-lapis-tint);
+}
+
+/* ==========================================================================
+   Components
+   ========================================================================== */
+@layer components {
+  /* Buttons ------------------------------------------------------------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-control);
+    padding: 0.55rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease,
+      border-color 160ms ease,
+      transform 120ms var(--ease-out-quint);
+    cursor: pointer;
+  }
+  /* Press feedback: the button gives slightly under the finger. */
+  .btn:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+  .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: var(--color-lapis);
+    color: #fff;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-lapis-deep);
+  }
+  .btn-secondary {
+    background: var(--color-surface);
+    color: var(--color-ink);
+    border: 1px solid var(--color-line-strong);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    border-color: var(--color-lapis);
+    color: var(--color-lapis-deep);
+  }
+  .btn-danger {
+    background: var(--color-surface);
+    color: var(--color-clay);
+    border: 1px solid #e9c3c8;
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: var(--color-clay-tint);
+  }
+  .btn-sm {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.8125rem;
+  }
+  .btn-quiet {
+    padding: 0.3rem 0.5rem;
+    color: var(--color-muted);
+    font-weight: 500;
+  }
+  .btn-quiet:hover:not(:disabled) {
+    color: var(--color-ink);
+  }
+
+  /* Forms --------------------------------------------------------------- */
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-ink-soft);
+  }
+  .input {
+    width: 100%;
+    border-radius: var(--radius-control);
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-surface);
+    padding: 0.55rem 0.75rem;
+    font-size: 0.9375rem;
+    font-weight: 400;
+    color: var(--color-ink);
+    transition:
+      border-color 140ms ease,
+      box-shadow 140ms ease;
+  }
+  .input::placeholder {
+    color: #9aa3b5;
+  }
+  .input:hover {
+    border-color: #a9b5c6;
+  }
+  .input:focus {
+    outline: none;
+    border-color: var(--color-lapis);
+    box-shadow: 0 0 0 3px rgb(43 89 195 / 0.18);
+  }
+  .input-sm {
+    width: auto;
+    padding: 0.3rem 0.55rem;
+    font-size: 0.8125rem;
+  }
+
+  /* Surfaces ------------------------------------------------------------ */
+  .panel {
+    border-radius: var(--radius-panel);
+    border: 1px solid var(--color-line);
+    background: var(--color-surface);
+    padding: 1.25rem;
+  }
+
+  /* Messages ------------------------------------------------------------ */
+  .alert {
+    border-radius: var(--radius-control);
+    padding: 0.6rem 0.85rem;
+    font-size: 0.875rem;
+    border-left: 3px solid;
+  }
+  .alert-error {
+    background: var(--color-clay-tint);
+    color: #8c2431;
+    border-color: var(--color-clay);
+  }
+  .alert-success {
+    background: var(--color-pine-tint);
+    color: #135c40;
+    border-color: var(--color-pine);
+  }
+  .alert-info {
+    background: var(--color-lapis-tint);
+    color: var(--color-lapis-deep);
+    border-color: var(--color-lapis);
+  }
+  .alert-note {
+    background: var(--color-saffron-tint);
+    color: var(--color-saffron-ink);
+    border-color: var(--color-saffron);
+  }
+
+  /* Status pills (the only fully rounded shape) -------------------------- */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .pill-neutral {
+    background: #edf1f6;
+    color: var(--color-ink-soft);
+  }
+  .pill-good {
+    background: var(--color-pine-tint);
+    color: #135c40;
+  }
+  .pill-check {
+    background: var(--color-saffron-tint);
+    color: var(--color-saffron-ink);
+  }
+  .pill-bad {
+    background: var(--color-clay-tint);
+    color: #8c2431;
+  }
+  .pill-info {
+    background: var(--color-sky-tint);
+    color: var(--color-sky-ink);
+  }
+
+  /* Links ---------------------------------------------------------------- */
+  .link {
+    color: var(--color-lapis);
+    font-weight: 500;
+    text-underline-offset: 3px;
+  }
+  .link:hover {
+    color: var(--color-lapis-deep);
+    text-decoration: underline;
+  }
+
+  /* Tables --------------------------------------------------------------- */
+  .table {
+    width: 100%;
+    text-align: left;
+    font-size: 0.875rem;
+  }
+  .table thead th {
+    padding: 0.6rem 0.75rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-muted);
+    border-bottom: 1px solid var(--color-line);
+  }
+  .table tbody td {
+    padding: 0.7rem 0.75rem;
+    border-bottom: 1px solid #edf1f6;
+    vertical-align: middle;
+  }
+  .table tbody tr {
+    transition: background-color 120ms ease;
+  }
+  .table tbody tr:hover {
+    background: #f8fafc;
+  }
+  .table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+}
+
+/* ==========================================================================
+   Motion
+   ========================================================================== */
+
+/* The one automatic moment: the ridge line draws itself on the landing page. */
+@keyframes ridge-draw {
+  from {
+    stroke-dashoffset: var(--ridge-length, 2400);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.ridge-draw {
+  stroke-dasharray: var(--ridge-length, 2400);
+  stroke-dashoffset: var(--ridge-length, 2400);
+  animation: ridge-draw 2.4s var(--ease-out-quint) 0.2s forwards;
+}
+
+/* Content that appears because the user did something (results, expanding). */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-in {
+  animation: rise-in 420ms var(--ease-out-quint) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.fade-in {
+  animation: fade-in 300ms ease both;
+}
+
+/* Expandable source text (<details>) opens smoothly where supported. */
+details.expand::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition:
+    block-size 260ms var(--ease-out-quint),
+    content-visibility 260ms allow-discrete;
+}
+details.expand[open]::details-content {
+  block-size: auto;
+}
+:root {
+  interpolate-size: allow-keywords;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+  }
+  .ridge-draw {
+    stroke-dashoffset: 0;
+  }
 }

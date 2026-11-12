@@ -33,7 +33,7 @@ export const STRINGS = {
   strengthsHint: { en: "e.g. good at math, like writing", ru: "например, хорошо знаю математику, люблю писать", kk: "мысалы, математиканы жақсы білемін, жазғанды ұнатамын" },
   goals: { en: "Goals", ru: "Цели", kk: "Мақсаттар" },
   goalsHint: { en: "e.g. become a doctor, work in IT", ru: "например, стать врачом, работать в IT", kk: "мысалы, дәрігер болу, IT саласында жұмыс істеу" },
-  question: { en: "Your question (optional)", ru: "Ваш вопрос (необязательно)", kk: "Сұрағыңыз (міндетті емес)" },
+  question: { en: "Your question", ru: "Ваш вопрос", kk: "Сұрағыңыз" },
   questionHint: { en: "e.g. Which program has the most AI?", ru: "например, в какой программе больше всего ИИ?", kk: "мысалы, қай бағдарламада ЖИ көбірек?" },
   consent: {
     en: "Allow my question to be saved anonymously (no name or account) to improve the recommender.",
@@ -69,6 +69,22 @@ export const STRINGS = {
     kk: "Түсіндірмелерді ЖИ тек нөмірленген дереккөздер негізінде жазды.",
   },
   error: { en: "Something went wrong.", ru: "Что-то пошло не так.", kk: "Бірдеңе дұрыс болмады." },
+  askSection: { en: "Ask a question (optional)", ru: "Задайте вопрос (необязательно)", kk: "Сұрақ қойыңыз (міндетті емес)" },
+  bestMatch: { en: "Best match", ru: "Лучшее совпадение", kk: "Ең сәйкес келетіні" },
+  otherMatches: { en: "Also worth considering", ru: "Также стоит рассмотреть", kk: "Сондай-ақ қарастыруға болады" },
+  emptyResults: {
+    en: "Your matches will appear here, with the reasons and sources for each.",
+    ru: "Здесь появятся подходящие программы с причинами и источниками.",
+    kk: "Мұнда сізге сәйкес бағдарламалар себептері мен дереккөздерімен бірге шығады.",
+  },
+  whatWeChecked: { en: "What we checked", ru: "Что мы проверили", kk: "Не тексерілді" },
+  openSource: { en: "Open the source page", ru: "Открыть страницу источника", kk: "Дереккөз бетін ашу" },
+  sec_overview: { en: "About the program", ru: "О программе", kk: "Бағдарлама туралы" },
+  sec_outcomes: { en: "Graduate outcomes", ru: "Результаты обучения", kk: "Оқыту нәтижелері" },
+  sec_requirements: { en: "Admission requirements", ru: "Требования к поступлению", kk: "Түсу талаптары" },
+  sec_curriculum: { en: "Curriculum", ru: "Учебный план", kk: "Оқу жоспары" },
+  sec_careers: { en: "Careers", ru: "Карьера", kk: "Мансап" },
+  sec_faq: { en: "Questions and answers", ru: "Вопросы и ответы", kk: "Сұрақтар мен жауаптар" },
 } satisfies Record<string, Record<Language, string>>;
 
 export function s(key: keyof typeof STRINGS, lang: Language, vars: Record<string, string | number> = {}): string {

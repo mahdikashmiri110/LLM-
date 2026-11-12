@@ -27,14 +27,14 @@ async function Banner({
   const { error, success } = await searchParams;
   if (error) {
     return (
-      <p role="alert" className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
+      <p role="alert" className="alert alert-error">
         {ERROR_MESSAGES[error] ?? error}
       </p>
     );
   }
   if (success) {
     return (
-      <p role="status" className="rounded-md bg-green-50 px-3 py-2 text-sm text-green-700">
+      <p role="status" className="alert alert-success">
         {SUCCESS_MESSAGES[success] ?? "Done."}
       </p>
     );
@@ -59,10 +59,10 @@ export default async function TeacherProjectsPage({
   return (
     <div className="flex flex-col gap-6">
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-semibold text-neutral-900">My Projects</h1>
+        <h1 className="h1">My Projects</h1>
         <Link
           href="/teacher/new"
-          className="rounded-md bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700"
+          className="btn btn-primary btn-sm"
         >
           New Project
         </Link>
@@ -72,67 +72,69 @@ export default async function TeacherProjectsPage({
         <Banner searchParams={searchParams} />
       </Suspense>
 
-      <table className="w-full text-left text-sm">
-        <thead>
-          <tr className="border-b border-neutral-200 text-neutral-500">
-            <th className="py-2">Title</th>
-            <th className="py-2">Field</th>
-            <th className="py-2">Deadline</th>
-            <th className="py-2">Status</th>
-            <th className="py-2">Submissions</th>
-            <th className="py-2" />
-          </tr>
-        </thead>
-        <tbody>
-          {projects.map((p) => (
-            <tr key={p.id} className="border-b border-neutral-100">
-              <td className="py-2">{p.title}</td>
-              <td className="py-2">{p.field ?? "—"}</td>
-              <td className="py-2">{p.deadline.toLocaleDateString()}</td>
-              <td className="py-2">
-                {p.publishDate ? (
-                  <span className="rounded-full bg-blue-50 px-2 py-0.5 text-xs text-blue-700">Published</span>
-                ) : (
-                  <span className="rounded-full bg-neutral-100 px-2 py-0.5 text-xs text-neutral-500">Draft</span>
-                )}
-              </td>
-              <td className="py-2">
-                <Link href={`/teacher/${p.id}/submissions`} className="text-blue-600 hover:underline">
-                  {countMap.get(p.id) ?? 0}
-                </Link>
-              </td>
-              <td className="py-2 text-right">
-                <div className="flex items-center justify-end gap-3">
-                  <Link href={`/teacher/${p.id}/edit`} className="text-blue-600 hover:underline">
-                    Edit
+      <div className="panel overflow-x-auto p-0">
+      <table className="table">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Field</th>
+              <th>Deadline</th>
+              <th>Status</th>
+              <th>Submissions</th>
+              <th />
+            </tr>
+          </thead>
+          <tbody>
+            {projects.map((p) => (
+              <tr key={p.id}>
+                <td>{p.title}</td>
+                <td>{p.field ?? "—"}</td>
+                <td>{p.deadline.toLocaleDateString()}</td>
+                <td>
+                  {p.publishDate ? (
+                    <span className="pill pill-info">Published</span>
+                  ) : (
+                    <span className="pill pill-neutral">Draft</span>
+                  )}
+                </td>
+                <td>
+                  <Link href={`/teacher/${p.id}/submissions`} className="link">
+                    {countMap.get(p.id) ?? 0}
                   </Link>
-                  {!p.publishDate && (
-                    <form action={publishProjectAction}>
+                </td>
+                <td className="text-right">
+                  <div className="flex items-center justify-end gap-3">
+                    <Link href={`/teacher/${p.id}/edit`} className="link">
+                      Edit
+                    </Link>
+                    {!p.publishDate && (
+                      <form action={publishProjectAction}>
+                        <input type="hidden" name="id" value={p.id} />
+                        <SubmitButton pendingText="Publishing…" className="link text-pine disabled:opacity-50">
+                          Publish
+                        </SubmitButton>
+                      </form>
+                    )}
+                    <form action={deleteProjectAction}>
                       <input type="hidden" name="id" value={p.id} />
-                      <SubmitButton pendingText="Publishing…" className="text-green-600 hover:underline disabled:opacity-50">
-                        Publish
+                      <SubmitButton pendingText="Deleting…" className="link text-clay hover:text-clay disabled:opacity-50">
+                        Delete
                       </SubmitButton>
                     </form>
-                  )}
-                  <form action={deleteProjectAction}>
-                    <input type="hidden" name="id" value={p.id} />
-                    <SubmitButton pendingText="Deleting…" className="text-red-600 hover:underline disabled:opacity-50">
-                      Delete
-                    </SubmitButton>
-                  </form>
-                </div>
-              </td>
-            </tr>
-          ))}
-          {projects.length === 0 && (
-            <tr>
-              <td colSpan={6} className="py-4 text-center text-neutral-400">
-                No projects yet.
-              </td>
-            </tr>
-          )}
-        </tbody>
-      </table>
+                  </div>
+                </td>
+              </tr>
+            ))}
+            {projects.length === 0 && (
+              <tr>
+                <td colSpan={6} className="py-8 text-center text-muted">
+                  No projects yet.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

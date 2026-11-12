@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BackLink } from "@/components/back-link";
 import { notFound } from "next/navigation";
 import { requireRole } from "@/features/auth/guard";
 import { listOwnProjects } from "@/features/projects";
@@ -23,54 +24,54 @@ export default async function ProjectSubmissionsPage({
 
   return (
     <div className="flex flex-col gap-6">
-      <Link href="/teacher" className="text-sm text-blue-600 hover:underline">
-        ← Back to my projects
-      </Link>
-      <h1 className="text-2xl font-semibold text-neutral-900">Submissions for &quot;{project.title}&quot;</h1>
+      <BackLink href="/teacher">Back to my projects</BackLink>
+      <h1 className="h1">Submissions for &quot;{project.title}&quot;</h1>
 
-      <table className="w-full text-left text-sm">
-        <thead>
-          <tr className="border-b border-neutral-200 text-neutral-500">
-            <th className="py-2">Student</th>
-            <th className="py-2">Title</th>
-            <th className="py-2">Submitted</th>
-            <th className="py-2">Status</th>
-            <th className="py-2" />
-          </tr>
-        </thead>
-        <tbody>
-          {submissions.map((s) => (
-            <tr key={s.id} className="border-b border-neutral-100">
-              <td className="py-2">
-                {s.user?.name} {s.user?.lastName}
-              </td>
-              <td className="py-2">{s.title}</td>
-              <td className="py-2">{s.date.toLocaleString()}</td>
-              <td className="py-2">
-                {s.score !== null ? (
-                  <span className="rounded-full bg-green-50 px-2 py-0.5 text-xs text-green-700">
-                    Scored: {s.score}
-                  </span>
-                ) : (
-                  <span className="rounded-full bg-neutral-100 px-2 py-0.5 text-xs text-neutral-500">Pending</span>
-                )}
-              </td>
-              <td className="py-2 text-right">
-                <Link href={`/teacher/${project.id}/submissions/${s.id}`} className="text-blue-600 hover:underline">
-                  Review
-                </Link>
-              </td>
-            </tr>
-          ))}
-          {submissions.length === 0 && (
+      <div className="panel overflow-x-auto p-0">
+      <table className="table">
+          <thead>
             <tr>
-              <td colSpan={5} className="py-4 text-center text-neutral-400">
-                No submissions yet.
-              </td>
+              <th>Student</th>
+              <th>Title</th>
+              <th>Submitted</th>
+              <th>Status</th>
+              <th />
             </tr>
-          )}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {submissions.map((s) => (
+              <tr key={s.id}>
+                <td>
+                  {s.user?.name} {s.user?.lastName}
+                </td>
+                <td>{s.title}</td>
+                <td>{s.date.toLocaleString()}</td>
+                <td>
+                  {s.score !== null ? (
+                    <span className="rounded-full bg-pine-tint px-2 py-0.5 text-xs text-pine">
+                      Scored: {s.score}
+                    </span>
+                  ) : (
+                    <span className="pill pill-neutral">Pending</span>
+                  )}
+                </td>
+                <td className="text-right">
+                  <Link href={`/teacher/${project.id}/submissions/${s.id}`} className="link">
+                    Review
+                  </Link>
+                </td>
+              </tr>
+            ))}
+            {submissions.length === 0 && (
+              <tr>
+                <td colSpan={5} className="py-8 text-center text-muted">
+                  No submissions yet.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

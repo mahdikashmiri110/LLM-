@@ -9,7 +9,7 @@ async function ErrorBanner({ searchParams }: { searchParams: Promise<{ error?: s
   const { error } = await searchParams;
   if (!error) return null;
   return (
-    <p role="alert" className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
+    <p role="alert" className="alert alert-error">
       {error}
     </p>
   );
@@ -39,7 +39,7 @@ export default async function EditProjectPage({
 
   return (
     <div className="flex max-w-lg flex-col gap-6">
-      <h1 className="text-2xl font-semibold text-neutral-900">Edit Project</h1>
+      <h1 className="h1">Edit Project</h1>
 
       <Suspense fallback={null}>
         <ErrorBanner searchParams={searchParams} />
@@ -47,52 +47,52 @@ export default async function EditProjectPage({
 
       <form action={updateProjectAction} className="flex flex-col gap-4">
         <input type="hidden" name="id" value={project.id} />
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Title
           <input
             name="title"
             required
             defaultValue={project.title}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Requirements
           <textarea
             name="requirements"
             required
             rows={4}
             defaultValue={project.requirements ?? ""}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Links
           <input
             name="links"
             defaultValue={project.links ?? ""}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Field of study
           <input
             name="field"
             defaultValue={project.field ?? ""}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Deadline
           <input
             type="datetime-local"
             name="deadline"
             required
             defaultValue={toDatetimeLocal(project.deadline)}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <SubmitButton className="rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-50">
+        <SubmitButton className="btn btn-primary">
           Save
         </SubmitButton>
       </form>

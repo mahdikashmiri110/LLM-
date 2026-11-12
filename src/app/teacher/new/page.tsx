@@ -6,7 +6,7 @@ async function ErrorBanner({ searchParams }: { searchParams: Promise<{ error?: s
   const { error } = await searchParams;
   if (!error) return null;
   return (
-    <p role="alert" className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
+    <p role="alert" className="alert alert-error">
       {error}
     </p>
   );
@@ -19,46 +19,46 @@ export default function NewProjectPage({
 }) {
   return (
     <div className="flex max-w-lg flex-col gap-6">
-      <h1 className="text-2xl font-semibold text-neutral-900">New Project</h1>
+      <h1 className="h1">New Project</h1>
 
       <Suspense fallback={null}>
         <ErrorBanner searchParams={searchParams} />
       </Suspense>
 
       <form action={createProjectAction} className="flex flex-col gap-4">
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Title
-          <input name="title" required className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900" />
+          <input name="title" required className="input" />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Requirements
           <textarea
             name="requirements"
             required
             rows={4}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Links
-          <input name="links" className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900" />
+          <input name="links" className="input" />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Field of study
-          <input name="field" className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900" />
+          <input name="field" className="input" />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Deadline
           <input
             type="datetime-local"
             name="deadline"
             required
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
         <SubmitButton
           pendingText="Creating…"
-          className="rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-50"
+          className="btn btn-primary"
         >
           Create
         </SubmitButton>

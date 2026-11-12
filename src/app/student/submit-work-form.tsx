@@ -90,28 +90,28 @@ export function SubmitWorkForm({ projectId, maxFileBytes }: { projectId: number;
   }
 
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col gap-4 rounded-md border border-neutral-200 bg-white p-4">
+    <form onSubmit={handleSubmit} className="flex flex-col gap-4 rounded-md border border-line bg-surface p-4">
       <input type="hidden" name="projectId" value={projectId} />
-      <h2 className="text-lg font-medium text-neutral-900">Submit your work</h2>
+      <h2 className="text-lg font-medium text-ink">Submit your work</h2>
       {error && (
-        <p role="alert" className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
+        <p role="alert" className="alert alert-error">
           {error}
         </p>
       )}
-      <label className="flex flex-col gap-1 text-sm text-neutral-700">
+      <label className="field">
         Submission title
-        <input name="title" required className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900" />
+        <input name="title" required className="input" />
       </label>
-      <label className="flex flex-col gap-1 text-sm text-neutral-700">
+      <label className="field">
         Field of study
-        <input name="fieldOfStudy" className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900" />
+        <input name="fieldOfStudy" className="input" />
       </label>
-      <label className="flex flex-col gap-1 text-sm text-neutral-700">
+      <label className="field">
         File (max {maxMb} MB)
-        <input type="file" name="file" required className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900" />
+        <input type="file" name="file" required className="input" />
       </label>
       {progress !== null && (
-        <div className="flex items-center gap-2 text-sm text-neutral-600">
+        <div className="flex items-center gap-2 text-sm text-ink-soft">
           <progress value={progress} max={100} className="h-2 flex-1" />
           <span>{progress === 100 ? "Finishing…" : `${progress}%`}</span>
         </div>
@@ -119,7 +119,7 @@ export function SubmitWorkForm({ projectId, maxFileBytes }: { projectId: number;
       <button
         type="submit"
         disabled={busy}
-        className="rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-50"
+        className="btn btn-primary"
       >
         {busy ? "Submitting…" : "Submit"}
       </button>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { count } from "drizzle-orm";
 import { db } from "@/db";
 import { projects, submissions } from "@/db/schema";
@@ -19,12 +20,12 @@ async function getDashboardCounts() {
   };
 }
 
-function StatCard({ label, value }: { label: string; value: number }) {
+function StatCard({ label, value, href }: { label: string; value: number; href: string }) {
   return (
-    <div className="rounded-md border border-neutral-200 bg-white px-4 py-3">
-      <div className="text-sm text-neutral-500">{label}</div>
-      <div className="text-2xl font-semibold text-neutral-900">{value}</div>
-    </div>
+    <Link href={href} className="panel block transition-colors hover:border-lapis/50">
+      <div className="font-display text-3xl font-semibold text-ink tabular-nums">{value}</div>
+      <div className="mt-1 text-sm text-ink-soft">{label}</div>
+    </Link>
   );
 }
 
@@ -33,12 +34,12 @@ export default async function AdminDashboardPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="text-2xl font-semibold text-neutral-900">Dashboard</h1>
+      <h1 className="h1">Dashboard</h1>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-        <StatCard label="Teachers" value={counts.teacherCount} />
-        <StatCard label="Students" value={counts.studentCount} />
-        <StatCard label="Projects" value={counts.projectCount} />
-        <StatCard label="Submissions" value={counts.submissionCount} />
+        <StatCard label="Teachers" value={counts.teacherCount} href="/admin/teachers" />
+        <StatCard label="Students" value={counts.studentCount} href="/admin/students" />
+        <StatCard label="Projects" value={counts.projectCount} href="/admin/projects" />
+        <StatCard label="Submissions" value={counts.submissionCount} href="/admin/submissions" />
       </div>
     </div>
   );

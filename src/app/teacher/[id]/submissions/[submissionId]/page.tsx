@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import Link from "next/link";
+import { BackLink } from "@/components/back-link";
 import { notFound } from "next/navigation";
 import { requireRole } from "@/features/auth/guard";
 import {
@@ -19,7 +19,7 @@ async function ErrorBanner({ searchParams }: { searchParams: Promise<{ error?: s
   const { error } = await searchParams;
   if (!error) return null;
   return (
-    <p role="alert" className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
+    <p role="alert" className="alert alert-error">
       {ERROR_MESSAGES[error] ?? error}
     </p>
   );
@@ -29,7 +29,7 @@ async function SuccessBanner({ searchParams }: { searchParams: Promise<{ success
   const { success } = await searchParams;
   if (!success) return null;
   return (
-    <p role="status" className="rounded-md bg-green-50 px-3 py-2 text-sm text-green-700">
+    <p role="status" className="alert alert-success">
       Score saved.
     </p>
   );
@@ -37,20 +37,20 @@ async function SuccessBanner({ searchParams }: { searchParams: Promise<{ success
 
 async function FileLink({ submission }: { submission: { file: string | null } }) {
   if (!submission.file) {
-    return <p className="text-sm text-neutral-400">No file attached.</p>;
+    return <p className="text-sm text-muted">No file attached.</p>;
   }
   let url: string | null;
   try {
     url = await getSubmissionFileUrl(submission);
   } catch {
     return (
-      <p className="text-sm text-amber-600">
+      <p className="text-sm text-saffron-ink">
         File storage is not configured yet — cannot generate a download link.
       </p>
     );
   }
   return (
-    <a href={url ?? undefined} target="_blank" rel="noreferrer" className="text-sm text-blue-600 hover:underline">
+    <a href={url ?? undefined} target="_blank" rel="noreferrer" className="link text-sm">
       Download submitted file
     </a>
   );
@@ -86,23 +86,24 @@ export default async function ReviewSubmissionPage({
 
   return (
     <div className="flex max-w-2xl flex-col gap-6">
-      <Link href={`/teacher/${projectId}/submissions`} className="text-sm text-blue-600 hover:underline">
-        ← Back to submissions
-      </Link>
-      <h1 className="text-2xl font-semibold text-neutral-900">{submission.title}</h1>
-      <div className="text-sm text-neutral-500">
-        By {submission.user?.name} {submission.user?.lastName} · Submitted {submission.date.toLocaleString()}
-        {submission.fieldOfStudy && <> · {submission.fieldOfStudy}</>}
+      <BackLink href={`/teacher/${projectId}/submissions`}>Back to submissions</BackLink>
+      <h1 className="h1">{submission.title}</h1>
+      <div className="flex flex-wrap gap-x-4 gap-y-0.5 text-sm text-muted">
+        <span>
+          By {submission.user?.name} {submission.user?.lastName}
+        </span>
+        <span>Submitted {submission.date.toLocaleString()}</span>
+        {submission.fieldOfStudy && <span>{submission.fieldOfStudy}</span>}
       </div>
 
-      <Suspense fallback={<p className="text-sm text-neutral-400">Resolving file link…</p>}>
+      <Suspense fallback={<p className="text-sm text-muted">Resolving file link…</p>}>
         <FileLink submission={submission} />
       </Suspense>
 
       {submission.aiFeedback && (
-        <div className="rounded-md border border-violet-200 bg-violet-50 p-4">
-          <h2 className="text-sm font-medium text-violet-700">AI feedback (reference)</h2>
-          <p className="mt-1 text-sm text-neutral-900">{submission.aiFeedback}</p>
+        <div className="panel border-sky/30 bg-sky-tint">
+          <h2 className="text-sm font-semibold text-sky-ink">AI feedback (reference)</h2>
+          <p className="mt-1 text-sm text-ink">{submission.aiFeedback}</p>
         </div>
       )}
 
@@ -115,11 +116,11 @@ export default async function ReviewSubmissionPage({
 
       <form
         action={scoreSubmissionAction}
-        className="flex flex-col gap-4 rounded-md border border-neutral-200 bg-white p-4"
+        className="flex flex-col gap-4 rounded-md border border-line bg-surface p-4"
       >
         <input type="hidden" name="projectId" value={projectId} />
         <input type="hidden" name="submissionId" value={submission.id} />
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Score
           <input
             type="number"
@@ -128,22 +129,22 @@ export default async function ReviewSubmissionPage({
             step="0.01"
             required
             defaultValue={submission.score ?? ""}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
-        <label className="flex flex-col gap-1 text-sm text-neutral-700">
+        <label className="field">
           Feedback
           <textarea
             name="feedback"
             required
             rows={4}
             defaultValue={submission.feedback ?? ""}
-            className="rounded-md border border-neutral-300 px-3 py-2 text-neutral-900"
+            className="input"
           />
         </label>
         <SubmitButton
           pendingText="Saving…"
-          className="rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-50"
+          className="btn btn-primary"
         >
           Save score
         </SubmitButton>
