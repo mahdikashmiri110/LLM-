@@ -12,19 +12,29 @@ import type { LocalizedText } from "./db/schema";
 // ---------------------------------------------------------------------------
 // Tuning knobs. Set with `npm run majors:eval` on the tune split only.
 
-// Values chosen by `npm run majors:eval -- --tune` on 2026-11-07 (tune split,
-// 25 synthetic cases); see plan.md for the test-split results.
+// Values chosen by `npm run majors:eval -- --tune` (tune split, 25 synthetic
+// cases): first on 2026-11-07 with 20 programs, re-tuned 2026-11-29 with 53.
+// See src/features/majors/plan.md for the test-split results.
 
 // A program counts as supported by evidence only if its best chunk's cosine
 // similarity to some part of the request reaches this. Below it, nothing is
 // recommended ("no evidence") instead of returning the least-bad guess.
-export const MIN_EVIDENCE_COSINE = Number(process.env.MAJORS_MIN_EVIDENCE ?? 0.78);
+// 0.78 -> 0.80 when the catalogue grew: with more programs, off-topic questions
+// find a slightly similar chunk more easily.
+export const MIN_EVIDENCE_COSINE = Number(process.env.MAJORS_MIN_EVIDENCE ?? 0.8);
 // How much each part of the request counts when ranking programs.
 export const QUERY_WEIGHTS = { question: 1, interests: 1, goals: 0.8, strengths: 0.6 } as const;
 // Recommendations scoring more than this below the best one are still shown
 // (up to 3), but marked as a "weaker" match, so a clear single match isn't
 // presented on equal footing with fillers.
 export const RELATIVE_MARGIN = Number(process.env.MAJORS_RELATIVE_MARGIN ?? 0.02);
+// An open program is only recommended if it scores within this of the best
+// match overall, eligible or not. Without it, a student whose real matches are
+// all closed got unrelated "fillers" (Design for a cybersecurity interest).
+// Chosen on the tune split 2026-11-29 (0.02, the only value that passed both
+// tune "partial-*" cases; it is the smallest value tried, so recheck it with
+// real questions). Infinity = off.
+export const MAX_GAP_FROM_BEST = Number(process.env.MAJORS_MAX_GAP ?? 0.02);
 const TOP_N = 3;
 // Sections that describe admission rules, not what a program is about.
 const TOPIC_ONLY_EXCLUDE = ["requirements"];
@@ -85,6 +95,7 @@ export type RecommendOptions = {
   keywordWeight?: number;
   minEvidenceCosine?: number;
   relativeMargin?: number;
+  maxGapFromBest?: number;
   // Scripts/tests only: use this Groq model instead of the admin's AI setting.
   llmModelOverride?: string;
 };
@@ -152,7 +163,11 @@ export async function recommend(input: RecommendRequest, opts: RecommendOptions 
   }
 
   const margin = opts.relativeMargin ?? RELATIVE_MARGIN;
-  const open = supported.filter((r) => byId.get(r.programId)!.status !== "ineligible").slice(0, TOP_N);
+  const maxGap = opts.maxGapFromBest ?? MAX_GAP_FROM_BEST;
+  const bestOverall = supported[0].score; // eligible or not
+  const open = supported
+    .filter((r) => byId.get(r.programId)!.status !== "ineligible" && r.score >= bestOverall - maxGap)
+    .slice(0, TOP_N);
   const strongCutoff = (open[0]?.score ?? 0) - margin;
   const cutoff = open.at(-1)?.score ?? -Infinity;
   const closed = supported

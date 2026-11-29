@@ -62,8 +62,9 @@ See [data/README.md](data/README.md) for the file format.
 |---|---|---|
 | `MAJORS_UNIVERSITY_CODE` / `_NAME` / `_URL` | demo values | The university the data describes |
 | `MAJORS_ADMISSION_EXAM`, `MAJORS_ADMISSION_YEAR` | `UNT`, current year | The exam rules used for eligibility |
-| `MAJORS_KEYWORD_WEIGHT` | 0.1 | Keyword bonus in hybrid search (tuned) |
-| `MAJORS_MIN_EVIDENCE` | 0.78 | Below this similarity, nothing is recommended (tuned) |
+| `MAJORS_KEYWORD_WEIGHT` | 0 | Keyword bonus in hybrid search (tuned; keyword matches still add candidates) |
+| `MAJORS_MIN_EVIDENCE` | 0.80 | Below this similarity, nothing is recommended (tuned) |
+| `MAJORS_MAX_GAP` | 0.02 | An open program is recommended only if it scores within this of the best match overall, so closed top matches aren't replaced by unrelated ones (tuned) |
 | `MAJORS_RELATIVE_MARGIN` | 0.02 | Matches further than this below the best one are labelled "weaker match" (tuned) |
 | `MAJORS_RATE_LIMIT_PER_MINUTE` | 10 | API requests per student per minute |
 | `MAJORS_LOG_QUESTIONS`, `MAJORS_LOG_RETENTION_DAYS` | true, 180 | Anonymous, consent-only question log |
@@ -71,7 +72,7 @@ See [data/README.md](data/README.md) for the file format.
 LLM explanations use the admin's AI settings (`/admin/ai-settings`) and `GROQ_API_KEY`.
 
 ## Known limits
-- **Data gaps.** UNT subject combinations, grant scores, instruction languages, courses, careers and fees are not in the data yet. Eligibility therefore checks only the paid passing score, and reports the subject check as "unknown". See [data/TODO.md](data/TODO.md). The data covers 20 of KazNU's 146 bachelor's programs.
+- **Data gaps.** UNT subject combinations, grant scores, instruction languages, courses, careers and fees are not in the data yet. Eligibility therefore checks only the paid passing score, and reports the subject check as "unknown". See [data/TODO.md](data/TODO.md). The data covers 53 of KazNU's 146 bachelor's programs.
 - **Synthetic eval.** All 50 eval cases were written by the developer. Real student questions (from the consent-only log) would give a more trustworthy measure.
 - **Rate limits** are kept in memory, per server instance. A multi-instance deployment needs a shared store.
 - **Hosting.** The embedder (Python) and the vector database need a host that can run Docker. They can't run inside Vercel functions.

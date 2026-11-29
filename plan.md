@@ -73,8 +73,8 @@ Steps 1–7 are built. Step 8 is waiting on R2 and Neon credentials. The retriev
 Status (2026-11-07): **built, phases 0–9**, one commit per phase on branch `major-recommender`. The setup, commands and limits are in `README.md`; the internals and measured results are in `src/features/majors/plan.md`.
 
 Summary of what was measured:
-- 20 real KazNU programs, 382 chunks, 0 demo records.
-- On the test split, not used for tuning: 89% top-1 and 100% top-3, 89% of strong suggestions correct, and 100% correct handling of ineligible, off-topic and empty requests (50 synthetic cases).
+- 53 real KazNU programs, 950 chunks, 0 demo records (20 on 2026-11-07, 33 more on 2026-11-29).
+- On the test split, not used for tuning (53 programs, re-tuned 2026-11-29): 95% top-1 and 100% top-3, 77% of strong suggestions correct, and 100% correct handling of ineligible, off-topic and empty requests (50 synthetic cases).
 - The main open item is the UNT subject combinations (`data/TODO.md`).
 
 The rest of this section is the original Phase 0 plan, kept for the record.

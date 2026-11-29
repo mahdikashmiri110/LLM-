@@ -31,15 +31,27 @@ The eligibility filter and the vector search join on `program_id` in a single da
 - The LLM receives only numbered sources and eligibility facts. Its text is kept only if it cites that program's own sources. It gets one corrective retry, and otherwise the evidence quote is shown.
 - Missing data never makes a program ineligible. It becomes "unknown", and the student is told to check.
 
-## Measured (2026-11-07, `npm run majors:eval`, 50 synthetic cases, LLM not called)
-Settings were chosen with `--tune` on the **tune** split only (keyword weight 0.1, min evidence 0.78, relative margin 0.02). The headline numbers come from the **test** split, which was not used for choosing:
+## Measured (`npm run majors:eval`, 50 synthetic cases, LLM not called)
+Settings are always chosen with `--tune` on the **tune** split only. The numbers below come from the **test** split, which is never used for choosing.
+
+**2026-11-29, 53 programs** (keyword weight 0, min evidence 0.80, relative margin 0.02):
 
 | Test split | hit@1 | hit@3 | MRR | strong-precision |
 |---|---|---|---|---|
-| Ranking cases (19) | 89% | 100% | 0.95 | 89% |
-| Previous defaults (0.5 / 0.80 / off) | 95% | 100% | 0.97 | 49% |
+| Ranking cases (19) | 95% | 100% | 0.97 | 77% |
+| Same data, previous settings (0.1 / 0.78 / 0.02) | 89% | 100% | 0.95 | 79% |
 
-All 6 status cases on test (ineligible, off-topic, empty) are handled correctly. Per group: English and Kazakh rephrasings 75% top-1 (one miss each), and Russian, exact-term, mixed-language and question-only 100%.
+All 6 status cases on test are handled correctly. The one top-1 miss is en-6 (Management ranked above Finance for "banks, investments, the stock market").
+
+What changed when the catalogue grew from 20 to 53 programs:
+- Before touching anything, with the old labels and settings, test top-1 fell from 89% to 79%. Most of that was the answer key: cases written for 20 programs didn't accept new, correct answers (Genetics for "studying genes in a lab", Physics and Astronomy for a physics question).
+- Labels were widened by one rule applied to all 50 cases, not only failing ones: a new program is accepted only if its name directly names the case's subject. Near misses stay strict ("become a doctor" accepts Medicine only, not Nursing or Dentistry). The rule is recorded at the top of `eval/cases.ts`.
+- One real regression: an off-topic tune case (a plov recipe) started matching Kazakh Philology. Re-tuning raised the evidence threshold from 0.78 to 0.80, which fixed it.
+- Strong-precision dropped from 89% to about 77%, because more relevant neighbours now sit within the margin (e.g. Microbiology next to Biology).
+
+**2026-11-29, max-gap rule.** An end-to-end browser test (cybersecurity interests, score 85) showed Design, Industrial Electronics and Nuclear Physics as recommendations because the relevant programs (Cryptology 90, Information Security 95) were closed. New rule: an open program is recommended only if it scores within `MAX_GAP_FROM_BEST` of the best match overall, eligible or not. Four synthetic "partial-ineligible" cases were added (2 tune, 2 test); only the gap was tuned (on tune), with the other settings fixed. Chosen: 0.02, the smallest value tried and the only one passing both tune cases, so recheck it with real questions. Test split: partial cases 1/2 → 2/2, all 8 status cases correct, ranking unchanged (95% / 100%).
+
+**2026-11-07, 20 programs** (keyword weight 0.1, min evidence 0.78, relative margin 0.02): test hit@1 89%, hit@3 100%, MRR 0.95, strong-precision 89%; previous defaults (0.5 / 0.80 / off) had 95% / 100% / 0.97 / 49%.
 
 The sample is small: one case is about 5 points. Treat the numbers as a sanity check until real questions are available.
 

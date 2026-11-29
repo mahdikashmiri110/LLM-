@@ -6,10 +6,12 @@ import { programChunks } from "./db/schema";
 import { FULL_TEXT_CONFIG, type Language } from "./config";
 import { detectLanguage } from "./language";
 
-// Tuned with `npm run majors:eval` on the *tune* split only (see eval/).
-// 0.1 (not the RAG module's 0.5): multilingual-e5 similarities sit in a narrow
-// band, so a larger keyword bonus overrides meaning (measured in majors:eval).
-export const MAJORS_KEYWORD_WEIGHT = Number(process.env.MAJORS_KEYWORD_WEIGHT ?? 0.1);
+// Tuned with `npm run majors:eval -- --tune` on the *tune* split only (see eval/).
+// History: 0.1 with 20 programs (2026-11-07); 0 with 53 programs (2026-11-29).
+// multilingual-e5 similarities sit in a narrow band, so any keyword bonus starts
+// to override meaning as the catalogue grows. At 0 the keyword list still adds
+// candidates (exact codes, names), it just doesn't change their score.
+export const MAJORS_KEYWORD_WEIGHT = Number(process.env.MAJORS_KEYWORD_WEIGHT ?? 0);
 const CANDIDATES_PER_LIST = 80; // per query, from each of the vector and keyword lists
 
 export type ChunkHit = {

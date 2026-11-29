@@ -8,14 +8,14 @@
 // false), so results don't depend on an external API and are reproducible.
 import { closeRagDb } from "@/features/rag/db";
 import { getEmbedder } from "@/features/rag/embedder";
-import { recommend, MIN_EVIDENCE_COSINE, RELATIVE_MARGIN, type RecommendOptions, type RecommendResult } from "../recommend";
+import { recommend, MIN_EVIDENCE_COSINE, RELATIVE_MARGIN, MAX_GAP_FROM_BEST, type RecommendOptions, type RecommendResult } from "../recommend";
 import { MAJORS_KEYWORD_WEIGHT } from "../search";
 import { EVAL_CASES, type EvalCase, type CaseGroup } from "../eval/cases";
 
 const RANKING_GROUPS: CaseGroup[] = ["paraphrase-en", "paraphrase-ru", "paraphrase-kk", "exact-term", "mixed-language", "question-only"];
-const STATUS_GROUPS: CaseGroup[] = ["ineligible", "out-of-scope", "needs-info"];
+const STATUS_GROUPS: CaseGroup[] = ["ineligible", "partial-ineligible", "out-of-scope", "needs-info"];
 
-type Settings = Required<Pick<RecommendOptions, "keywordWeight" | "minEvidenceCosine" | "relativeMargin">>;
+type Settings = Required<Pick<RecommendOptions, "keywordWeight" | "minEvidenceCosine" | "relativeMargin" | "maxGapFromBest">>;
 type Outcome = { c: EvalCase; rank: number | null; precision: number; statusOk: boolean | null; top: string };
 
 // Same text is embedded many times across settings — cache it for this run only.
@@ -40,6 +40,11 @@ function judge(c: EvalCase, r: RecommendResult): Outcome {
     const strong = r.recommendations.filter((p) => p.strength === "strong").map((p) => p.slug);
     const precision = strong.length ? strong.filter((s) => c.expected!.includes(s)).length / strong.length : 0;
     return { c, rank: idx === -1 ? null : idx + 1, precision, statusOk: null, top };
+  }
+  if (c.allowedRecommendations) {
+    const allowed = c.allowedRecommendations;
+    const ok = recs.every((s) => allowed.includes(s)) && (allowed.length === 0 ? r.status === "no_eligible" : recs.length > 0);
+    return { c, rank: null, precision: 0, statusOk: ok, top };
   }
   let ok = c.expectedStatus ? r.status === c.expectedStatus : true;
   if (c.mustNotRecommend) ok = ok && !recs.includes(c.mustNotRecommend);
@@ -95,7 +100,8 @@ function report(title: string, outcomes: Outcome[]) {
   return all;
 }
 
-const fmt = (s: Settings) => `keywordWeight=${s.keywordWeight} minEvidence=${s.minEvidenceCosine} relativeMargin=${s.relativeMargin}`;
+const fmt = (s: Settings) =>
+  `keywordWeight=${s.keywordWeight} minEvidence=${s.minEvidenceCosine} relativeMargin=${s.relativeMargin} maxGap=${s.maxGapFromBest}`;
 
 export async function runMajorsEval() {
   cacheEmbeddings();
@@ -104,19 +110,25 @@ export async function runMajorsEval() {
   console.log(`Embedder: ${await getEmbedder().identify()}`);
   console.log(`Cases: ${EVAL_CASES.length} (all synthetic) — tune ${tune.length}, test ${test.length}. LLM not called.`);
 
-  const current: Settings = { keywordWeight: MAJORS_KEYWORD_WEIGHT, minEvidenceCosine: MIN_EVIDENCE_COSINE, relativeMargin: RELATIVE_MARGIN };
+  const current: Settings = { keywordWeight: MAJORS_KEYWORD_WEIGHT, minEvidenceCosine: MIN_EVIDENCE_COSINE, relativeMargin: RELATIVE_MARGIN, maxGapFromBest: MAX_GAP_FROM_BEST };
 
-  if (!process.argv.includes("--tune")) {
+  if (!process.argv.includes("--tune") && !process.argv.includes("--tune-gap")) {
     report(`TUNE split, current settings (${fmt(current)})`, await run(tune, current));
     report(`TEST split, current settings — headline`, await run(test, current));
     return;
   }
 
   // Grid search on TUNE only. Current settings first, so ties keep them.
+  // --tune-gap: only the max-gap rule, holding the other settings fixed.
   const grid: Settings[] = [current];
-  for (const keywordWeight of [0, 0.1, 0.25, 0.5])
-    for (const minEvidenceCosine of [0.78, 0.8, 0.82])
-      for (const relativeMargin of [Infinity, 0.06, 0.04, 0.02]) grid.push({ keywordWeight, minEvidenceCosine, relativeMargin });
+  if (process.argv.includes("--tune-gap")) {
+    for (const maxGapFromBest of [Infinity, 0.06, 0.05, 0.04, 0.03, 0.02]) grid.push({ ...current, maxGapFromBest });
+  } else {
+    for (const keywordWeight of [0, 0.1, 0.25, 0.5])
+      for (const minEvidenceCosine of [0.78, 0.8, 0.82])
+        for (const relativeMargin of [Infinity, 0.06, 0.04, 0.02])
+          grid.push({ keywordWeight, minEvidenceCosine, relativeMargin, maxGapFromBest: current.maxGapFromBest });
+  }
 
   let best = { s: current, score: -Infinity, m: metrics([]) };
   console.log(`\nGrid search on TUNE (${grid.length} settings):`);
