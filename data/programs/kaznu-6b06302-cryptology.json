@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06302-cryptology",
+  "university": "kaznu",
+  "code": "6B06302",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Cryptology",
+    "ru": "Криптология",
+    "kk": "Криптология"
+  },
+  "faculty": {
+    "slug": "kaznu-information-technology-and-artificial-intelligence",
+    "name": {
+      "en": "Information Technology and Artificial Intelligence",
+      "ru": "Информационных технологий и искусственного интеллекта",
+      "kk": "Ақпараттық технологиялар және жасанды интеллект"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2536",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2536",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2536",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of competitive cryptology specialists with a sufficient set of specialized knowledge and skills in cryptography and cryptanalysis necessary to develop, use and improve ways to ensure data security by cryptographic methods.",
+      "ru": "Подготовка конкурентоспособных специалистов в области криптологии, обладающих достаточным набором специализированных знаний и умений по криптографии и криптоанализу, необходимых для разработки, использования и совершенствования способов обеспечения безопасности данных криптографическими методами.",
+      "kk": "Криптографиялық әдістерді пайдалана отырып, деректердің қауіпсіздігін қамтамасыз ету тәсілдерін әзірлеу, пайдалану және жетілдіру үшін қажетті криптография және криптоталдаудың арнайы білім мен дағдылардың жеткілікті жиынтығы бар криптология саласындағы бәсекеге қабілетті мамандарды даярлау болып табылады."
+    },
+    "outcomes": {
+      "en": "1.Use modern information and communication tools and technologies to organize storage, administration, protection and targeted access to data in modern DBMSs, computer networks and telecommunications\n2.Evaluate different situations based on a holistic systemic scientific worldview; form and define personality in the social environment and orient to a healthy lifestyle\n3.Apply basic knowledge of classical sections of fundamental mathematics, basic ideas and methods of mathematics, system of basic mathematical structures in the field of cryptology\n4.Apply programming languages (C++, Python, Java, C#) in programming algorithms of any complexity, in software development, web applications and for solving applied problems in cryptology\n5.Possess modern technologies, models, methods and tools for information systems security management and risk analysis, including secure operating systems, computer networks and telecommunications\n6.Possess the principles of encryption algorithms construction, implement cryptographic methods of data encryption in the problems of information protection at the software and hardware levels\n7.Understand the structure of modern ciphers and their characteristics that affect the cryptographic strength of ciphers; analyse the level of cryptographic strength of encryption algorithms; apply statistical and analytical methods of cryptanalysis to modern cryptosystems\n8.Apply legal norms and standards, technical systems, and means of cryptographic data protection in the field of information security, including cryptology\n9.Apply tools to protect Web applications, principles and methods of protecting devices and networks within the framework of the Internet of Things (IoT) infrastructure, possess technologies and cloud-based tools for ensuring cybersecurity of objects of different levels\n10.Design, develop, test reliable software, understand the principle of artificial intelligence and apply machine learning algorithms in solving applied problems, including in the field of cryptology\n11.mplement cryptographic schemes based on elliptic curves, apply basic quantum key distribution protocols, hash functions in digital signatures and authentication, cryptographic protocols to ensure confidentiality, integrity and authentication in digital communications\n12.Demonstrate knowledge of the basic regularities of functioning and development of nature and society, the ability to adequately navigate in various socio-economic, socio-legal, ethical, political and emergency situations",
+      "ru": "1.Использовать современные информационно - коммуникационные средства и технологии для организации хранения, администрирования, защиты и целевого доступа к данным в современных СУБД, в компьютерных сетях и телекоммуникациях\n2.Оценивать различные ситуации на основе целостного системного научного мировоззрения; формировать и определять личность в социальной среде и ориентироваться на здоровый образ жизни\n3.Применять базовые знания по классическим разделам фундаментальной математики, базовые идеи и методы математики, систему основных математических структур в области криптологии\n4.Применять языки программирования (С++, Python, Java, С#) для программировании алгоритмов любой сложности, в разработке программного обеспечения, веб-приложений и для решения прикладных задач в криптологии\n5.Владеть современными технологиями, моделями, методами и средствами управления безопасностью информационных систем и анализа рисков, включая защищенные операционные системы, компьютерные сети и телекоммуникации\n6.Владеть принципами построения алгоритмов шифрования, реализовывать криптографические методы шифрования данных в задачах защиты информации на программном и аппаратном уровнях\n7.Понимать структуру современных шифров и их характеристик, влияющие на криптостойкость шифров; анализировать уровень криптостойкости алгоритмов шифрования; применять статистические и аналитические методы криптоанализа к современным криптосистемам\n8.Применять правовые нормы и стандарты, технические системы и средства криптографической защиты данных в сфере обеспечения информационной безопасности, в том числе в криптологии\n9.Применять инструментальные средства для защиты Web-приложений, принципы и методы защиты устройств и сетей в рамках инфраструктуры Интернета вещей (IoT), владеть технологиями и облачными инструментами обеспечения кибербезопасности объектов различного уровня\n10.Проектировать, разрабатывать, тестировать надежное программное обеспечение, понимать принцип работы искусственного интеллекта и применять алгоритмы машинного обучения в решении прикладных задач, в том числе и в области криптологии\n11.Реализовывать криптографические схемы на основе эллиптических кривых, применять базовые протоколы квантового распределения ключей, хэш-функции в цифровых подписях и аутентификации, криптографические протоколы для обеспечения конфиденциальности, целостности и аутентификации в цифровых коммуникациях\n12.Демонстрировать знание основных закономерностей функционирования и развития природы и общества, умение адекватно ориентироваться в различных социально-экономических, общественно-правовых, этических, политических и чрезвычайных ситуациях",
+      "kk": "1.Заманауи ДҚБЖ, компьютерлік желілер мен телекоммуникацияларда деректерді сақтауды, басқаруды, қорғауды және мақсатты қол жеткізуді ұйымдастыру үшін заманауи ақпараттық-коммуникациялық құралдар мен технологияларды пайдалану\n2.Тұтас жүйелі ғылыми дүниетаным негізінде әртүрлі жағдайларды бағалау; әлеуметтік ортада жеке тұлғаны қалыптастыру, анықтау және салауатты өмір салтына бағдарлау\n3.Іргелі математиканың классикалық бөлімдері бойынша негізгі білімдерін, математиканың негізгі идеялары мен әдістерін, негізгі математикалық құрылымдар жүйесін криптология саласында қолдану\n4.Кез келген күрделіліктегі алгоритмдерді бағдарламалауда, бағдарламалық жабдықтама мен веб-қосымшаларды әзірлеуде және криптологиядағы қолданбалы есептерді шешуде бағдарламалау тілдерін (C++, Python, Java, C#) қолдану\n5.Қауіпсіз операциялық жүйелерді, компьютерлік желілерді және телекоммуникацияларды қоса алғанда, ақпараттық жүйелердің қауіпсіздігін басқару және тәуекелдерді талдау үшін заманауи технологияларды, модельдерді, әдістер мен құралдарды иелену\n6.Шифрлау алгоритмдерін құру қағидаларын меңгеру, бағдарламалық және аппараттық деңгейлерде ақпаратты қорғау есептерінде деректерді шифрлаудың криптографиялық әдістерін жүзеге асыру\n7.Шифрлардың крипто-төзімділігіне әсер ететін заманауи шифрлардың құрылымын және олардың сипаттамаларын түсіну; шифрлау алгоритмдерінің крипто-төзімділік деңгейін талдау; заманауи криптожүйелерге криптоталдаудың статистикалық және аналитикалық әдістерін қолдану\n8.Ақпараттық қауіпсіздікті қамтамасыз ету саласында, оның ішінде криптологияда деректерді криптографиялық қорғаудың құқықтық нормалары мен стандарттарын, техникалық жүйелері мен құралдарын қолдану\n9.Web-қосымшаларды қорғау құралдарын, интернет заттар (IoT) инфрақұрылымы шеңберінде құрылғылар мен желілерді қорғау принциптері мен әдістерін қолдану, әртүрлі деңгейдегі объектілердің киберқауіпсіздігін қамтамасыз етудің технологиялары мен бұлтты құралдарын меңгеру\n10.Сенімді бағдарламалық жабдықтаманы жобалау, әзірлеу, тестілеу, жасанды интеллекттің жұмыс қағидаларын түсіну және қолданбалы есептерді шешуде, соның ішінде криптология саласында машиналық оқыту алгоритмдерін қолдану\n11.Эллиптикалық қисықтарға негізделген криптографиялық схемаларды жүзеге асыру, кілттерді кванттық бөлудің негізгі хаттамаларын, цифрлық қолтаңбалар мен аутентификациядағы хэш функцияларын, цифрлық коммуникацияларда құпиялылықты, тұтастықты және аутентификацияны қамтамасыз ету үшін криптографиялық хаттамаларды қолдану\n12.Табиғат пен қоғамның жұмыс істеуі мен дамуының негізгі заңдылықтарын білуді, әртүрлі әлеуметтік-экономикалық, әлеуметтік-құқықтық, этикалық, саяси және төтенше жағдайларда барабар бағдарлауды білуін көрсету"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2536",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

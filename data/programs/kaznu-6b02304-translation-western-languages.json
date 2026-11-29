@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b02304-translation-western-languages",
+  "university": "kaznu",
+  "code": "6B02304",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Translation (Western Languages)",
+    "ru": "Переводческое дело (западные языки)",
+    "kk": "Аударма ісі (батыс тілдері)"
+  },
+  "faculty": {
+    "slug": "kaznu-philological",
+    "name": {
+      "en": "Philological",
+      "ru": "Филологический",
+      "kk": "Филология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1458",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1458",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1458",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Professional training of multilingual specialists in the field of linguistics, translation studies, and intercultural communication, capable of proficient translation and interpretation during information exchange between representatives of different countries and cultures using foreign, Kazakh, and Russian languages in international companies, state organizations, and embassies, on translation marketplaces and bureaus, in tourism agencies and mass media.",
+      "ru": "Качественная подготовка полиязычных специалистов в области лингвистики, переводоведения и межкультурной коммуникации, способных обеспечить качественный письменный и устный переводы при осуществлении информационного обмена между представителями разных стран и культур, использующих иностранный, казахский и русский языки в международных компаниях, государственных организациях и посольствах, на переводческих биржах и бюро, в агентствах по туризму и средствах массовой информации.",
+      "kk": "Халықаралық компанияларда, мемлекеттік ұйымдар мен өкілдіктерде, аударма биржалары мен бюроларында, туризм агенттіктері мен бұқаралық ақпарат қызметінде әртүрлі мемлекет және мәдениет өкілдері арасында ақпарат алмасу кезінде шетел, қазақ және орыс тілдерін пайдаланып, жоғары сапалы ауызша және жазбаша аударма жасай алатын лингвистика, аударматану және мәдениаралық қарым-қатынас саласындағы көптілді мамандарды жоғары деңгейде дайындау."
+    },
+    "outcomes": {
+      "en": "1. To apply the received theoretical knowledge in the field of translation studies to solve practical problems in oral and written translation.\n2. To identify interdisciplinary connections of translation science with other disciplines and to understand their importance for future professional activity.\n3. To search, store, and process information when working with bulk material.\n4. To be proficient in all types of speech activity in native and foreign languages.\n5. To use all kinds of dictionaries and information and communication technologies to solve linguistic problems.\n6. To apply lexical and grammatical transformations and translation techniques in the implementation of written and oral translation of scientific, artistic, socio-political, economic, technical, tourist, official business texts of varying degrees of complexity.\n7. To search for modern trends and approaches in the field of science and technology for professional and personal development.\n8. To edit and annotate professionally oriented texts of different genres and styles and apply pre-translation text analysis to improve the quality of translated texts.\n9. To carry out oral and written communication in Kazakh, Russian and foreign languages to solve interpersonal and intercultural production tasks.\n10. To translate information from the original audio or video material into another language using sound, speech, text and images using various technologies and software products.\n11. To apply historical, socio-political, regional, environmental and cultural knowledge in the implementation of translation in various fields.\n12. To carry out consecutive and simultaneous translations and ensure mutual understanding between representatives of different cultures at conferences, negotiations, business meetings, presentations and other events.",
+      "ru": "1. Применять полученные теоретические знания в области переводоведения для решение практических задач при устном и письменном переводе.\n2. Выявлять междисциплинарные связи переводческой науки с другими дисциплинами и понимать их значение для будущей профессиональной деятельности.\n3. Осуществлять поиск, хранение, обработку информации при работе с объёмным материалом.\n4. Владеть всеми видами речевой деятельности на родном и иностранным языках.\n5. Использовать все виды словарей и информационно-коммуникационные технологии для решения лингвистических задач.\n6. Применять лексические и грамматические трансформации и переводческие приемы при осуществлении письменного и устного перевода научных, художественных, общественно-политических, экономических, технических, туристических, официально-деловых текстов различной степени сложности.\n7. Осуществлять поиск современных тенденции и подходов в области науки и технологии для профессионального и личностного развития.\n8. Редактировать и аннотировать профессионально-ориентированные тексты разных жанров и стилей и применять предпереводческий анализ текста для повышения качества переводимых текстов.\n9. Осуществлять устную и письменную коммуникацию на казахском, русском иностранном языках для решения межличностных, межкультурных производственных задач.\n10. Производить перевод информации из оригинального звукового или видео материала на другой язык с использованием звука, речи, текста и изображений используя различные технологии и программные продукты.\n11. Применять исторические, социально-политические, страноведческие, экологические и культуроведческие знания при осуществлении перевода в разных сферах и отраслях.\n12. Осуществлять последовательный и синхронный переводы и обеспечить взаимопонимание между представителями различных культур на конференциях, переговорах, деловых встречах, презентациях и других мероприятиях.",
+      "kk": "1. Аударматану саласында алған теориялық білімдерін ауызша және жазбаша аудармада практикалық тапсырмаларды шешуде қолдану.\n2. Аударма ғылымының басқа пәндермен пәнаралық байланыстарын анықтау және олардың болашақ кәсіби қызмет үшін маңыздылығын түсіну.\n3. Көлемді материалмен жұмыс істеу кезінде ақпаратты іздеуді, сақтауды, өңдеуді жүзеге асыру.\n4. Ана және шет тілдерінде сөйлеу қызметінің барлық түрлерін меңгеру.\n5. Лингвистикалық мәселелерді шешу үшін сөздіктер мен ақпараттық-коммуникациялық технологиялардың барлық түрлерін қолдану.\n6. Әр түрлі дәрежедегі ғылыми, көркем, қоғамдық-саяси, экономикалық, техникалық, туристік, ресми-іскерлік мәтіндерді жазбаша және ауызша аударуды жүзеге асыруда лексикалық және грамматикалық трансформациялар мен аударма әдістерін қолдану.\n7. Кәсіби және жеке даму үшін ғылым мен технология саласындағы заманауи үрдістер мен тәсілдерді іздеуді жүзеге асыру.\n8. Әр түрлі жанрлар мен стильдердегі кәсіби бағытталған мәтіндерді өңдеу және аннотациялау және аударылған мәтіндердің сапасын жақсарту үшін аудармаға дейінгі мәтін талдауды қолдану.\n9. Тұлғааралық, мәдениетаралық өндірістік міндеттерді шешу мақсатында қазақ, орыс шет тілдерінде ауызша және жазбаша коммуникацияны жүзеге асыру.\n10. Әр түрлі технологиялар мен бағдарламалық өнімдерді қолдана отырып, дыбысты, сөйлеуді, мәтінді және кескіндерді, түпнұсқа дыбыстан немесе бейне материалдан басқа тілге аудару.\n11. Әртүрлі салаларда аударма жүргізу кезінде тарихи, әлеуметтік-саяси, елтану, экологиялық және мәдениеттану білімдерін қолдану.\n12. Конференцияларда, келіссөздерде, іскерлік кездесулерде, презентацияларда және басқа да іс-шараларда дәйекті және ілеспе аудармаларды жүзеге асыру және әртүрлі мәдениеттер өкілдері арасында өзара түсіністікті қамтамасыз ету."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1458",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

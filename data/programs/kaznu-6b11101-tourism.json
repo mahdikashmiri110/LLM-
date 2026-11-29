@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b11101-tourism",
+  "university": "kaznu",
+  "code": "6B11101",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Tourism",
+    "ru": "Туризм",
+    "kk": "Туризм"
+  },
+  "faculty": {
+    "slug": "kaznu-geography-and-environmental-sciences",
+    "name": {
+      "en": "Geography and Environmental Sciences",
+      "ru": "Географии и природопользования",
+      "kk": "География және табиғатты пайдалану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1633",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1633",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1633",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "To prepare highly qualified, multilingual, competitive specialists who have theoretical knowledge and practical skills to work in tourism industry.",
+      "ru": "Подготовить высококвалифицированных, полиязычных, конкурентоспособных специалистов, обладающих теоретическими знаниями и практическими навыками для работы в индустрии туризма.",
+      "kk": "Туризм индустриясында жұмыс істеу үшін теориялық білімі мен практикалық дағдылары бар жоғары білікті, көптілді, бәсекеге қабілетті мамандарды дайындау."
+    },
+    "outcomes": {
+      "en": "1. Organize consultations on the rules for visiting the destination and other tourist formalities, the terms of the contract for the provision of tourist services, the geography of travel and the rules for visiting tourist attractions, museums in the context of the development of world and national culture, security measures and insurance rules;\n2. Apply the regulatory and legislative framework in the field of regulation of tourism activities, tourism economics, insurance, standardization of tourism services and combating corruption;\n3. Master the basics of tour operating, including technologies for developing tours, including those with an increased level of risk, with active movement along the route, as well as their promotion in a competitive environment;\n4. Implement a policy of ensuring the quality of tourism services, including through competitive pricing, standardization and certification, infrastructure development based on the study of the tourism market and interaction with external entities, the formation and maintenance of a partner network;\n5. Plan and predict the need of a tourist enterprise for material, financial, human, information and other resources;\n6. Сontextualize the theoretical and methodological foundations of tourism, the provisions of international conventions and UNWTO documents, methods and technologies for working with special information, taking into account multiculturalism, multilingualism and specific features of touris;.\n7. To carry out effective communications, cross-functional interaction with partners in a multitasking and multilingual environment, publicly presenting and defending their own professional ideas and results of activities, in order to achieve the results of planning, managing sales, risks and business processes of a tourist enterprise;\n8. Develop, sell and promote tourism products and services, taking into account the specifics of forms, types and types of tourism and areas of tourism activities, models of territorial organization of tourism, quality and safety assurance;\n9. Manage human resources, maintaining corporate culture, requirements and norms of professional ethics and business communication that are mandatory for a hospitality enterprise;\n10. Apply knowledge in the field of cultural heritage, geography, history, architecture, social structure, sustainable development to form and promote a competitive tourism product, taking into account the type of tourism, possible risks, including in new and unfamiliar contexts, in a multicultural and foreign language environment;\n11. Apply modern information and communication technologies, including applied digital tourism technologies and smart tourism, for the purposes of tourism production, development and mapping of routes, virtual tours, management, training and scientific research in professional tourism activities;\n12. Apply evidence-based methods for studying the tourism market, the territorial organization of tourism, tourism statistics, the conditions for the formation, promotion and sale of a tourism product, tourism and hospitality services for the purposes of assessing, forecasting and planning, minimizing risks, organizing the implementation of a business plan.",
+      "ru": "1. Организовать консультации по правилам посещения дестинации и другим туристским формальностям, условиям договора на оказание туристских услуг, о местонахождении и правилах посещения туристских аттракций, музеев, мерам безопасности и правилам страхования;\n2. Применять нормативно-законодательную базу в сфере регулирования туристской деятельности, экономики туризма, страхования, стандартизации туристских услуг и противодействия коррупции;\n3. Владеть основами туроперейтинга, включая технологии разработки туров, в том числе, повышенного уровня риска, с активным передвижением по маршруту, а также их продвижения в конкурентной среде;\n4. Реализовывать политику обеспечения качества туристских услуг, в том числе, за счет конкурентоспособного ценообразования, стандартизации и сертификации, на основе исследования туристского рынка и взаимодействия с субъектами внешней среды, формирования и поддержания партнерской сети;\n5. Планировать и прогнозировать потребность туристского предприятия в материальных, финансовых, человеческих, информационных и иных ресурсах;\n6. Контекстуализировать теоретические и методологические основы туризма, положения международных конвенций и документов ЮНВТО, методы и технологии работы со специальной информацией;\n7. Осуществлять эффективные коммуникации, межфункциональное взаимодействие с партнерами в условиях многозадачности и полиязычности для достижения результатов планирования, управления продажами, рисками и бизнес-процессами туристского предприятия;\n8. Выполнять разработку, продажу и продвижение турпродуктов и услуг с учетом специфики форм, типов и видов туризма и направлений туристской деятельности, моделей территориальной организации туризма, обеспечения качества и безопасности;\n9. Управлять человеческими ресурсами, поддерживая корпоративную культуру, обязательные для предприятия сферы гостеприимства требования и нормы профессиональной этики и делового общения;\n10. Применять знания в области культурного наследия, географии, истории, архитектуры, социального устройства, устойчивого развития для формирования и продвижения конкурентоспособного туристского продукта с учетом возможных рисков, в том числе, в новых и незнакомых контекстах, в мультикультурной и иноязычной среде;\n11. Применять современные информационно-коммуникационные технологии, включая прикладные цифровые технологии туризма и smart-туризм, для целей туристского производства, разработки и картографирования маршрутов, управления, обучения и научных исследований в профессиональной туристской деятельности;\n12. Применять научно обоснованные методы изучения туристского рынка, условий формирования, продвижения и реализации туристского продукта, услуг туризма и гостеприимства для целей оценки, прогнозирования и планирования, минимизации рисков, организации выполнения бизнес-плана.",
+      "kk": "1. Дүниежүзілік және ұлттық мәдениетті дамыту контексінде межелі жерге бару ережелері мен басқа да туристік формальдылықтар, туристік қызметтер көрсетуге арналған шарт талаптар, саяхат географиясы және туристік көрікті жерлерге, мұражайларға бару ережелері бойынша консультациялар ұйымдастыру, қауіпсіздік шаралары және сақтандыру ережелері;\n2. Туристік қызметті реттеу, туризм экономикасы, сақтандыру, туристік қызметтерді стандарттау және сыбайлас жемқорлықпен күрес саласындағы нормативтік құқықтық базаны қолдану;\n3. Турларды дамыту технологияларын, оның ішінде тәуекел деңгейі жоғары, маршрут бойынша белсенді қозғалысты қоса алғанда, турларды ұйымдастыру негіздерін, сондай-ақ оларды бәсекелестік ортада жылжытуды меңгеру;\n4. Туристік қызметтердің сапасын қамтамасыз ету саясатын іске асыру мақсатында, оның ішінде бәсекеге қабілетті баға белгілеу, стандарттау және сертификаттау, туризм нарығын және сыртқы субъектілермен өзара іс-қимылды зерделеу негізінде инфрақұрылымды дамыту, серіктестік желісін қалыптастыру және қолдау;\n5. Туристік кәсіпорынның материалдық, қаржылық, адами, ақпараттық және басқа да ресурстарға қажеттілігін жоспарлау және болжау;\n6. Туризмнің теориялық және әдістемелік негіздерін, халықаралық конвенциялар мен ДТҰ құжаттарының ережелерін, көпмәдениеттілікті, көптілділікті және туризмнің өзіндік ерекшеліктерін ескере отырып, арнайы ақпаратпен жұмыс істеу әдістері мен технологияларын контекстке келтіру;\n7. Көптапсырмалы және көптілді ортада серіктестермен тиімді коммуникацияларды, кросс-функционалды өзара әрекеттесуді жүзеге асыру, өзінің кәсіби идеялары мен қызмет нәтижелерін көпшілік алдында ұсынып, қорғау, туристік кәсіпорынның сату, тәуекелдер мен бизнес-процестерді жоспарлау, басқару нәтижелеріне қол жеткізу;\n8. Туризм нысандарының, түрлерінің және туристік қызмет бағыттарының ерекшеліктерін, туризмді аумақтық ұйымдастыру үлгілерін, сапа мен қауіпсіздікті қамтамасыз етуді ескере отырып, туристік өнімдер мен қызметтерді әзірлеу, сату және жылжыту;\n9. Қонақжайлылық кәсіпорны үшін міндетті болып табылатын корпоративтік мәдениетті, кәсіби этика мен іскерлік қарым-қатынас талаптары мен нормаларын сақтай отырып, адам ресурстарын басқару;\n10. Мәдени мұра, география, тарих, сәулет, әлеуметтік құрылым, тұрақты даму саласындағы білімді туризм түрін, ықтимал тәуекелдерді, оның ішінде жаңа және бейтаныс контексте, көпмәдениетті жағдайды ескере отырып, бәсекеге қабілетті туристік өнімді қалыптастыру және ілгерілету үшін қолдану және шет тілдік ортаны құру;\n11. Туристік өндіріс пен маршруттарды әзірлеу және картаға түсіру, виртуалды турларды құрастыру, басқару, кәсіби туристік қызметте оқыту және ғылыми зерттеулер мақсатында қолданбалы цифрлық туризм технологияларын және смарт туризмді қоса алғанда, заманауи ақпараттық-коммуникациялық технологияларды қолдану;\n12. Бағалау, болжау және жоспарлау, тәуекелдерді азайту мақсатында туристік нарықты, туризмді аумақтық ұйымдастыруды, туристік статистиканы, туристік өнімді қалыптастыру, жылжыту және өткізу шарттарын, туризм және қонақжайлылық қызметтерін зерттеудің дәлелді әдістерін қолдану, соның арқасында бизнес-жоспардың орындалуын ұйымдастыру."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 75,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 75\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1633",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

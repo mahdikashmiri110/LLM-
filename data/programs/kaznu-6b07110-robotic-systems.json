@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b07110-robotic-systems",
+  "university": "kaznu",
+  "code": "6B07110",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Robotic Systems",
+    "ru": "Робототехнические системы",
+    "kk": "Робототехникалық жүйелер"
+  },
+  "faculty": {
+    "slug": "kaznu-mechanics-and-mathematics",
+    "name": {
+      "en": "Mechanics and Mathematics",
+      "ru": "Механико-математический",
+      "kk": "Механика-математика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1709",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1709",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1709",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "High-quality training of qualified competitive specialists in the field of robotic systems, with fundamental knowledge in the field of mathematics, natural sciences, engineering, information technology and able to apply them to the analysis, design and control of mechanical, electrical and electronic components of mechatronic and robotic systems for educational and research institutions and various automated and robotic productions.",
+      "ru": "Качественная подготовка квалифицированных конкурентоспособных специалистов в области робототехнических систем, c фундаментальными знаниями в области математики, естественных наук, техники, информационных технологий и способных применить их для анализа, проектирования и управления механических, электрических и электронных узлов мехатронных и робототехнических систем для образовательных и исследовательских учреждений и различных автоматизированных и роботизированных производств.",
+      "kk": "Математика, жаратылыстану ғылымдары, техника, ақпараттық технологиялар саласындағы іргелі білімі бар және оларды білім беру және зерттеу мекемелері мен түрлі автоматтандырылған және роботтандырылған өндірістер үшін мехатрондық және робототехникалық жүйелердің механикалық, электрлік және электрондық тораптарын талдау, жобалау және басқару үшін қолдана алатын робототехникалық жүйелер саласындағы білікті, бәсекеге қабілетті мамандарды сапалы даярлау."
+    },
+    "outcomes": {
+      "en": "1.Carry out a comprehensive analysis of scientific and technical information of domestic and foreign experience in the development and research of robots, mechatronic and robotic systems in order to research and develop new models and improve existing robots and robotic systems;\n2. Possess a physical and mathematical instrumental and scientific apparatus necessary to describe the technical characteristics of robots, mechatronic and robotic systems;\n3.Substantiate the structure and main stages of the design of robotic systems for the formation of design and technological documentation of mechanical, electrical and electronic components of mechatronic and robotic systems;\n4.Manufacture and assemble the designed modules of robots and robotic systems observing the technological process and schedule ;\n5.Perform the necessary calculations of the electrical circuits of analog and digital electronic devices and design devices of robots and robotic systems in accordance with the technical specifications;\n6.Perform kinematic and strength calculations of the mechanical units of robots and robotic systems for designing new or upgrading existing robotic systems;\n7.Use modern computer-aided design systems when modeling and designing manipulator modules and robots; apply artificial intelligence methods in the design of control systems for mechatronic and robotic systems for solving problems of planning, decision-making and pattern recognition;\n8.Critical to assess trends in the use of modern software packages in a robotic system for robot control and information processing;\n9.Use the basics of philosophical knowledge to form a worldview position; analyze the main stages and patterns of the historical development of society for the formation of a civic position; use the basics of economic and legal knowledge in various fields of activity; to conduct a reasonable assessment of the economic efficiency of the implementation of the designed robotic systems; use the main methods of protecting production personnel and the population from the possible consequences of accidents, catastrophes, natural disasters; ensure the environmental safety of the designed automation devices and their production.\n10.Participate in conducting preliminary tests of components of a prototype of a robot or robotic system according to programs and techniques;\n11.Analyze the source data for the specific technical specifications received; perform laboratory and numerical experiments, evaluate the accuracy and reliability of the results of designing and modeling robots and robotic systems; control the quality of work performed by industrial robots;\n12.Participate in the implementation of research and development results in the production of robots and robotic systems, work in a team, tolerantly perceiving social, ethnic, confessional and cultural differences; be able to communicate verbally and in writing in Kazakh, Russian and foreign languages for solving problems of interpersonal and intercultural interaction and have systems thinking.",
+      "ru": "1. Осуществлять комплексный анализ научно-технической информации отечественного и зарубежного опыта в области разработки и исследования роботов, мехатронных и робототехнических систем с целью исследования и разработки новых моделей и совершенствования существующих роботов и робототехнических систем;\n2. Владеть физико-математическим инструментально-научным аппаратом, необходимым для описания технических характеристик роботов, мехатронных и робототехнических систем;\n3. Обосновать структуру и основные стадии проектирования робототехнических систем для разработки конструкторской и проектной документации механических, электрических и электронных узлов мехатронных и робототехнических систем;\n4. Изготовлять и собирать проектируемые модули роботов и робототехнических систем соблюдая технологический процесс и график;\n5. Выполнять необходимые расчеты электрических цепей аналоговых и цифровых электронных устройств и проектирование устройств роботов и робототехнических систем в соответствии с техническим заданием;\n6. Проводить кинематический и прочностной расчеты механических узлов роботов и робототехнических систем для конструирования новых или модернизации существующих робототехнических систем;\n7. Использовать современные компьютерные системы проектирования при моделировании и проектировании модулей манипуляторов и роботов; применять методы искусственного интеллекта при проектировании систем управления мехатронными и робототехническими системами для решения задач планирования, принятия решений и распознавания образов;\n8. Критический оценивать тенденции применения пакета современных программ в робототехнической системе для управления роботами и обработки информации;\n9. Использовать основы философских знаний для формирования мировоззренческой позиции; анализировать основные этапы и закономерности исторического развития общества для формирования гражданской позиции; использовать основы экономических и правовых знаний в различных сферах деятельности; проводить обоснованную оценку экономической эффективности внедрения проектируемых робототехнических систем; пользоваться основными методами защиты производственного персонала и населения от возможных последствий аварий, катастроф, стихийных бедствий; обеспечивать экологическую безопасность проектируемых устройств автоматики и их производства.\n10. Участвовать в проведении предварительных испытаний составных частей опытного образца робота или робототехнической системы по программам и методикам;\n11.Анализировать исходные данные по конкретно-полученному техническому заданию; проводить лабораторные и численные эксперименты, оценивать точность и достоверность результатов проектирования и моделирования роботов и робототехнических систем; контролировать качества работ, выполненных промышленными роботами;\n12.частвовать во внедрении результатов исследований и разработок в производство роботов и робототехнических систем, работать в команде, толерантно воспринимая социальные, этнические, конфессиональные и культурные различия; быть способными к коммуникации в устной и письменной формах на казахском, русском и иностранном языках для решения задач межличностного и межкультурного взаимодействия и иметь системное мышление.",
+      "kk": "1.Жаңа модельдерді зерттеу және әзірлеу және жұмыс істеп тұрған роботтар мен робототехникалық жүйелерді жетілдіру мақсатында роботтарды, мехатрондық және робототехникалық жүйелерді әзірлеу және зерттеу саласындағы отандық және шетелдік тәжірибені кешенді талдауды жүзеге асыру;\n2.Роботтардың, мехатрондық және робототехникалық жүйелердің техникалық сипаттамаларын сипаттау үшін қажетті физика-математикалық аспаптық-ғылыми аппараттарды меңгеру;\n3.Мехатрондық және робототехникалық жүйелердің механикалық, электрлік және электрондық тораптарының құрылмалық және технологиялық құжаттамасын қалыптастыру үшін робототехникалық жүйелердің құрылымы мен жобалаудың негізгі кезеңдерін негіздеу;\n4.Технологиялық үдерісті және графикті сақтай отырып, роботтар мен робототехникалық жүйелердің жобаланатын модульдерін жасау және жинау;\n5.Аналогтық және цифрлық электрондық құрылғылардың электр тізбектерінің қажетті есебін және роботтар мен робототехникалық жүйелердің құрылғыларын жобалауды техникалық тапсырмаға сәйкес орындау;\n6.Жаңа робототехникалық жүйелерді құрастыру немесе бар робототехникалық жүйелерді жаңғырту үшін роботтардың және робототехникалық жүйелердің механикалық тораптарының кинематикалық және беріктік есептерін жүргізу;\n7.Манипуляторлар мен роботтардың модульдерін модельдеу және жобалау кезінде заманауи компьютерлік жобалау жүйелерін қолдану; мехатрондық және робототехникалық жүйелерді басқару жүйелерін жобалау кезінде жоспарлау, шешім қабылдау және үлгіні тану мәселелерін шешу үшін жасанды интеллект әдістерін қолдану;\n8.Роботтарды басқару және ақпаратты өңдеу үшін робототехникалық жүйеде заманауи бағдарламалар пакетін қолдану үрдісін сыни бағалау;\n9.Дүниетанымдық ұстанымды қалыптастыру үшін философиялық білім негіздерін пайдалану; азаматтық ұстанымды қалыптастыру үшін қоғамның тарихи дамуының негізгі кезеңдері мен заңдылықтарын талдау; қызметтің әртүрлі салаларында экономикалық және құқықтық білім негіздерін пайдалану; жобаланатын робототехникалық жүйелерді енгізудің экономикалық тиімділігіне негізделген бағалау жүргізу; өндірістік персонал мен халықты авариялардың, апаттардың, дүлей зілзалалардың ықтимал салдарларынан қорғаудың негізгі әдістерін пайдалану; жобаланған автоматика құрылғыларының және оларды өндірудің экологиялық қауіпсіздігін қамтамасыз ету.\n10.Бағдарламалар мен әдістемелер бойынша роботтың тәжірибелік үлгісінің немесе робототехникалық жүйенің құрамдас бөліктеріне алдын ала сынақ жүргізуге қатысу;\n11.Алынған нақты техникалық сипаттамалар бойынша бастапқы деректерді талдау; зертханалық және сандық эксперименттер жүргізу, роботтар мен робототехникалық жүйелерді жобалау және модельдеу нәтижелерінің дәлдігі мен дұрыстығын бағалау; өнеркәсіптік роботтармен орындалатын жұмыстардың сапасын бақылау;\n12.Роботтар мен робототехникалық жүйелер өндірісіне зерттеулер мен әзірлемелердің нәтижелерін енгізуге қатысу, командада жұмыс істеу, әлеуметтік, этникалық, конфессиялық және мәдени айырмашылықтарды толерантты қабылдай отырып; қазақ, орыс және шет тілдерінде ауызша және жазбаша нысандарда коммуникацияға қабілетті болу; робототехникалық жүйелер мен робототехникалық жүйелерді жобалау және әзірлеу үшін тұлғааралық және мәдениетаралық өзара әрекеттесу мәселелерін шешу және жүйелі ойлау."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1709",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

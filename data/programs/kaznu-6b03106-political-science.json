@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b03106-political-science",
+  "university": "kaznu",
+  "code": "6B03106",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Political Science",
+    "ru": "Политология",
+    "kk": "Саясаттану"
+  },
+  "faculty": {
+    "slug": "kaznu-philosophy-and-political-science",
+    "name": {
+      "en": "Philosophy and Political Science",
+      "ru": "Философии и политологии",
+      "kk": "Философия және саясаттану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1363",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1363",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1363",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of specialists who are capable of analyzing and forecasting political processes. The program will allow working in the field of public administration, becoming an expert and consultant in civil society institutions, and a political strategist in election campaigns.",
+      "ru": "Подготовка специалистов, способных анализировать и прогнозировать политические процессы. Программа позволит работать в сфере государственного управления, стать экспертом и консультантом в институтах гражданского общества, политтехнологом в избирательных кампаниях.",
+      "kk": "Саяси процестерді талдауға және болжауға қабілетті мамандарды даярлау. Бағдарлама мемлекеттік басқару саласында жұмыс істеуге, азаматтық қоғам институттарында сарапшы және кеңесші, сайлау кампанияларында саяситехнолог болуға мүмкіндік береді."
+    },
+    "outcomes": {
+      "en": "1.Explain the basic concepts, ideas, theories and methods of modern political science, as well as the main directions of evolution and patterns of development of science;\n2.Explain the basic theories of power, public administration, the peculiarities of the functioning of power relations in society;\n3.Master research methods in political science, the skills of independent search, processing and analysis of information, the use of modern information and communication technologies in solving professional problems;\n4.Carry out a comparative analysis of modern political systems, political cultures, the development of political processes in foreign countries;\n5.Determine the effectiveness of the institutions through which political activity is carried out;\n6.Define mechanisms for planning, organizing and conducting political and communication campaigns aimed at achieving specific political results: political advertising, political marketing; political consulting, public relations management, technologies of interaction with the media;\n7.Develop a methodology and program of applied political research aimed at preparing innovation projects and analytical programs for political decisions;\n8.Participate in monitoring and diagnosing the political situation, developing political scenarios and alternative economic and political development of the country;\n9.Perform organizational and managerial functions in public authorities, political parties, public associations, youth organizations and other structures that require effective management skills;\n10.Know the specifics of media coverage of political events, methods of expert assessment of the domestic and international political agenda, identification of political, economic and ecological risks and threats;\n11.Prepare texts for public speeches, analytical documents (information and operational, analytical and forecast, information and explanatory) intended for the development and adoption of political decisions;\n12.Develop communication skills in a professional environment, the ability to self-educate and improve their qualifications in different areas after completing the educational program in order to strengthen the unity and solidarity of the country, increase the intellectual potential of society.",
+      "ru": "1.Объяснять основные понятия, идеи, теории и методы современной науки, а также основные направления эволюции и закономерности развития политической науки;\n2.Разъяснять основные теории власти, государственно-административного управления, особенности функционирования властных отношений в обществе;\n3.Владеть методами исследования в политической науке, навыками самостоятельного поиска, обработки и анализа информации, использования современных информационно-коммуникационных технологии в решении профессиональных задач;\n4.Осуществлять сравнительный анализ современных политических систем, политических культур, развития политических процессов в зарубежных странах;\n5.Определять эффективность деятельности институтов, с помощью которых осуществляется политическая деятельность;\n6.Определять механизмы планирования, организации и проведения политико-коммуникационных кампаний, направленных на достижение конкретных политических результатов: политической рекламы, политического маркетинга; политического консультирования, управления связями с общественностью, технологии взаимодействия со СМИ;\n7.Разрабатывать методику и программу прикладного политического исследования, направленную на подготовку инновационных проектов, аналитических записок для принятия политических решений;\n8.Участвовать в мониторинге и диагностике политической ситуации, разработке политических сценариев и альтернатив социально-экономического и политического развития страны;\n9.Выполнять организационно-управленческие функции в органах государственной власти, политических партиях, общественных объединениях, молодежных организациях и других структурах, требующих навыки эффективного управления;\n10.Владеть спецификой медийного освещения политических событий, методами экспертной оценки внутриполитической и международной политической повестки дня, выявления политических, экономических, экологических и др. рисков и угроз;\n11.Готовить тексты для публичных выступлений, аналитические документы (информационно-оперативные, аналитико-прогнозные, информационно-разъяснительные), предназначенные для разработки и принятия политических решений;\n12.Развивать коммуникативные навыки в профессиональной среде, способность к самообразованию и повышению своей квалификации в разных сферах после завершения образовательной программы в целях укрепления единства и солидарности страны, повышения интеллектуального потенциала общества.",
+      "kk": "1.Заманауи саяси ғылымның негізгі ұғымдарын, идеяларын, теориялары мен әдістерін, сондай-ақ эволюцияның негізгі бағыттары мен ғылымның даму заңдылықтарын түсіндіру;\n2.Биліктің, мемлекеттік-әкімшілік басқарудың негізгі теорияларын, қоғамдағы билік қатынастарының жұмыс істеу ерекшеліктерін түсіндіру;\n3.Саяси ғылымда зерттеу әдістерін, ақпаратты өз бетінше іздеу, өңдеу және талдау, кәсіби міндеттерді шешуде заманауи ақпараттық-коммуникациялық технологияларды пайдалану дағдыларын меңгеру;\n4.Заманауи саяси жүйелерді, саяси мәдениеттерді, шет елдердегі саяси процестердің дамуын салыстырмалы талдауды жүзеге асыру;\n5.Саяси қызмет жүзеге асырылатын институттар қызметінің тиімділігін анықтау;\n6.Нақты саяси нәтижелерге қол жеткізуге бағытталған саяси-коммуникациялық науқандарды жоспарлау, ұйымдастыру және өткізу тетіктерін, саяси жарнама, саяси маркетинг; саяси кеңес беру, қоғаммен байланысты басқару, БАҚ-пен өзара іс-қимыл жасау технологияларын айқындау;\n7.Саяси пікірлерді қабылдау үшін талдамалық жазбаларды, инновациялық жобаларды дайындауға бағытталған қолданбалы саяси зерттеу әдістемесі мен бағдарламасын әзірлеу;\n8.Саяси жағдайдың мониторингі мен диагностикасына, елдің әлеуметтік-экономикалық және саяси дамуының саяси сценарийлері мен баламаларын әзірлеуге қатысу;\n9.Мемлекеттік билік органдарында, саяси партияларда, қоғамдық бірлестіктерде, жастар ұйымдарында және тиімді басқару дағдыларын талап ететін басқа да құрылымдарда ұйымдастыру-басқару функцияларын орындау;\n10.Саяси оқиғаларды медиалық жария етудің ерекшеліктерін, ішкі саяси және халықаралық саяси күн тәртібін сараптамалық бағалау, саяси, экономикалық, экологиялық және т.б. тәуекелдер мен қауіптерді анықтау әдістерін меңгеру;\n11.Көпшілік алдында сөз сөйлеу үшін саяси шешімдерді әзірлеуге және қабылдауға арналған мәтіндерді, талдамалық құжаттарды (ақпараттық-жедел, талдамалық-болжамды, ақпараттық-түсіндіру) дайындау;\n12.Ел бірлігі мен ынтымағын нығайту, қоғамның интеллектуалдық әлеуетін арттыру мақсатында кәсіби ортада қарым-қатынас дағдыларын, білім беру бағдарламасын аяқтағаннан кейін өз бетінше әр түрлі салаларда білім алу және біліктілігін арттыру қабілеттерін дамыту."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1363",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

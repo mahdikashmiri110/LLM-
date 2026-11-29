@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b04105-accounting-and-audit",
+  "university": "kaznu",
+  "code": "6B04105",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Accounting and Audit",
+    "ru": "Учет и аудит",
+    "kk": "Есеп және аудит"
+  },
+  "faculty": {
+    "slug": "kaznu-high-school-of-economics-and-business",
+    "name": {
+      "en": "High School of Economics and Business",
+      "ru": "Высшая школа экономики и бизнеса",
+      "kk": "Экономика және бизнес жоғары мектебі"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1513",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1513",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1513",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the educational program is to train qualified, competitive personnel that meet modern requirements and have knowledge in the field of accounting, auditing, analysis of the economic activity of enterprises and are capable of implementing them in practice.",
+      "ru": "Цель образовательной программы является подготовка квалифицированных, конкурентоспособных кадров, отвечающих современным требованиям и обладающих знаниями в области бухгалтерского учета, аудита, анализа хозяйственной деятельности предприятий и способных к их реализации в практической деятельности.",
+      "kk": "Білім беру бағдарламасының мақсаты – заманауи талаптарға жауап беретін және бухгалтерлік есеп, аудит, кәсіпорындардың шаруашылық қызметін талдау салаларында білімі бар және оларды тәжірибеде жүзеге асыруға қабілетті білікті, бәсекеге қабілетті кадрларды даярлау."
+    },
+    "outcomes": {
+      "en": "1.Develop economic and financial thinking recognized at the international level, and demonstrate civic responsibility based on a deep understanding and scientific analysis of the key stages, patterns, and distinctive features of Kazakhstan&#x27;s economic development;\n2.Demonstrate professional communication in the state, russian, and foreign languages in the preparation of accounting and auditing documentation, as well as analytical reports;\n3.Justify and apply the principles and methods of public administration, finance, management, and marketing using digital technologies and modern information analysis techniques;\n4.Collect, process, and evaluate economic data at the micro- and macro-levels using economic, mathematical, and statistical methods for the research and analysis of socio-economic processes;\n5.Apply the legal framework of business operations, principles of professional ethics, the legislation of the Republic of Kazakhstan, and the requirements of IFRS and ISA in accounting, auditing, analytical, and consulting activities, as well as in the preparation and presentation of an organization&#x27;s financial statements;\n6.Demonstrate proficiency in accounting techniques and the methodology for preparing annual financial, tax, analytical, and ESG reports using specialized software and artificial intelligence technologies;\n7.Perform accounting activities across various sectors of the economy based on national and international financial reporting standards using specialized digital platforms and artificial intelligence technologies;\n8.Demonstrate proficiency in audit techniques, legal regulations, and methodologies in accordance with International Standards on Auditing (ISA), the International Professional Practices Framework (IPPF) for Internal Auditing, INTOSAI standards, the procedural standards of external state audit and financial control of the Republic of Kazakhstan, and the requirements of forensic accounting examination;\n9.Analyze and evaluate financial, tax, and management reports using financial analytics, business analytics methods, and data visualization tools based on modern digital technologies;\n10.Demonstrate theoretical knowledge and practical skills in applying tax legislation, perform the calculation and analysis of tax liabilities, maintain tax accounting records, and prepare tax reports using specialized digital platforms and artificial intelligence technologies, as well as make informed decisions in the fields of accounting, administration, auditing, and consulting;\n11.Apply knowledge of management accounting principles and practical skills in internal control of the efficiency of resource utilization, as well as calculate and evaluate key economic indicators using modern innovative methods to support managerial decision-making;\n12.Apply corporate finance tools, risk management methods, and financial risk assessment and management techniques to improve efficiency and make informed decisions in capital and investment management.",
+      "ru": "1.Формировать экономическое и финансовое мышления, имеющего мировое признание, проявлять гражданскую позицию на основе глубокого понимания и научного анализа основных этапов, закономерностей и своеобразия экономического развития Казахстана;\n2.Демонстрировать профессиональную коммуникацию на государственном, русском и иностранном языке при подготовке бухгалтерской, аудиторской документации и аналитических отчетов;\n3.Аргументировать принципы и методы государственного управления, финансов, менеджмента и маркетинга используя цифровые технологии и современные методы анализа информации;\n4.Собирать, обрабатывать и оценивать экономические данные на микро- и макроуровне с применением экономических, математических, статистических методов для исследования и анализа социально-экономических процессов;\n5.Применять нормы правового обеспечения бизнеса, профессиональной этики, Законодательств Республики Казахстан и требований МСФО и МСА при осуществлений учетной, аудиторской, аналитической и консалтинговой деятельности, а также и представления финансовой отчетности организации;\n6.Владеть техникой ведения учета, методикой составления годовой финансовой, налоговой, аналитической и ESG отчетности с использованием специализированных программ и ИИ;\n7.Осуществлять бухгалтерский учет в отраслях экономики на основе национальных и международных стандартов финансовой отчетности с использованием специализированных цифровых платформ и ИИ;\n8.Владеть техникой проведения аудита, знать правовые нормы и методологию в соответствии с международными стандартами аудита (ISA), внутреннего аудита (IPPF), ИНТОСАИ (INTOSAI) и процедурных стандартов внешнего государственного аудита и финансового контроля РК, судебно-бухгалтерской экспертизы;\n9.Анализировать финансовую, налоговую и управленческую отчетность, используя методы финансовой аналитики, бизнес аналитики и инструменты визуализации данных с использование современных цифровых технологии;\n10.Демонстрировать теоретические знания и практические навыки применения норм налогового законодательства, осуществлять расчет и анализ налоговых обязательств, вести налоговый учет и формировать налоговую отчетность с использованием специализированных цифровых платформ и ИИ и принимать обоснованные решения в области учета, администрирования, аудита и консалтинга;\n11.Использовать систему знаний о принципах и практические навыки управленческого учета, внутреннего контроля эффективностью использования хозяйственных ресурсов и рассчитывать основные экономические показатели с использованием современных инновационных методов для принятия управленческих решений;\n12.Использовать инструменты корпоративных финансов и методов риск менеджмента, финансовых риков для повышения эффективности и принятия обоснованных решений по управлению капиталом и инвестициями.",
+      "kk": "1.Қазақстанның экономикалық дамуының негізгі кезеңдерін, заңдылықтары мен ерекшеліктерін терең түсіну және ғылыми талдау негізінде азаматтық ұстанымын таныта отырып, халықаралық деңгейде танылған экономикалық және қаржылық ойлау қабілетін қалыптастыру;\n2.Бухгалтерлік, аудиторлық құжаттаманы және талдамалық есептерді дайындау барысында мемлекеттік, орыс және шетел тілдерінде кәсіби коммуникацияны тиімді жүзеге асыру;\n3.Цифрлық технологиялар мен ақпаратты талдаудың заманауи әдістерін пайдалана отырып, мемлекеттік басқару, қаржы, менеджмент және маркетинг қағидаттары мен әдістерін негіздеу және қолдану;\n4.Әлеуметтік-экономикалық үрдістерді зерттеу және талдау мақсатында экономикалық, математикалық және статистикалық әдістерді қолдана отырып, микро және макро деңгейлердегі экономикалық деректерді жинау, өңдеу және бағалау;\n5.Есептік, аудиторлық, талдамалық және консалтингтік қызметті жүзеге асыруда, сондай-ақ ұйымның қаржылық есептілігін дайындау мен ұсыну барысында бизнес жүргізуді құқықтық қамтамасыз ету нормаларын, кәсіби этика қағидаларын, Қазақстан Республикасының заңнамасын, ҚЕХС және ХАС талаптарын қолдану;\n6.Мамандандырылған бағдарламалық қамтамасыз ету мен жасанды интеллект технологияларын пайдалана отырып, бухгалтерлік есеп жүргізу техникасын, жылдық қаржылық, салықтық, талдамалық және ESG есептілікті жасау әдістемесін меңгеру;\n7.Мамандандырылған цифрлық платформалар мен жасанды интеллект технологияларын пайдалана отырып, қаржылық есептіліктің ұлттық және халықаралық стандарттары негізінде экономиканың түрлі салаларында бухгалтерлік есепті жүзеге асыру;\n8.Халықаралық аудит стандарттарына (ISA), Ішкі аудиттің халықаралық кәсіби практика негіздеріне (IPPF), Жоғары аудит органдарының халықаралық стандарттарына (INTOSAI), Қазақстан Республикасының сыртқы мемлекеттік аудит және қаржылық бақылау рәсімдік стандарттарына, сондай-ақ сот-бухгалтерлік сараптама талаптарына сәйкес аудит жүргізу техникасын, құқықтық нормалар мен әдіснаманы меңгеру;\n9.Қаржылық, салықтық және басқарушылық есептілікті қаржылық талдау, бизнес-талдау әдістері мен деректерді визуализациялау құралдарын қолдана отырып, заманауи цифрлық технологиялар негізінде талдау және бағалау;\n10.Салық заңнамасының нормаларын қолдану бойынша теориялық білім мен практикалық дағдыларды көрсету, салық міндеттемелерін есептеу мен талдауды жүзеге асыру, салықтық есеп жүргізу және мамандандырылған цифрлық платформалар мен жасанды интеллект технологияларын пайдалана отырып салықтық есептілікті қалыптастыру, сондай-ақ есеп, әкімшілендіру, аудит және консалтинг салаларында негізделген шешімдер қабылдау;\n11.Басқарушылық есеп қағидаттары бойынша білім жүйесін және шаруашылық ресурстарын пайдалану тиімділігін ішкі бақылаудың практикалық дағдыларын қолдану, сондай-ақ басқарушылық шешімдер қабылдау үшін заманауи инновациялық әдістер негізінде негізгі экономикалық көрсеткіштерді есептеу және бағалау;\n12.Капитал мен инвестицияларды басқару бойынша тиімділікті арттыру және негізделген шешімдер қабылдау мақсатында корпоративтік қаржы құралдарын, тәуекел-менеджмент әдістерін және қаржылық тәуекелдерді бағалау мен басқару тетіктерін қолдану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1513",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

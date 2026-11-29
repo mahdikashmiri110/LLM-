@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b03101-sociology",
+  "university": "kaznu",
+  "code": "6B03101",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Sociology",
+    "ru": "Социология",
+    "kk": "Әлеуметтану"
+  },
+  "faculty": {
+    "slug": "kaznu-philosophy-and-political-science",
+    "name": {
+      "en": "Philosophy and Political Science",
+      "ru": "Философии и политологии",
+      "kk": "Философия және саясаттану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1351",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1351",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1351",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The implementation of the educational program is aimed at training a specialist who is able to plan and conduct applied sociological research, who has analytical skills in processing, analyzing and interpreting social, sociological, demographic, economic and other relevant empirical information using modern information technologies.",
+      "ru": "Реализация образовательной программы направлена на подготовку специалиста, способного планировать и проводить прикладные социологические исследования, обладающего аналитическими навыками обработки, анализа и интерпретации социальной, социологической, демографической, экономической и другой релевантной эмпирической информации с использованием современных информационных технологий.",
+      "kk": "Білім беру бағдарламасын іске асыру заманауи ақпараттық технологияларды пайдалана отырып, әлеуметтік, әлеуметтанулық, демографиялық, экономикалық және басқа да релевантты эмпирикалық ақпаратты өңдеудің, талдаудың және түсіндірудің аналитикалық дағдылары бар қолданбалы әлеуметтанулық зерттеулерді жоспарлауға және жүргізуге қабілетті маман даярлауға бағытталған."
+    },
+    "outcomes": {
+      "en": "1.Fpresent the main stages and patterns of society&#x27;s development to form ideological positions and explain social reality in the context of the development of world and national culture, the foundations of spirituality and intellectuality of modern Kazakhstan, the principles and norms of the anti-corruption legislation of the Republic of Kazakhstan, key competencies based on modern concepts of environmental management;\n2.To determine the social structure of society according to national-cultural, class-group, religious characteristics and social inequality, economic way of thinking, rational financial behavior;\n3.To interpret professional terms and concepts, directions of development of sociological thought, the originality of classical theoretical concepts and approaches in the history of the formation of Western and Kazakh sociology;\n4.Apply sociological theories and methodology to study modern problems of society, methodological and scientific culture, knowledge systems, skills and abilities in the organization and conduct of scientific research;\n5.To systematize basic knowledge in specialized fields of sociology, the principles of correlation of methodology and methods of sociological cognition in the study of social institutions and processes of society, in anthropological, economic and demographic approaches, in the basics of social statistics;\n6.To highlight the features of the main sociological techniques, methods, approaches to quantitative and qualitative measurement of social, political, economic, cultural and religious information in applied sociological research, methods and techniques of interpretation, explanation, generalization;\n7.Demonstrate the development of methods and technologies for measuring social reality, evaluating modern social, economic, political and organizational models; processing and analysis of the information received, providing recommendations and consulting to all interested parties;\n8.To form an understanding of multidimensional methods of analyzing sociological data, methods of statistical data analysis in the collection of information; specific tasks of scientific research in various fields of sociology through applied research;\n9.To assess the features and trends in the development of modern society, global and regional socio-economic, cultural and political processes, current problems of education, socialization and the phenomenon of youth;\n10.Analyze theoretical and applied approaches to conducting E-mail and WEB surveys, creating interactive questionnaires, guides for online focus groups, conducting online discussions, advantages, limitations, disadvantages;\n11.To use statistical data analysis, skills of independent statistical data analysis on a computer in SPSS programs, specialized programs, network technologies, Internet resources, remote resources for effective algorithms for storing and processing information to solve sociological problems;\n12.Conduct applied sociological research to obtain results, present and develop practical recommendations for their solution.",
+      "ru": "1.Представлять основные этапы и закономерности развития общества для формирования мировоззренческих позиций и объяснения социальной реальности в контексте развития мировой и национальной культуры, основы духовности и интеллектуальности современного Казахстана, принципы и нормы антикоррупционного законодательства РК, ключевые компетенции, базирующихся на современных концепциях природопользования;\n2.Определять социальную структуру общества по национально-культурным, классово-групповым, религиозным признакам и социальному неравенству, экономический образ мышления, рациональное финансовое поведение;\n3.Интерпретировать профессиональные термины и понятия, направления развития социологической мысли, своеобразие классических теоретических концепций и подходов в истории становления западной и казахстанской социологии;\n4.Применять социологические теории и методологию для изучения современных проблем общества, методологическую и научную культуры, системы знаний, умений и навыков в организации и проведении научных исследований;\n5.Систематизировать базовые знания в специализированных областях социологии, принципы соотношения методологии и методов социологического познания в исследовании социальных институтов и процессов общества, в антропологических, экономических и демографических подходах, в основах социальной статистики;\n6.Выделять особенности основных социологических приемов, методов, подходов количественного и качественного замера социальной, политической, экономической, культурной и религиозной информации в прикладных социологических исследованиях, методов и приемов интерпретации, объяснения, обобщения;\n7.Освоить методы и технологии измерения социальной реальности, оценивание современных социальных, экономических, политических и организационных моделей; обработка и анализ полученной информации, предоставление рекомендаций и консультирование всех заинтересованных сторон;\n8.Формировать понимание многомерных методов анализа социологических данных, методов статистического анализа данных при сборе информации; конкретные задачи научных исследований в различных областях социологии с помощью прикладных исследований;\n9.Оценивать особенности и тенденции развития современного общества, глобальных и региональных социально-экономических, культурных и политических процессов, актуальные проблемы воспитания, социализации и феномен молодежи;\n10.Анализировать теоретические и прикладные подходы проведения E-mail и WEB опросов, создание интерактивных анкет, гайдов онлайн фокус-групп, ведения онлайн дискуссий, преимущества, ограничения, недостатки;\n11.Использовать для решения социологических задач статистический анализ данных, навыки самостоятельного статистического анализа данных на компьютере в программах SPSS, специализированные программы, сетевые технологии, интернет-ресурсы, удаленные ресурсы для эффективных алгоритмов хранения и переработки информации;\n12.Проводить прикладные социологические исследования для получения результатов, презентации и выработки практических рекомендаций по их решению.",
+      "kk": "1.Әлемдік және ұлттық мәдениетті, қазіргі Қазақстанның руханилығы мен интеллектуалдылығының негіздерін, Қазақстан Республикасының Сыбайлас жемқорлыққа қарсы заңнамасының қағидаттары мен нормаларын, экологиялық менеджменттің қазіргі заманғы тұжырымдамаларына негізделген негізгі құзыреттерді дамыту контекстінде идеологиялық ұстанымдарды қалыптастыру және әлеуметтік шындықты түсіндіру үшін қоғам дамуының негізгі кезеңдері мен заңдылықтарын ұсыну;\n2.Ұлттық-мәдени, таптық-топтық, діни ерекшеліктер мен әлеуметтік теңсіздікке, экономикалық ойлау тәсіліне, ұтымды қаржылық мінез-құлыққа сәйкес қоғамның әлеуметтік құрылымын анықтау;\n3.Кәсіби терминдер мен ұғымдарды, әлеуметтанулық ойдың даму бағыттарын, батыс және қазақстандық әлеуметтанудың қалыптасу тарихындағы классикалық теориялық тұжырымдамалар мен тәсілдердің бірегейлігін түсіндіру;\n4.Қоғамның қазіргі заманғы проблемаларын, әдіснамалық және ғылыми мәдениетті, ғылыми зерттеулерді ұйымдастыру мен жүргізуде білім, білік және дағдылар жүйесін зерделеу үшін әлеуметтанулық теориялар мен әдіснаманы қолдану;\n5.Әлеуметтанудың мамандандырылған салаларындағы базалық білімді, қоғамның әлеуметтік институттары мен процестерін, антропологиялық, экономикалық және демографиялық тәсілдерді, Әлеуметтік статистика негіздерін зерттеудегі әлеуметтанулық танымның әдіснамасы мен әдістерінің арақатынасы принциптерін жүйелеу;\n6.Қолданбалы әлеуметтанулық зерттеулерде әлеуметтік, саяси, экономикалық, мәдени және діни ақпаратты сандық және сапалық өлшеуге негізгі әлеуметтанулық тәсілдердің, әдістемелердің, тәсілдердің ерекшеліктерін, түсіндіру, түсіндіру, жалпылау әдістері мен қабылдағыштарын жарыққа шығару;\n7.Әлеуметтік шындықты өлшеу, қазіргі әлеуметтік, экономикалық, саяси және ұйымдастырушылық модельдерді бағалау әдістері мен технологияларының дамуын көрсету; алынған ақпаратты өңдеу және талдау, ұсыныстар беру және барлық мүдделі тараптарға кеңес беру;\n8.Қолданбалы зерттеулер арқылы әлеуметтанудың әртүрлі салаларындағы ғылыми зерттеулердің нақты міндеттері, ақпаратты жинау кезінде статистикалық деректерді талдау әдістері, әлеуметтанулық Деректерді талдаудың көпөлшемді әдістері туралы түсінік қалыптастыру;\n9.Қазіргі қоғамның ерекшеліктері мен даму тенденцияларын, жаһандық және Аймақтық әлеуметтік-экономикалық, мәдени және саяси процестерді, білім берудің, әлеуметтенудің өзекті мәселелерін және жастар құбылысын бағалау;\n10.Е-mail және WEB сауалнамалар жүргізудің теориялық және қолданбалы тәсілдерін талдау, интерактивті сауалнамалар, онлайн фокус-топтар гидтерін құру, онлайн пікірталастар жүргізу, артықшылықтары, шектеулері, кемшіліктері;\n11.Әлеуметтанулық есептерді шешу үшін деректерді статистикалық талдауды, SPSS бағдарламаларындағы компьютердегі деректерді дербес статистикалық талдау дағдыларын, мамандандырылған бағдарламаларды, желілік технологияларды, ғаламтор-ресурстарды, ақпаратты сақтау мен өңдеудің тиімді алгоритмдері үшін қашықтықтағы ресурстарды пайдалану;\n12.Нәтижелерді алу мақсатында қолданбалы әлеуметтанулық зерттеу жүргізу, оларды шешу бойынша практикалық ұсыныстарды ұсыну және әзірлеу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1351",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

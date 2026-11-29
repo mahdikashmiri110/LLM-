@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05306-physics-and-astronomy",
+  "university": "kaznu",
+  "code": "6B05306",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Physics and Astronomy",
+    "ru": "Физика и астрономия",
+    "kk": "Физика және астрономия"
+  },
+  "faculty": {
+    "slug": "kaznu-of-physics-and-technology",
+    "name": {
+      "en": "of Physics and Technology",
+      "ru": "Физико-технический",
+      "kk": "Физика-техникалық"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1438",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1438",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1438",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Quality training of a qualified specialist with fundamental knowledge of the main sections of physics and astronomy. Personality able to analyze and produce an information in complex critically. Which has practical skills in the application of physical and mathematical methods, modern computer technologies and innovative solutions in the field of observational astrophysics for further research and educational activities.",
+      "ru": "Качественная подготовка высококвалифицированного специалиста – личности, способного к комплексному, критическому анализу, и переработке информации, обладающего фундаментальным знанием основных разделов физики и астрономии. Имеющий практические навыки применения физико-математических методов, современных компьютерных технологий и инновационных решений в области наблюдательной астрофизики для дальнейшей научно-исследовательской и учебно-воспитательной деятельности.",
+      "kk": "Астрономия және физиканың негізгі тараулары бойынша іргелі білімге ие, ақпаратты жан-жақты, сыни талдауға және өңдеуге қабілетті тұлғаны сапалы дайындау. Сонымен қатар, болашақ, ғылыми-зерттеу және оқу-тәрбие бағытында физика-математикалық әдістерді, қазіргі заманғы компьютерлік технологияларды және бақылау астрофизикасы саласындағы инновациялық шешімдерді іс жүзінде қолдану дағдысына ие жоғары білікті маманды әзірлеу."
+    },
+    "outcomes": {
+      "en": "1.To plan and conduct high-quality employment of General and secondary special educational institutions using traditional, innovative, interactive, personality-oriented technologies and teaching methods.\n2. Analyze the characteristics, physical and chemical properties, patterns of formation, development, structure and movement of the studied celestial bodies and their systems.\n3. Explain the basic physical processes responsible for the nature and observed features of space objects and phenomena as a picture of the natural science world.\n4. To explain processes, phenomena and objects of macro-and microworld on the basis of fundamental theories and laws of physics and astronomy.\n5. Explain the fundamental laws and theories of the main sections and areas of physics and astronomy.\n6. Use theoretical and experimental research methods to describe the structure, structure and properties of space objects in order to identify patterns of processes.\n7. To formulate new tasks arising in the course of scientific research,to justify the choice of research methods, to state one&#x27;s point of view in a reasoned manner; to carry out the educational process in General and secondary special educational institutions.\n8. Apply the fundamental laws and theories of physics and astronomy to describe the physical processes and phenomena occurring in celestial objects and in the interstellar medium.\n9. Classify physical and mathematical methods of research of objects, phenomena and processes.\n10. Plan, select pedagogically appropriate forms, methods and means of implementation of the educational process in modern public and secondary special educational institutions.\n11. To solve problems associated with the identification of the relationship of structure, structure and properties of macro-and micro-objects.\n12. To carry out physical experiments in accordance with the set professional tasks and to develop algorithms for scientific research in the fields of science.",
+      "ru": "1. Планировать и проводить качественные занятия в общеобразовательных и средне-специальных учебных заведениях с использованием традиционных, инновационных, интерактивных, личностно-ориентированных технологий и методов обучения.\n2. Анализировать характеристики, физические и химические свойства, закономерности образования, развития, строения и движения исследуемых небесных тел и их систем.\n3. Объяснять основные физические процессы, ответственные за природу и наблюдаемые особенности космических объектов и явлений, как картину естественнонаучного мира.\n4. Объяснять процессы, явления и объекты макро- и микромира на основе фундаментальных теорий и законов физики и астрономии.\n5. Объяснять фундаментальные законы и теории основных разделов и направлений физики и астрономии.\n6. Использовать теоретические и экспериментальные методы исследования для описания строения, структуры и свойств космических объектов с целью выявления закономерностей протекания процессов.\n7. Сформулировать новые задачи, возникающие в ходе научных исследований, обосновывать выбор методов исследования, аргументированно излагать свою точку зрения; осуществлять учебно-воспитательный процесс в общеобразовательных и средне-специальных учебных заведениях.\n8. Применять фундаментальные законы и теории физики и астрономии для описания физических процессов и явлений, протекающих в небесных объектах и в межзвездной среде.\n9. Классифицировать физические и математические методы исследования объектов, явлений и процессов.\n10. Планировать, отбирать педагогически целесообразные формы, методы и средства осуществления учебно-воспитательного процесса в современных общеобразовательных и средне-специальных учебных заведениях.\n11. Решать задачи, связанные с выявлением взаимосвязи строения, структуры и свойств макро- и микробъектов.\n12. Осуществлять физические эксперименты в соответствии с поставленными профессиональными задачами и разрабатывать алгоритмы научных исследований в изучаемых областях науки.",
+      "kk": "1. Дәстүрлі, инновациялық, интерактивті, студенттік технологияларды және оқыту әдістерін қолдана отырып, жалпы білім беретін және орта арнайы оқу орындарында жоғары сапалы сабақтарды жоспарлау және өткізу.\n2. Зерттелетін аспан денелері мен олардың жүйелерінің сипаттамаларын, физикалық және химиялық қасиеттерін, түзілу, даму, құрылу және қозғалыс заңдылықтарын талдау.\n3. Ғарыштық объектілер мен құбылыстардың табиғаты мен бақыланатын ерекшеліктеріне жауап беретін негізгі физикалық процестерді жаратылыстану-ғылыми әлемінің бейнесі ретінде түсіндіру.\n4. Макро- және микроәлемдегі процестерді, құбылыстарды және объектілерді физика және астрономияның іргелі теориясы мен заңдары негізінде түсіндіру.\n5. Физика және астрономияның негізгі бөлімдері мен бағыттарының іргелі заңдары мен теорияларын түсіндіру.\n6. Физикалық процестердің жүру заңдылықтарын ашу мақсатында ғарыштық объектілердің құрылуын, құрылымын және қасиеттерін сипаттау үшін теориялық және эксперименттік зерттеу әдістерді қолдану.\n7. Ғылыми зерттеулердің барысында туындайтын жаңа тапсырмаларды қалыптастыру, зерттеу әдістерін таңдауды негіздеу, өз көзқарасын дәлелді түрде келтіре алу; жалпы білім беретін және орта арнайы оқу орындарында оқу үдерісін жүргізу.\n8. Ғарыштық объектілерде және жұлдызаралық ортада жүретін физикалық процестер мен құбылыстарды сипаттау үшін физика мен астрономияның іргелі заңдары мен теорияларын қолдану.\n9. Объектілерді, құбылыстарды және процестерді зерттеудің физика-математикалық әдістерін жіктеу.\n10. Қазіргі заманғы жалпы білім беретін және орта арнайы оқу орындарында оқу үдерісін педагогикалық тұрғыдан тиімді нысандарын, әдістерін және құралдарын таңдау.\n11. Макро- және микроәлем құрылымын, құрылысын және қасиеттерінің өзара байланысын анықтаумен байланысты есептерді шешу.\n12. Қойылған кәсіби есептерге сәйкес физикалық эксперименттер жүргізіп, зерттелетін ғылым салаларында ғылыми зерттеулер жүргізу алгоритмдерін әзірлеу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1438",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

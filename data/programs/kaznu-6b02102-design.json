@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b02102-design",
+  "university": "kaznu",
+  "code": "6B02102",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Design",
+    "ru": "Дизайн",
+    "kk": "Дизайн"
+  },
+  "faculty": {
+    "slug": "kaznu-journalism",
+    "name": {
+      "en": "Journalism",
+      "ru": "Журналистики",
+      "kk": "Журналистика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1396",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1396",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1396",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The educational program is aimed at training a specialist designer who is able to solve creative tasks in the field of modern media (media, book industry, advertising, marketing), who has the skills to work with design and content, and who owns the latest technologies of practical design.",
+      "ru": "Образовательная программа направлена на подготовку специалиста-дизайнера, способного решать творческие задачи в сфере современного медиаполя (СМИ, книжная индустрия, реклама, маркетинг), обладающего навыками работы с дизайном и контентом, владеющего новейшими технологиями практического дизайна.",
+      "kk": "Білім беру бағдарламасы заманауи медиа (БАҚ, кітап индустриясы, жарнама, маркетинг) саласында шығармашылық міндеттерді шешуге қабілетті, дизайнмен және контентпен жұмыс істеу дағдысы бар, тәжірибелік дизайнның жаңа технологияларын меңгерген маман-дизайнерді дайындауға бағытталған."
+    },
+    "outcomes": {
+      "en": "1. Determine the strategy of self-development based on a creative vision of the cultural and historical traditions of society, environmental protection and protection of national heritage; use in professional activities of knowledge on the history of material culture and the basics of graphic design.\n2. Create projects: from a sketch to a finished product according to the rules of functional and aesthetic design. Own computer graphics, use different types of layout, methods of preparation and editing of electronic publications.\n3. Depict objects based on color, light-and-shadow, spatial principles, tonal features of painting, font culture; develop interactive design.\n4. Use sketching to reveal design ideas; promote a design project from a business idea to economic calculations;\n5. Apply design technologies in the processing of photographic materials, the construction of graphic objects; develop design ideas in the field of book illustration, through special types of printing.\n6. Manage modern information based on models of scientific knowledge, the system of views and value orientations of a person in the world.\n7. Design advertising products, process audio and video materials using infographics; master the principles of imaginative perception of the composition.\n8. Use the latest techniques and techniques for constructing the perspective of planar and three-dimensional objects on the basis of computer graphics and artistic and technical editing, layout, methods of ergonomics.\n9. Explore the creative process of designers by analyzing the compositional solutions of design objects; create artistic images; possess practical skills of fine art;\n10. Use methods and techniques of design techniques and special effects in the field of decorative graphics, book and electronic publishing, marketing and design management.\n11. To analyze the national patterns, to create effective branding using latest computer programs of photography, industrial graphic art and packing.\n12. Predict new trends and implement design solutions in the media.\n13. Make management and financial decisions in publishing houses, printing houses on the basis of the principles of socially responsible entrepreneurial activity, anti-corruption legal awareness.\n14. Use new environmentally friendly materials and design technologies; cybersecurity rules to protect hardware and software from digital attacks.\n15. Creatively use in professional activities basic knowledge in the field of philosophy, logic, cultural studies, ethics, aesthetics in the context of modernity.",
+      "ru": "1. Определять стратегию саморазвития на основе творческого видения культурных и исторических традиций общества, охраны окружающей среды и защиты национального наследия; использования в профессиональной деятельности знаний по истории материальной культуры и основ графического дизайна.\n2. Создавать проекты: от эскиза до готового продукта по правилам функционального и эстетического дизайна. Владеть компьютерной графикиой, применять верстки разных типов, методы подготовки и редактирования электронных изданий.\n3. Изображать объекты на основе цветовых, светотеневых, пространственных принципов, тональных особенностей живописи, шрифтовой культуры; разрабатывать интерактивный дизайн.\n4. Применять скетчинг для раскрытия идей в дизайна; продвигать дизайнерский проект от бизнес-идеи до экономических расчетов.\n5. Применять дизайн-технологии в обработке фотоматериалов, конструировании графических объектов; разрабатывать проектные дизайнерские идеи в сфере книжной иллюстрации, посредством специальных видов печати.\n6. Управлять современной информацией на основе моделей научного познания, системы взглядов и ценностных ориентиров человека в мире.\n7. Оформлять рекламную продукцию, обрабатывать аудио- и видеоматериалы с помощью средств инфографики; владеть принципами образного восприятия композиции.\n8. Использовать новейшие техники и приемы построения перспективы плоскостных и объемных объектов на основе компьютерной графики и художественно-технического редактирования, макетирования, методов эргономики.\n9. Исследовать творческий процесс дизайнеров путем анализа композиционных решений дизайн-объектов; создавать художественные образы; владеть практическими навыками изобразительного искусства\n10. Использовать методы и приемы дизайн-техник и спецэффектов в сфере декоративной графики, книжного и электронного издания, маркетинга и дизайн-менеджмента.\n11. Анализировать национальные орнаменты, создавать эффективный брендинг, используя новейшие компьютерные программы фотодизайна, промграфики и упаковки.\n12. Прогнозировать новые тренды и внедрять дизайнерские решения в СМИ.\n13. Принимать управленческие и финансовые решения в издательствах, типографиях на основе принципов социально-ответственной предпринимательской деятельности, антикоррупционного правосознания.\n14. Применять новые экологичные материалы и технологии дизайна; правила кибербезопасности для защиты оборудования и программ от цифровых атак.\n15. Творчески использовать в профессиональной деятельности базовые знания в области философии, логики, культурологии, этики, эстетики в контексте современности.",
+      "kk": "1. Өзін-өзі дамыту стратегиясын анықтау; кәсіби қызметте материалдық мәдениет тарихы және графикалық дизайн негіздері бойынша білімді пайдалану.\n2. Функционалдық және эстетикалық дизайн ережелері бойынша эскизден дайын өнімге дейін жобаларды жасау. Компьютерлік графикияны меңгеру, әр түрлі нұсқаларды қолдану, электронды басылымдарды дайындау және редакциялау әдістері.\n3. Түс, жарық-көлеңке, кеңістіктік принциптер, кескіндеме, шрифт мәдениетінің тоналды ерекшеліктері негізінде объектілерді бейнелеу; интерактивті дизайн жасау.\n4. Дизайндағы идеялардың ашу үшін скетчингты пайдалану; Дизайнерлік жобаны бизнес-идеядан экономикалық есептеулерге дейін жылжыту.\n5. Фотоматериалдарды өңдеуде, графикалық объектілерді құрастыруда дизайн-технологияларды қолдану; арнайы баспа түрлері арқылы кітап иллюстрациясы саласында жобалық дизайнерлік идеяларды әзірлеу.\n6. Ғылыми таным модельдері, әлемдегі адамның көзқарастары мен құндылық бағдарлары жүйесі негізінде қазіргі заманғы ақпаратты басқару.\n7. Жарнама өнімдерін рәсімдеу, ИНФОГРАФИКА құралдарының көмегімен аудио және бейнематериалдарды өңдеу; композицияны бейнелі қабылдау принциптерін меңгеру.\n8. Компьютерлік графика және көркем-техникалық редакциялау, макеттеу, Эргономика әдістері негізінде жазық және көлемді объектілердің перспективаларын құрудың жаңа техникасы мен тәсілдерін пайдалану.\n9. Дизайн-объектілердің композициялық шешімдерін талдау арқылы дизайнерлердің шығармашылық процесін зерттеу; көркем бейнелер жасау; бейнелеу өнерінің практикалық дағдыларын меңгеру;\n10. Сәндік графика, кітап және электрондық басылым, маркетинг және дизайн-менеджмент саласында дизайн-техник және арнайы эффектілердің әдістері мен тәсілдерін пайдалану.\n11. Ұлттық ою-өрнектерді талдау, фотодизайн, промграфика және қаптамалардың жаңа компьютерлік бағдарламаларын пайдалана отырып, тиімді брендинг жасау.\n12. Жаңа трендтерді болжау және дизайнерлік шешімдерді БАҚ-қа енгізу\n13. Сыбайлас жемқорлыққа қарсы құқықтық сана қағидалары негізінде баспаларда, баспаханаларда басқару және қаржылық шешімдерін қабылдау.\n14. Бағдарламалық жасақтаманы сандық шабуылдардан қорғауға арналған киберқауіпсіздік ережелері; жаңа экологиялық материалдар мен дизайн технологияларын қолдану;\n15. Философия, логика, мәдениеттану, этика, эстетика саласындағы негізгі білімдерді қазіргі заман жағдайында шығармашылықпен қолдана білу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1396",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b07109-industrial-electronics-and-control-systems",
+  "university": "kaznu",
+  "code": "6B07109",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Industrial Electronics and Control Systems",
+    "ru": "Промышленная электроника и системы управления",
+    "kk": "Өндірістік электроника және басқару жүйелері"
+  },
+  "faculty": {
+    "slug": "kaznu-of-physics-and-technology",
+    "name": {
+      "en": "of Physics and Technology",
+      "ru": "Физико-технический",
+      "kk": "Физика-техникалық"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1690",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1690",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1690",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "To provide training of highly qualified, competitive specialists with sufficient knowledge and skills of system understanding necessary to solve engineering problems, as well as to perform advanced engineering research. To form human capacity for the domestic and international labor market in the field of electronics and control systems in accordance with the development prospects of the Republic of Kazakhstan, which is able to modernize production technologies in order to increase efficiency.",
+      "ru": "Обеспечить подготовку высококвалифицированных, конкурентоспособных специалистов, имеющих достаточные знания и навыки системного понимания, необходимые для решения инженерных проблем, а также для выполнения передовых инженерных исследований. Формировать кадровый потенциал для отечественного и международного рынка труда в сфере электроники и систем управления в соответствии с перспективами развития РК, способный модернизировать производственные технологии с целью повышения эффективности.",
+      "kk": "Инженерлік мәселелерді шешу үшін, сондай-ақ озық инженерлік зерттеулерді орындау үшін қажетті жеткілікті білімі мен жүйелі түсіну дағдылары бар жоғары білікті, бәсекеге қабілетті мамандарды дайындауды қамтамасыз ету. Тиімділікті арттыру мақсатында өндірістік технологияларды жаңғыртуға қабілетті ҚР даму перспективаларына сәйкес электроника және басқару жүйелері саласында отандық және халықаралық еңбек нарығы үшін кадрлық әлеуетті қалыптастыру."
+    },
+    "outcomes": {
+      "en": "ON1. Explain principles of information processing, intellectual data analysis, construction of decision making algorithms, application of the most advanced methods of artificial intelligence in computer engineering, machine learning and robotic systems.\nON2. Apply the methods of physics and mathematics for processing signals and interpretation the results, obtained by means of electronic devices in control systems.\nON3. Apply systematical analysis of the output data for calculation and projection of electronic devices, schemes and devices of different functional assignments.\nON4. Solve engineering problems in the field of industrial electronics, control systems and robotized systems using modern hardware and software.\nON5. Analyze the degree of integrated circuits to develop digital devices, used in the industrial electronics.\nON6. Organize control systems of industrial processes by means of automated systems of technological processes.\nON7. Integrate the basic principles for construction of industrialized electronic systems at the hardware level and test corresponding software.\nON8. Apply the scientific and systematic concepts for analysis of the output data processing of developed systems for prediction operating modes of electronic devices.\nON9. Use modern methods for modeling, programming and simulation to develop functional blocks for industrial electronic devices.\nON10. Design and calculate some blocks and electronic devices, control and automation systems, computing and measuring equipment according to technical tasks.\nON11. Project systems for satisfying desired needs in the frames of realistic limitations such as economical, ecological, social, ethical, health and safety, technology and sustainable development.\nON12. Apply the main principles, methodology and concepts of intercultural communication, intellectual property protection on development of electronic and digital systems.",
+      "ru": "ON1.Объяснить принципы обработки информации, интеллектуального анализа данных, построения алгоритмов принятия решений, внедрения самых современных методов искусственного интеллекта с учетом обработки изображений и компьютерного зрения, машинного обучения, роботизированных систем.\nON2. Применять физико-математические методы для обработки сигналов и интерпретировать полученные результаты с помощью электронных устройств в системах управления.\nON3. Применять системный подход к анализу исходных данных для расчета и проектирования электронных приборов, схем и устройств различного функционального назначения.\nON4. Решать инженерные задачи в области промышленной электронике, систем управления и роботизированных систем с использованием современных аппаратно-программных средств.\nON5. Анализировать уровни проектирования интегральных схем для разработки цифровых устройств, применяемых промышленной электронике.\nON6. Организовывать системы управления промышленными процессами с помощью автоматизированных систем управления технологическими процессами.\nON7. Интегрировать основные принципы построения промышленных электронных систем на аппаратном уровне и проводить тестирование с помощью соответствующего программного обеспечения .\nON8. Применять научный и системный подход к анализу исходных данных разрабатываемой системы для прогнозирования режимов работы электронных устройств.\nON9. Использовать современные методы моделирования, программирования и симуляции для разработки функциональных блоков промышленных электронных устройств.\nON10. Проектировать и производить расчеты отдельных блоков и электронных устройств, систем контроля и автоматизации, вычислительной и измерительной техники в соответствии с технической задачей.\nON11. Проектировать системы для удовлетворения желаемых потребностей в рамках реальных ограничений, таких как экономические, экологические, социальные, этические, здоровье и безопасность, технологичность и устойчивое развитие.\nON12. Применять основополагающие принципы, методологии и концепции культуры межличностного общения, защиты интеллектуальной собственности по разработке электронных и цифровых систем.",
+      "kk": "ON1.Ақпаратты өңдеу, деректерді интеллектуалды талдау, шешім қабылдау алгоритмдерін құру, бейнелер мен компьютерлік көруді өңдеуді, машиналық оқытуды, роботталған жүйелерді ескере отырып жасанды интеллекттің ең заманауи әдістерін енгізу принциптерін түсіндіру.\nON2. Сигналдарды өңдеу үшін физика-математикалық әдістерді қолдану және алынған нәтижелерді басқару жүйелерінде электрондық құрылғылардың көмегімен түсіндіру.\nON3. Әр түрлі функционалдық мақсаттағы электронды аспаптарды, схемалар мен құрылғыларды есептеу және жобалау үшін бастапқы деректерді талдауға жүйелік тәсілді қолдану.\nON4. Қазіргі заманғы аппараттық-бағдарламалық құралдарды пайдалана отырып, өнеркәсіптік электроника, басқару жүйелері мен роботталған жүйелер саласындағы инженерлік тапсырмаларды шешу.\nON5. Өнеркәсіптік электроникада қолданылатын сандық құрылғыларды әзірлеу үшін интегралды сұлбаларды жобалау деңгейлерін талдау.\nON6. Технологиялық процестерді басқарудың автоматтандырылған жүйелерінің көмегімен өнеркәсіптік процестерді басқару жүйесін ұйымдастыру.\nON7. Өнеркәсіптік электронды жүйелерді құрудың негізгі принциптерін аппараттық деңгейде интеграциялау және тиісті бағдарламалық қамтамасыз ету көмегімен тестілеу жүргізу .\nON8. Электрондық құрылғылардың жұмыс режимдерін болжау үшін әзірленетін жүйенің бастапқы деректерін талдауға ғылыми және жүйелі тәсілді қолдану.\nON9. Өнеркәсіптік электронды құрылғылардың функционалдық блоктарын жасау үшін модельдеудің, бағдарламалаудың және симуляцияның заманауи әдістерін қолдану.\nON10. Техникалық міндетке сәйкес жеке блоктар мен электрондық құрылғыларды, бақылау және автоматтандыру жүйелерін, есептеу және өлшеу техникасын жобалау және есептеу.\nON11. Экономикалық, экологиялық, әлеуметтік, этикалық, денсаулық және қауіпсіздік, технологиялылық және тұрақты даму сияқты нақты шектеулер шеңберінде қажетті қажеттіліктерді қанағаттандыру үшін жүйелерді жобалау.\nON12. Электрондық және сандық жүйелерді әзірлеу бойынша тұлғааралық қарым-қатынас мәдениетінің, зияткерлік меншікті қорғаудың негізін қалаушы принциптерін, методологиясы мен тұжырымдамасын қолдану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1690",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05205-geography",
+  "university": "kaznu",
+  "code": "6B05205",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Geography",
+    "ru": "География",
+    "kk": "География"
+  },
+  "faculty": {
+    "slug": "kaznu-geography-and-environmental-sciences",
+    "name": {
+      "en": "Geography and Environmental Sciences",
+      "ru": "Географии и природопользования",
+      "kk": "География және табиғатты пайдалану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1628",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1628",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1628",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "High-quality training of competitive high-level specialists who are able to evaluate and analyze the problems of geographical science, assimilate new objects of knowledge, as well as generate new knowledge in the field of geographical problems, formulate production tasks and solve them using innovative research methods. The program is designed to train qualified employees who are able to perform professional functions of a geographer-researcher in research institutions, public authorities and private companies whose activities are related to geographical research.",
+      "ru": "Качественная подготовка конкурентоспособных специалистов высокого уровня, способных оценивать и анализировать проблемы географической науки, усваивать новые объекты знания, а также генерировать новые знания в области географических проблем, формулировать производственные задачи и решать их с помощью инновационных методов исследований.Программа предназначена для подготовки квалифицированных работников, умеющих выполнять профессиональные функции географа-исследователя в научно-исследовательских учреждениях, органах государственной власти и частных компаниях, чья деятельность связана с географическими исследованиями.",
+      "kk": "География ғылымының проблемаларын бағалауға және талдауға, білімнің жаңа объектілерін игеруге, сондай-ақ, географиялық проблемалар саласында жаңа білім қалыптастыруға, өндірістік міндеттерді тұжырымдауға және оларды зерттеудің инновациялық әдістері арқылы жоғары деңгейдегі бәсекеге қабілетті мамандарды сапалы даярлау. Бағдарлама ғылыми-зерттеу мекемелерінде, мемлекеттік органдарда және қызметі географиялық зерттеулермен байланысты жеке компанияларда географ-зерттеушінің кәсіби функцияларын орындай алатын білікті жұмысшыларды даярлауға арналған."
+    },
+    "outcomes": {
+      "en": "1. To understand the laws of social and humanitarian development of modern society;\n2. To assess the current state, problems and prospects for the development of geographical science;\n3. Understand the history of development, structure, origin and modern dynamics of the relief of the earth’s surface;\n4. Apply modern methods of geography to solve the problems of rational use of natural resources and sustainable development;\n5. To use modern innovative methods of processing geographical information using GIS technologies;\n6. Conduct geographical research using statistical, mathematical, cartographic research methods;\n7. Analyze the patterns of formation of spatial structures of the economy and the population;\n8. To assess the development of natural and economic and territorial, socio-economic systems of different levels, the interaction of the environment and the population;\n9. Create thematic maps of the regions of Kazakhstan using GIS technologies and the collected geodata database;\n10. Compile an analytical review of the current state of socio-economic, political, physical-geographical, and geomorphological processes;\n11. To present the results of scientific research for discussion and to defend their point of view in a reasoned manner;\n12. Meet the qualification requirements of the labor market; be able to perform special activities depending on the tasks, problem situations, etc.",
+      "ru": "1. Понимать законы социально-гуманитарного развития современного общества;\n2. Оценивать современное состояние, проблемы и перспективы развития географической науки;\n3. Понимать историю развития, строение, происхождение и современную динамику рельефа земной поверхности;\n4. Применять современные методы географии для решения задач рационального использования природных ресурсов и устойчивого развития;\n5. Использовать современные инновационные методы обработки географической информации при помощи ГИС технологий;\n6. Проводить географические исследования с использованием статистических, математических, картографических методов исследования;\n7. Анализировать закономерности формирования пространственных структур хозяйства и населения;\n8. Оценивать развитие природно-хозяйственных и территориальных, социально-экономических систем разного уровня, взаимодействия окружающей среды и населения;\n9. Создавать с использованием ГИС технологий и собранной базы геоданных тематические карты регионов Казахстана;\n10. Составлять аналитический обзор современного состояния социально-экономических, политических, физико-географических, и геоморфологических процессов;\n11. Представлять результаты научных исследований для обсуждения и аргументировано отстаивать свою точку зрения;\n12. Соответствовать квалификационным требованиям запросов рынка труда; уметь выполнять особые виды деятельности в зависимости от поставленных задач, проблемных ситуаций и т.п.",
+      "kk": "1. Қазіргі қоғамның әлеуметтік-гуманитарлық даму заңдылықтарын түсіну;\n2. География ғылымының қазіргі жағдайын, проблемалары мен даму перспективаларын бағалау;\n3. Жер беті рельефінің даму тарихын, құрылымын, пайда болу ерекшеліктерін және қазіргі динамикасын түсіну;\n4. Табиғи ресурстарды ұтымды пайдалану және тұрақты даму міндеттерін шешуде географияның заманауи әдістерін қолдану;\n5. ГАЖ технологияларының көмегімен географиялық ақпаратты өңдеудің заманауи инновациялық әдістерін қолдану;\n6. Зерттеудің статистикалық, математикалық, картографиялық әдістерін пайдалана отырып, географиялық зерттеулер жүргізу;\n7. Шаруашылық пен халықтың кеңістіктік құрылымдарының қалыптасу заңдылықтарын талдау;\n8. Әртүрлі деңгейдегі табиғи-шаруашылық және аумақтық, әлеуметтік-экономикалық жүйелердің дамуын, қоршаған орта мен халықтың өзара іс-қимылын бағалау;\n9. ГАЖ технологияларын және жиналған геодеректер базасын пайдалана отырып, Қазақстан өңірлерінің тақырыптық карталарын жасау;\n10. Әлеуметтік-экономикалық, саяси, физикалық-географиялық және геоморфологиялық процестердің қазіргі жағдайына аналитикалық шолу жасау;\n11. Ғылыми зерттеулердің нәтижелерін талқылау үшін ұсыну және өз көзқарасын дәлелдеу;\n12. Еңбек нарығы сұраныстарының біліктілік талаптарына сәйкес болу; қойылған міндеттерге, проблемалық жағдайларға және т. б. байланысты қызметтің ерекше түрлерін орындай білу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1628",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

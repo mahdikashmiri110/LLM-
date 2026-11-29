@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b07107-electric-power-engineering",
+  "university": "kaznu",
+  "code": "6B07107",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Electric Power Engineering",
+    "ru": "Электроэнергетика",
+    "kk": "Электр энергетикасы"
+  },
+  "faculty": {
+    "slug": "kaznu-of-physics-and-technology",
+    "name": {
+      "en": "of Physics and Technology",
+      "ru": "Физико-технический",
+      "kk": "Физика-техникалық"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1446",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1446",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1446",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The goal is to train qualified specialists in the field of electric power industry who have the knowledge and competencies in demand at work in enterprises and organizations of the energy industry related to the production, transmission and consumption of electrical energy, as well as in design and research organizations of a technical profile.",
+      "ru": "Цель – подготовка квалифицированных специалистов в области электроэнергетики, обладающих знаниями и компетенциями, востребованными для работы на предприятиях и в организациях энергетической отрасли, связанных с производством, передачей и потреблением электрической энергии, а также в проектных и исследовательских организациях технического профиля.",
+      "kk": "Мақсаты - электр энергетикасы саласында, электр энергиясын өндіру, тасымалдау және тұтынуға негізделген техникалық профильдегі жобалау және зерттеу ұйымдарында энергетика саласының кәсіпорындары мен ұйымдарында сұранысқа ие білімі мен құзыреттілігі бар білікті мамандарды дайындау."
+    },
+    "outcomes": {
+      "en": "1.Develop, design electrical power and electrical equipment for power plants, electrical grids, and industrial enterprises, utilizing modern graphic software, artificial intelligence, and possessing skills in working with electronic and computer systems and networks.\n2.Perform technological tests of electrophysical and vacuum installations. Apply vacuum and plasma technology to obtain samples of new materials for renewable and alternative energy.\n3.Develop, design electronic circuits and devices for measuring, monitoring and converting electrical energy, electrical machine design elements, electromechanical and electromagnetic devices for electric transport and power engineering.\n4.Accept results and substantiate specific technical decisions in creating electrical safety systems that govern current laws and other regulatory and legal acts in the field of occupational health and safety.\n5.Conduct high-voltage tests of the operating modes of power equipment, the rules for their operation, repair and modernization of the power equipment of power plants and networks, as well as assessing the reliability of power supply and power quality.\n6.Conduct technological development of new types of solar, wind power plants of low and medium power, converters of heat and electricity, power supply and heat supply for residential and industrial premises, hydrogen, plasma, thermonuclear, etc. for renewable energy.\n7.Calculate the parameters of electrical circuits, analyze electromagnetic and transient processes in electric power systems using the results of the latest scientific achievements in the field of energy and the laws of higher mathematics to solve computational problems and simulate processes in energy systems.\n8.Diagnose and control the operation of relay protection devices and electrical automatics, instrumentation, microprocessor devices in electrical systems and networks, as well as design relay protection and automation of power plants and substations, having the skills to work with digital technology and microprocessor systems.\n9.Carry out metrological verification of the main measuring instruments of parameters and carry out maintenance to control the quality of the functioning of electrical apparatus and materials, electromechanics, electrical insulating and cable technology, lighting engineering and light sources and electrical objects in general to improve the technical and economic indicators of the enterprise.\n10.Communicate effectively in oral and written form, including in a foreign language, in a professional environment and society, form and argue for defending one&#x27;s own point of view, worldview and civic position in interpersonal interaction and intercultural environment.\n11.Build and define basic marketing and management methods for managing projects in the electric power industry and electricity supply to enterprises of various industries using the rules and norms of design, construction, installation and operation of electric power plants and systems.\n12.Develop circuit diagrams of power supplies and control of electrophysical devices, electric arc and electrochemical installations, design structures and conceptual diagrams of electrical equipment of high-tech installations.",
+      "ru": "1.Разрабатывать, проектировать электроэнергетические и электротехнические оборудования электростанций, электрических сетей и промышленных предприятий зная современные графические программные обеспечения, искусственный интеллект и владея навыками работы электронными и компьютерными системами и сетями.\n2.Проводить технологические испытания электрофизических и вакуумных установок. Применять вакуумные и плазменные технологии для получения образцов новых материалов для возобновляемой и альтернативной энергетики.\n3.Разрабатывать, проектировать электронные схемы и приборы для измерения, контроля и преобразования электрической энергии, элементов конструкции электрических машин, электромеханические и электромагнитные устройства для электротранспорта и энергетического машиностроения.\n4.Принимать результаты и обосновывать конкретные технические решения при создании систем обеспечения электробезопасности, руководствующий действующими законами и другими нормативными и правовыми актами в области охраны труда и техники безопасности.\n5.Проводить высоковольтные испытания режимам работы энергетического оборудования, правилам их эксплуатации, ремонта и модернизации энергетического оборудования электрических станции и сетей, также оценке надежности электроснабжения и качества электроэнергии.\n6.Проводить технологические разработки новых видов солнечных, ветровых электростанции малой и средней мощности, преобразователи тепловой и электрической энергии, схем электроснабжения и теплоснабжения жилых и производственных помещений, водородных, плазменных, термоядерных и др. для возобновляемой энергетики.\n7.Рассчитывать параметры электрических цепей, анализировать электромагнитные и переходные процессы в электроэнергетических системах используя результаты новейших научных достижений в области энергетики и законы высшей математики для решения вычислительных задач и моделирования процессов в энергетических системах.\n8.Диагностировать и контролировать работу устройств релейной защиты и электроавтоматики, контрольно-измерительных приборов, микропроцессорных приборов в электрических системах и сетях, а также проектировать релейную защиту и автоматику электрических станций и подстанций владея навыками работы с цифровой техникой и микропроцессорными системами.\n9.Осуществлять метрологическую проверку основных средств измерений параметров и проводит техническое обслуживание для контроля качеством функционирования электрических аппаратов и материалов, электромеханики, электроизоляционной и кабельной техники, светотехники и источников света и электротехнических объектов в целом для улучшения технико-экономических показателей предприятия.\n10.Эффективно общаться в устной и письменной форме, в том числе на иностранном языке, в профессиональной среде и обществе, формировать и аргументировано отстаивать собственную точку зрения, мировоззренческую и гражданскую позицию в межличностном взаимодействии и межкультурной среде.\n11.Выстраивать и определять основные методы маркетинга и менеджмента по управлению проектами в области электроэнергетики и электроснабжению предприятий различных отраслей промышленности с использованием правил и норм проектирования, строительства, монтажа и эксплуатации электроэнергетических установок и систем.\n12.Разрабатывать принципиальные электрические схемы источников питания и управление электрофизическими аппаратами, электродуговыми и электрохимическими установками, проектировать конструкции и концептуальные схемы электротехнического оборудования высокотехнологичных установок.",
+      "kk": "1.Заманауи графикалық бағдарламалық қамтамасыз етуді біле отырып, электронды және жасанды интеллект, компьютерлік жүйелермен және желілермен жұмыс істеу дағдыларын меңгере отырып, электр станцияларына, электр желілеріне және өнеркәсіптік кәсіпорындарға арналған электр энергетикалық және электр жабдықтарын әзірлеу, жобалау.\n2.Электрфизикалық және вакуумдық қондырғылардың технологиялық сынақтарын жүргізу. Жаңартылатын және баламалы энергетика үшін жаңа материалдардың үлгілерін алу үшін вакуумдық және плазмалық технологияларды қолдану.\n3.Электр энергиясын өлшеуге, бақылауға және түрлендіруге арналған электронды схемалар мен аспаптарды, электр машиналары конструкциясының элементтерін, электр көлігі мен энергетикалық машина жасауға арналған электромеханикалық және электромагниттік құрылғыларды әзірлеу, жобалау.\n4.Еңбекті қорғау және қауіпсіздік техникасы саласындағы қолданыстағы заңдарды және басқа да нормативтік және құқықтық актілерді басшылыққа алатын электр қауіпсіздігін қамтамасыз ету жүйесін құру кезінде нақты техникалық шешімдер қабылдау және негіздеу.\n5.Энергетикалық жабдықтың жұмыс режимдеріне, оларды пайдалану, Электр станциялары мен желілерінің энергетикалық жабдықтарын жөндеу және жаңғырту қағидаларына, сондай-ақ электрмен жабдықтаудың сенімділігі мен электр энергиясының сапасын бағалауға жоғары кернеулі сынақтар жүргізу.\n6.Жаңартылатын энергетика үшін күн, шағын және орта қуатты жел электр станцияларының жаңа түрлерін, жылу және электр энергиясын түрлендіргіштерді, тұрғын және өндірістік үй-жайларды электрмен жабдықтау және жылумен жабдықтау схемаларын, сутегі, плазмалық, термоядролық және т. б. технологиялық әзірлемелерді жүргізу.\n7.Электр тізбектерінің параметрлерін есептеу, электр энергетикалық жүйелердегі электрмагниттік және өтпелі процесстерді энергетика саласындағы жаңа ғылыми жетістіктердің нәтижелерін және жоғары математика заңдарын қолдана отырып, есептерін шешу және энергетикалық жүйелердегі процестерді моделдеу үшін талдау.\n8.Релелік қорғаныс құрылғылары мен электрлік автоматика, бақылау-өлшеуіш приборлар, электр жүйелері мен желілеріндегі микропроцессорлық қондырғылардың жұмысын диагностикалау және бақылау, сондай-ақ цифрлық техникасымен және микропроцессорлық жүйелермен жұмыс істей алатын электр станциялары мен қосалқы станциялардың автоматизациясын мен релелік қорғанысын жобалау.\n9.Негізгі өлшем құралдарының параметрлерін метрологиялық тексеруді жүзеге асыру және техникалық қызмет көрсетуді жүзеге асыру арқылы электр аппараттары мен материалдарының, электромеханиканың, электр оқшаулағыш және кабельдік технологияның, жарықтандыру техникасының және жарық көздерінің және жалпы электр объектілерінің жұмыс сапасын бақылау жасай отырып кәсіпорынның техникалық - экономикалық көрсеткіштерін жақсарту.\n10.Ауызша және жазбаша түрде, оның ішінде шет тілінде, кәсіби орта мен қоғамда тиімді қарым-қатынас жасау, тұлғааралық өзара әрекеттестікте және мәдениетаралық ортада өз көзқарасын, дүниетанымдық және азаматтық ұстанымды қалыптастыру және дәлелді түрде қорғау.\n11.Электр энергетикалық қондырғылар мен жүйелерді жобалау, салу, монтаждау және пайдалану ережелері мен нормаларын пайдалана отырып, өнеркәсіптің әртүрлі салаларындағы кәсіпорындарды электр энергетикасы және электрмен жабдықтау саласындағы Жобаларды басқару бойынша маркетинг пен менеджменттің негізгі әдістерін құру және айқындау.\n12.Электрфизикалық аппараттарды, электр доғалық және электрохимиялық қондырғыларды басқару және қоректендіру көздерінің принциптік электр сұлбаларын әзірлеу, жоғары технологиялық қондырғылардың электр техникалық жабдықтарының конструкциялары мен тұжырымдамалық сұлбаларын жобалау."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1446",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

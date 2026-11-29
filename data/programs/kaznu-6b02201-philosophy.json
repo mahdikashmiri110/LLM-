@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b02201-philosophy",
+  "university": "kaznu",
+  "code": "6B02201",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Philosophy",
+    "ru": "Философия",
+    "kk": "Философия"
+  },
+  "faculty": {
+    "slug": "kaznu-philosophy-and-political-science",
+    "name": {
+      "en": "Philosophy and Political Science",
+      "ru": "Философии и политологии",
+      "kk": "Философия және саясаттану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1398",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1398",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1398",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of competitive specialists, with the award of the academic degree “Bachelor” of humanitarian knowledge with a specialization in the direction of philosophical spheral knowledge and capable of freely interpreting and creatively using basic knowledge in the field of classical and modern philosophy and methodology in professional activities, as well as conducting research, innovation and information and communication activities in the field of philosophy in research units (foundations, centers, etc.), observations, public associations, etc.",
+      "ru": "Подготовка конкурентоспособных специалистов, с присуждением академической степени «бакалавр» гуманитарных знаний с возможностью специализации в определенной сфере философского знания и способных свободно интерпретировать и творчески использовать в профессиональной деятельности базовые знания в области классической и современной философии и методологии, а также вести научно-исследовательскую, инновационную и информационно-коммуникативную деятельность в области философии в научно-исследовательские подразделениях (фонды, центры и т.д.), государственные учреждениях, общественных объединениях и т.д.",
+      "kk": "Философиялық білімнің белгілі бір саласында мамандану мүмкіндігі бар, кәсіби қызметте классикалық және қазіргі заманғы философия мен әдіснама саласындағы базалық білімді еркін түсіндіруге, шығармашылықпен пайдалануға, сондай-ақ мемлекеттік мекемелер, қоғамдық бірлестіктер және т.б. ғылыми-зерттеу бөлімшелерінің (қорлар, орталықтар және т.б.) философия салаларында ғылыми-зерттеу, инновациялық және ақпараттық-коммуникативтік қызметті жүргізуге қабілетті гуманитарлық білімнің «бакалавры» академиялық дәрежесін беретін, бәсекеге қабілетті мамандарды даярлау"
+    },
+    "outcomes": {
+      "en": "1.To use in professional activities basic knowledge in the field of logic, ontology and theory of knowledge, social philosophy, history of foreign and domestic philosophy, ethics, aesthetics and philosophical anthropology\n2.To characterize welfare processes and the phenomena as pictures of the scientific and ordinary world from a position of methodology of modern philosophy\n3.To define a subject of philosophy and its role in the history of human culture in correlation to other forms of spiritual life (religion, science, art, etc.)\n4.To estimate the phenomena and processes of financial, economic, political, legal, social and spiritual life of modern society on the basis of philosophical understanding of regularities of functioning and development of the nature and society\n5.To interpret welfare and historic facts philosophy meta language\n6.To analyze current problems of development of modern society and to represent results in a format of scientific articles and secondary scientific genres (reviews, summaries, bibliographic indexes, etc.)\n7.To formulate production tasks and work with large volumes of text information, searching for information through library collections, computer information systems, periodicals\n8.To build cross-cultural dialogue on the basis of knowledge and understanding of problems of the person in the modern world, values of world and Kazakhstan culture\n9.To carry out planning and the organization of the professional activity within strategy, policy and the organizations are more whole, as well as the implementation of the policy of scientific communication\n10.To make management decisions on the basis of the principles of the system social analysis with high degree of autonomy\n11.To prove the system of scientific results on the basis of the principles of logical thinking, the theory and practice of the argument and to present them to scientific community and the general public, to defend behind them in scientific discussions\n12.To carry out research activity in the field of philosophy on the basis of possession of methods and receptions of the logical analysis, ability to work with scientific texts and semantic designs which are contained in them, to apply basic bases of scientific and methodical and educational and methodical work in professional activity.",
+      "ru": "1.Использовать в профессиональной деятельности базовые знания в области логики, онтологии и теории познания, социальной философии, истории зарубежной и отечественной философии, этики, эстетики и философской антропологии\n2.Характеризовать социально-культурные процессы и явления как картины научного и обыденного мира с позиции методологии современной философии\n3.Определять предмет философии и ее роль в истории человеческой культуры в соотнесенности с другими формами духовной жизни (религия, наука, искусство и др.)\n4.Оценивать явления и процессы финансово-экономической, политико-правовой, социальной и духовной жизни современного общества на основе философского понимания закономерностей функционирования и развития природы и общества\n5.Интерпретировать социально-культурные и исторические факты метаязыком философии\n6.Анализировать актуальные проблемы развития современного общества и представлять результаты в формате научных статей и вторичных научных жанров (обзоров, аннотаций, библиографических указателей и т.д.)\n7.Формулировать производственные задачи и работать с большими объемами текстовой информации, осуществляя поиск информации через библиотечные фонды, компьютерные системы информационного обеспечения, периодическую печать\n8.Выстраивать межкультурный диалог на основе знания и понимания проблем человека в современном мире, ценностей мировой и казахстанской культуры\n9.Осуществлять планирование и организацию своей профессиональной деятельности в рамках стратегии, политики и целей организации, а также реализации политики научной коммуникации\n10.Принимать управленческие решения на основе принципов системного социального анализа с высокой степенью автономности\n11.Обосновывать систему научных результатов на основе принципов логического мышления, теории и практики аргументации и презентовать их научному сообществу и широкой общественности, отстаивать их в научных дискуссиях\n12.Осуществлять научно-исследовательскую деятельность в области философии на основе владения методами и приемами логического анализа, умения работать с научными текстами и содержащимися в них смысловыми конструкциями, применять в профессиональной деятельности базовые основы научно-методической и учебно-методической работы",
+      "kk": "1.Логика, онтология және таным теориясы, әлеуметтік философия, шетелдік және отандық философия тарихы, этика, эстетика, философиялық антропология саласындағы базалық білімді кәсіби қызметте тұрғыдан пайдалану\n2.Қазіргі философия әдіснамасы тұрғысынан әлеуметтік-мәдени үдерістер мен құбылыстарды ғылыми және күнделікті дүниенің бейнесі ретінде сипаттау\n3.Философияның пәні мен оның адамзат мәдениеті тарихындағы рөлін рухани өмірдің өзге формаларымен (дін, ғылым, өнер және т.б.) салғастырып анықтау\n4.Табиғатпен қоғамның дамуын және қазіргі заманғы қоғамның рухани өмірін және әлеуметтік үрдістерді философиялық түсініктер негізінде бағалау\n5.Әлеуметтік-мәдени және тарихи фактілерді философияның метатілімен интерпретациялау\n6.Қазіргі қоғам дамуының өзекті мәселелерін талдау және нәтижелерін ғылыми мақалалар форматында және қосымша ғылыми жанрларда (шолулар, аннотациялар, библиографиялық көрсеткіштер және т.б.) ұсыну\n7.Кітапхана қорлары, ақпараттық қамтамасыз етудің компьютерлік жүйелері, мерзімді баспасөз арқылы ақпаратты іздеуді жүзеге асыра отырып, өндірістік міндеттерді тұжырымдау және мәтіндік ақпараттың үлкен көлемімен жұмыс істеу\n8.Қазіргі әлемдегі адам мәселелерін, әлемдік және қазақстандық мәдениеттің құндылықтарын білу және түсіну негізінде мәдениетаралық диалог құру\n9.Ұйымның стратегиясы, саясаты мен мақсаттары, сондай-ақ ғылыми коммуникация саясатын іске асыру аясында өзінің кәсіби қызметін жоспарлауды және ұйымдастыруды жүзеге асыру\n10.Дербестігі жоғары жүйелі әлеуметтік талдау қағидалары негізінде басқарушылық шешімдер қабылдау\n11.Логикалық ойлау, дәлелдеу теориясы мен практикасы қағидалары негізінде ғылыми нәтижелер жүйесін негіздеу және оларды ғылыми қоғамдастыққа және жалпы жұртшылыққа таныстыру, ғылыми пікірталастарда қорғау\n12.Логикалық талдаудың әдістері мен тәсілдерін меңгеруге, ғылыми мәтіндермен және олардағы мағыналық құрылымдармен жұмыс істей білуге негізделген философия саласындағы ғылыми-зерттеу қызметін жүзеге асыру және кәсіби қызметте ғылыми-әдістемелік және оқу-тәрбие жұмысының негізгі қағидаларын қолдану"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1398",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

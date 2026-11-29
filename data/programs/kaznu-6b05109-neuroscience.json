@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05109-neuroscience",
+  "university": "kaznu",
+  "code": "6B05109",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Neuroscience",
+    "ru": "Нейронаука",
+    "kk": "Нейроғылым"
+  },
+  "faculty": {
+    "slug": "kaznu-biology-and-biotechnology",
+    "name": {
+      "en": "Biology and Biotechnology",
+      "ru": "Биологии и биотехнологии",
+      "kk": "Биология және биотехнология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2119",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2119",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2119",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "To train competitive specialists in the field of neuroscience, guided by moral and ethical principles in their professional activities and possessing professional competencies that meet the requirements of employers carrying out professional activities in the scientific, medical and socio-industrial spheres, governmental and business structures based on modern concepts and methods of neuroscience from the perspective of interdisciplinary neuroscientific approaches in conducting research and applied works on the development of safe and effective artificial intelligence technologies, the development of diagnostic algorithms in the study of brain functions in health and disease, capable of planning and running neurotrainings for organizations, to determine effective strategies in neuroscience.",
+      "ru": "Подготовка конкурентоспособных специалистов в области нейронауки, руководствующихся морально-этическими принципами в профессиональной деятельности и обладающих профессиональными компетенциями, соответствующими требованиям работодателей, осуществляющих профессиональную деятельность в научной, медицинской и социально-производственной сферах, государственных и бизнес-структурах на основе современных концепций и методов нейронауки с позиций междисциплинарных нейронаучных подходов при проведении научно-исследовательских и прикладных работ по развитию безопасных и эффективных технологий искусственного интеллекта, разработке диагностических алгоритмов в изучении функций мозга в норме и патологии, способных планировать и проводить нейротренинги для организаций, определять эффективные стратегии в нейронауке.",
+      "kk": "Нейроғылым саласындағы бәсекеге қабілетті, өздерінің кәсіби қызметінде моральдық-этикалық қағидаларды басшылыққа алатын және жұмыс берушілердің талаптарына сәйкес келетін кәсіби құзыреттіліктерге ие болатын; қауіпсіз және жасанды интеллекттің тиімді технологияларын дамыту барысында ғылыми-зерттеулер мен қолданбалы жұмыстарды жүргізуде пәнаралық нейроғылымдық тәсілдер тұрғысынан нейроғылымның заманауи тұжырымдамалары мен әдістерінің негізінде ғылыми, медициналық және әлеуметтік-өндірістік салалардағы, мемлекеттік және кәсіпкерлік құрылымдардағы кәсіби қызметті жүзеге асыратын; қалыпты және патология жағдайларында мидың қызметін зерттеу кезінде диагностикалық алгоритмдер жасайтын, ұйымдарға арналған нейро-тренингтерді жоспарлауға және өткізуге, нейроғылымдағы тиімді стратегияларды анықтауға қабілетті мамандарды даярлау."
+    },
+    "outcomes": {
+      "en": "1. Demonstrate an understanding of philosophical-methodological approaches to study brain and mind interaction based on data generalization obtained from molecular, cellular, tissue, organismal and behavioral levels in the context of the law of unity of structure and function to perform research effectively in the field of neuroscience;\n2. Implement analysis and reasonable interpretation of team research data in neuroscience using mathematical and information programs and technologies in compliance with scientific criteria;\n3. Develop the design of experimental studies aimed at solving problems in neuroscience based on the integration of psychological, neurophysiological and mathematical principles;\n4. Apply modern experimental techniques and methods of neuroimaging in the study of neurobiological processes based on the integration of interdisciplinary approaches to neuroscience;\n5. Apply developments in the field of neurocybernetics and human-computer interaction in accordance with the requirements of health care, state security, marketing and business;\n6. Possess positive communication skills based on the principles of patriotism, citizenship and tolerance for successful teamwork in the process of solving applied aspects of neuroscience;\n7.Master the principles of self-education using modern information and educational technologies in order to expand integrative knowledge and the diversity of their application;\n8. Apply modern neurotechnological developments aimed at optimizing the educational and labor process taking into account the age-related characteristics of the functional state of the brain;\n9. Implement a collection of primary data to conduct project scientific and applied research in neuroscience in accordance with ethical standards and principles of scientific character;\n10. Conduct neurotrainings by considering their risks and profitability in various organizations based on the definition and adaptation of modern achievements of neuroscience;\n11. Argue scientifically and defend own views, positions and opinions regarding problems in the field of theoretical and applied neuroscience at the system level;\n12. Master the basics of statistical analysis and programming, mathematical modeling using modern computer technologies for the implementation of research tasks in neuroscience.",
+      "ru": "1. Демонстрировать понимание философско-методологических подходов к изучению связи мозга и сознания на основе обобщения данных, получаемых на молекулярном, клеточном, тканевом, организменном и поведенческом уровнях в контексте закона единства структуры и функции для эффектного выполнения исследований в сфере нейронауки;\n2. Осуществлять анализ и аргументированную интерпретацию данных командных исследований в нейронауке с применением математических и информационных программ и технологий с соблюдением критериев научности;\n3.Разрабатывать дизайн экспериментальных исследований, направленных на решение задач в нейронауке, на основе интеграции психологических, нейрофизиологических и математических принципов;\n4. Применять современные экспериментальные методики и методы нейровизуализации в изучении нейробиологических процессов на основе интеграции междисциплинарных подходов нейронауки;\n5. Применять разработки в области нейрокибернетики и человеко-компьютерного взаимодействия в соответствии с запросами здравоохранения, государственной безопасности, маркетинга и бизнеса;\n6. Владеть позитивными коммуникативными навыками, основанными на принципах патриотизма, гражданственности и толерантности для успешной работы в команде в процессе решения прикладных аспектов нейронауки;\n7. Владеть принципами самообучения с использованием современных информационных и образовательных технологий в целях расширения интегративных знаний и многоплановости их применения;\n8. Применять современные нейротехнологические разработки, направленные на оптимизацию учебно-трудового процесса с учетом возрастных особенностей функционального состояния мозга;\n9. Осуществлять сбор первичных данных для проведения проектных научно-прикладных исследований в нейронауке в соответствии с этическими нормами и принципами научности;\n10.Проводить нейротренинги с учетом их рисков и доходности в различных организациях на основе определения современных достижений нейронауки;\n11.Научно аргументировать и защищать собственные взгляды, позиции и мнения в отношении проблем в сфере теоретической и прикладной нейронауки на системном уровне;\n12.Владеть основами статистического анализа и программирования, математического моделирования с использованием современных компьютерных технологий для реализации исследовательских задач в нейронауке.",
+      "kk": "1. Нейроғылым саласындағы зерттеулерді тиімді орындау үшін құрылым мен функцияның бірлігі заңы аясында молекулалық, жасушалық, ұлпалық, ағзалық және мінез-құлықтық деңгейде алынған жалпыланған деректер негізінде ми мен сананың байланысын зерттеуде философиялық-әдіснамалық бағыттың түсініктерін көрсету;\n2.Ғылыми сипат критерийлеріне сәйкес математикалық және ақпараттық бағдарламалар мен технологияларды қолдана отырып нейроғылымдағы командалық зерттеу деректерін талдау және негізделген түрде интерпретациялау;\n3. Психологиялық, нейрофизиологиялық және математикалық принциптерді интеграциялауға негізделген нейроғылымдағы мәселелерді шешуге бағытталған эксперименттік зерттеулердің дизайндарын дамыту;\n4.Нейроғылымның пәнаралық тәсілдерін интеграциялауға негізделген нейробиологиялық процестерді зерттеуде нейровизуализацияның заманауи тәжірибелік әдіснамалары мен әдістерін қолдану;\n5. Денсаулық сақтау, қоғамдық қауіпсіздік, маркетинг және бизнес сұраныстарына сәйкес нейрокибернетика және адам-компьютердің өзара әрекеттесуі саласындағы әзірлемелерді қолдану;\n6. Нейроғылымның қолданбалы аспектілерін шешу процесінде командалық жұмыстарды табысты жүргізу үшін патриотизм, азаматтық және толеранттылық қағидаттары негізінде позитивті коммуникативті дағдыларын иелену;\n7. Интегративті білім мен оларды қолданудың жан-жақтылығын кеңейту мақсатында заманауи ақпараттық және білім беру технологияларын қолдана отырып, өзіндік білім алу принциптеріне ие болу;\n8. Мидың функционалдық күйінің жас ерекшеліктерін ескере отырып оқу-еңбек процесін оңтайландыруға бағытталған заманауи нейротехнологиялық әзірлемелерді қолдану;\n9. Этикалық нормаларр мен ғылыми қағидаларға сәйкес нейроғылымдағы жобаланған ғылыми-қолданбалы зерттеулер жүргізуге арналған бастапқы деректерді жинау;\n10. Нейроғылымның заманауи жетістіктерін анықтау және бейімдеу негізінде әр түрлі ұйымдарда қауіптілігі мен табыстылығын ескере отырып нейротренинг өткізу;\n11. Жүйелік деңгейде теориялық және қолданбалы нейроғылым саласындағы мәселелерге қатысты өз көзқарастарын, ұстанымдары мен пікірлерін ғылыми тұрғыдан дәлелдеу және қорғау;\n12. Нейроғылымдағы зерттеу міндеттерін жүзеге асыруға арналған заманауи компьютерлік технологияларды қолдана отырып статистикалық талдау және бағдарламалау, математикалық модельдеу негіздерін игеру."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2119",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

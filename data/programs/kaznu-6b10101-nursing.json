@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b10101-nursing",
+  "university": "kaznu",
+  "code": "6B10101",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Nursing",
+    "ru": "Сестринское дело",
+    "kk": "Мейіргер ісі"
+  },
+  "faculty": {
+    "slug": "kaznu-faculty-of-medicine-and-health",
+    "name": {
+      "en": "Faculty of Medicine and Health",
+      "ru": "Медицины и здравоохранения",
+      "kk": "Медицина және денсаулық сақтау"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1854",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1854",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1854",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the educational program- Training of competitive specialists with broad knowledge and skills in the field of nursing practice, capable of providing patient-centered nursing care",
+      "ru": "Цель образовательной программы\nПодготовка конкуретноспособных специалистов с широкими знаниями и навыками в области сестринской практики, способных обеспечить сестринский пациент-центрированный уход.",
+      "kk": "ББ мақсаты- Мейіргерлік практика саласында кең білімі мен дағдылары бар, мейірбикелік пациент-орталықтандырылған күтімді қамтамасыз етуге қабілетті бәсекеге қабілетті мамандарды даярлау"
+    },
+    "outcomes": {
+      "en": "ON1 Apply knowledge of biomedical, clinical, social, behavioral and population sciences to solve problems affecting human health; interaction of the individual with society and the environment, identifying and critically evaluating new information on the prevention, diagnosis, treatment of diseases and health maintenance;\nON2 Apply detailed knowledge of the typical structure and functions of the human body and the pathophysiological basis of the development of diseases for effective nursing intervention and training of patients in self-care on an individual and (or)family and (or) population levels;\nON3 Independently, timely and correctly document the nursing process and accounting and reporting documentation, adhering to high standards of professional activity, honesty and responsibility;\nON4 Monitor compliance with the rules of drug provision, ways and methods of introducing drugs into the body, increasing compliance with treatment in patients;\nON5 Effectively use of information and communication technologies when performing professional tasks.\nON6 To provide patient-centered integrated nursing care of high quality, including in the provision of emergency pre-medical care, observing ethical and moral principles in relation to patients, colleagues and society;\nON7 Carries out all stages of the nursing process in providing care to patients of various population groups (from the initial assessment of the patient&#x27;s condition to the assessment of the achieved effect), contributing to its improvement, paying attention to quality, safety;\nON8 Organize a workplace in compliance with the requirements of occupational safety, industrial sanitation, infectious safety, knowledge of legal norms in the work of a nurse, methods and means of legal protection of employees of the health care system.\nON9 Identify problems affecting human health based on the application of knowledge about the main pathological processes and biological damage that they cause and decision-making within their professional competence,\nON10 Effectively use a wide range of technologies to interact with patients and their families to build trusting relationships, promote a healthy lifestyle and independent care on an individual and (or)at the family and/or population levels, as well as with colleagues as a member of an interdisciplinary medical team\nON11 Train in the field of healthcare, controlling the knowledge of nurses and auxiliary medical workers, contributing to the acquisition of practical experience in the development of general and professional competencies\nON12 Paticipate in scientific research in nursing aimed at promoting knowledge in the field of human health and improving the quality of life of individuals, families and society",
+      "ru": "ON1 Применять знания биомедицинских, клинических, социальных, поведенческих и популяционных наук для решения проблем, влияющих на здоровье человека, взаимодействие личности с обществом и окружающей средой\nON2 Применять детальные знания типичной структуры и функций организма человека и патофизиологические основы развития заболеваний для эффективного сестринского вмешателства и обучения пацентов самостоятельному уходу на индивидуальном и (или)семейном и (или)популяционном уровнях\nON3 Самостоятельно, своевременно и правильно документировать сестринский процесс и учетно-отчетную документацию, придерживаясь высоких стандартов профессиональной деятельности, честности и ответственности;\nON4 Контролировать соблюдение правил лекарственного обеспечения, путей и способов введения лекарственных веществ в организм, повышения комплаенса к лечению у пациентов;\nON5 Эффективно использовать информационные и коммуникационные технологии при выполнении профессиональных задач.\nON6 Оказывать пациент-центрированный интегрированный сестринский уход высокого качества, в том числе при оказании неотложной добврачебной помощи, соблюдая этические и моральные принципы в отношении к пациентам, коллегам и обществу;\nON7 Осуществлять все этапы сестринского процесса при оказании помощи пациентам различных групп населения (от первичной оценки состояния пациента до оценки достигнутого эффекта), способствуя ее совершенствованию, уделяя внимание качеству, безопасности\nON8. Организовывать рабочее место с соблюдением требований охраны труда, производственной санитарии, инфекционной безопасности, знаний о правовых нормах в работе медсестры, способах и средствах правовой защиты сотрудников системы здравоохранения.\nON9 Выявлять проблемы, влияющие на здоровье человека на основе применения знания об основных патологических процессах и биологических повреждениях, которые они вызывают и принятие решений в рамках своей профессиональной компетенции,\nON10 Эффективно использовать широкий спектр технологий для взаимодействия с пациентами, их семьями для построения доверительных отношений, содействия здоровому образу жизни и самостоятельному уходу на индивидуальном и (или)семейном и (или)популяционном уровнях, а также с коллегами в качестве члена междисциплинарной медицинской команды\nON11 Обучать и оценивать, выявлять пробелы в знаниях и навыках среднего и младшего медицинского персонала, способствовать приобретению практического опыта и развитию общих и профессиональных компетенций\nON12 Участвовать в научных исследованиях в сестринском деле, направленных на продвижение знаний в области человеческого здоровья и улучшения качества жизни отдельных лиц, семей и общества;",
+      "kk": "ON1 Адам денсаулығына әсер ететін мәселелерді шешу үшін биомедициналық, клиникалық, әлеуметтік, мінез-құлық және популяция ғылымдары туралы білімді қолдану; аурудың алдын алу, диагностикалау, емдеу және денсаулықты сақтау бойынша жаңа ақпаратты анықтау және сыни бағалау арқылы тұлғаның қоғаммен және қоршаған ортамен өзара әрекеттесуі;\nON2 Тиімді мейіргерлік араласу және пациенттерді жеке және (немесе)отбасылық және (немесе)популяциялық деңгейлерде дербес күтімге үйрету үшін адам ағзасының типтік құрылымы мен функциялары туралы егжей-тегжейлі білімді және аурулардың дамуының патофизиологиялық негіздерін қолдану;\nON3 Кәсіби қызметтің, адалдық пен жауапкершіліктің жоғары стандарттарын сақтай отырып, мейірбикелік процесті және есеп беру құжаттамасын өз бетінше, уақтылы және дұрыс құжаттау;\nON4 Дәрілік қамтамасыз ету ережелерінің, ағзаға дәрілік заттарды енгізу жолдары мен тәсілдерінің сақталуын, пациенттерде емдеуге сәйкестікті арттыруды бақылау;\nON5 Кәсіби тапсырмаларды орындау кезінде ақпараттық және коммуникациялық технологиялардың тиімді пайдалану.\nON6 Науқас-орталықтандырылған, әріптестерге және қоғамға қатысты этикалық және моральдық қағидаларды сақтай отырып, жоғары сапалы, оның ішінде дәрігерге дейінгі шұғыл көмек көрсету кезінде орталықтандырылған интеграцияланған мейірбгерлік күтімді көрсету;\nON7 Халықтың әртүрлі топтарындағы пациенттерге көмек көрсету кезінде (пациенттің жай-күйін бастапқы бағалаудан қол жеткізілген әсерді бағалауға дейін) мейірбике процесінің барлық кезеңдерін жүзеге асырады, сапасына, қауіпсіздігіне назар аудара отырып, оны жетілдіруге ықпал етеді;\nON8 Еңбекті қорғау, өндірістік санитария, инфекциялық қауіпсіздік талаптарын, мейіргер жұмысындағы құқықтық нормалар, Денсаулық сақтау жүйесі қызметкерлерінің құқықтық қорғау әдістері мен құралдары туралы білімдерін сақтай отырып, жұмыс орнын ұйымдастыру.\nON9 Адамның денсаулығына әсер ететін проблемаларды анықтау, олар тудыратын негізгі патологиялық процестер мен биологиялық зақымданулар туралы білімді қолдану және олардың кәсіби құзыреттілігі шеңберінде шешім қабылдау\nON10 Пациенттермен, олардың отбасыларымен сенімді қарым-қатынас орнату, салауатты өмір салтын насихаттау және жеке және (немесе)отбасылық және (немесе)популяциялық деңгейде өз бетінше күтім жасау үшін, сондай-ақ әріптестерімен пәнаралық медициналық топтың мүшесі ретінде өзара әрекеттесу үшін технологиялардың кең ауқымын тиімді пайдалану\nON11 Оқыту және бағалау, орта және кіші медициналық персоналдың білімі мен дағдыларындағы олқылықтарды анықтау, практикалық тәжірибе жинақтауға және жалпы және кәсіби құзыреттіліктерді дамытуға ықпал ету;\nON12 Адам денсаулығы саласындағы білімді ілгерілетуге және жеке адамдардың, отбасылардың және қоғамның өмір сүру сапасын жақсартуға бағытталған мейірбике ісіндегі ғылыми зерттеулерге қатысу;"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 75,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 75\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1854",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

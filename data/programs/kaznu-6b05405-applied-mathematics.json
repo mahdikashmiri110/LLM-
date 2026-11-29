@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05405-applied-mathematics",
+  "university": "kaznu",
+  "code": "6B05405",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Applied Mathematics",
+    "ru": "Прикладная математика",
+    "kk": "Қолданбалы математика"
+  },
+  "faculty": {
+    "slug": "kaznu-mechanics-and-mathematics",
+    "name": {
+      "en": "Mechanics and Mathematics",
+      "ru": "Механико-математический",
+      "kk": "Механика-математика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2441",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2441",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2441",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The program is aimed at training competitive highly qualified specialists in the field of applied mathematics, capable of solving scientific and practical problems of modern science and technology, based on the latest achievements in mathematics, physics, information technology using computer technology. Students receive in-depth mathematical knowledge, as well as training in modern information technology. Students learn to design, explore, interpret and optimize mathematical models for solving scientific and engineering problems using modern programming languages and technologies. The following areas of training are provided:\n– Mathematical and computer methods for modeling problems of natural sciences\n– Mathematical modeling, control and information processing.",
+      "ru": "Программа направлена на подготовку конкурентоспособных высококвалифицированных специалистов в области прикладной математики, способных решать научные и практические задачи современной науки и техники, опираясь на самые современные достижения в области математики, физики, информационных технологий с использованием средств вычислительной техники. Студенты получают углубленные математические знания, а также подготовку в области современных информационных технологий. Студенты научаться конструировать, исследовать, интерпретировать и оптимизировать математические модели для решения научных и инженерных задач с использованием современных языков и технологий программирования. Предусмотрены следующие направления подготовки:\n– Математическое и компьютерные методы моделирования задач естествознания\n– Математическое моделирование, управление и обработка информации.",
+      "kk": "Бағдарлама компьютерлік технологияларды пайдалана отырып, математика, физика, ақпараттық технологиялардың соңғы жетістіктеріне негізделген заманауи ғылым мен техниканың ғылыми және практикалық мәселелерін шешуге қабілетті, қолданбалы математика саласында бәсекеге қабілетті жоғары білікті мамандарды даярлауға бағытталған. Студенттер терең математикалық білім алады, сонымен қатар заманауи ақпараттық технологияларды меңгереді. Студенттер заманауи бағдарламалау тілдері мен технологияларын қолдана отырып, ғылыми және инженерлік есептерді шешу үшін математикалық модельдерді жобалауды, зерттеуді, түсіндіруді және оңтайландыруды үйренеді. Оқытудың келесі бағыттары қарастырылған:\n– Жаратылыстану ғылымдарының есептерін модельдеудің математикалық және компьютерлік әдістері;\n– Математикалық модельдеу, басқару және ақпаратты өңдеу."
+    },
+    "outcomes": {
+      "en": "1.Demonstrate mathematical literacy, logical thinking and knowledge of the basic concepts and ideas of mathematics methods;\n2.Apply knowledge of fundamental mathematics and natural sciences in the development of mathematical models of the studied processes and methods for their solution;\n3.Investigating mathematical models for solving scientific and engineering problems using modern programming languages and technologies, including methods and tools of artificial intelligence;\n4.Reasonably select mathematical methods and models, refining and using them to solve the problem;\n5.Apply effective numerical methods and algorithms in the form of software packages to conduct computational experiments to solve applied problems based on constructed mathematical models;\n6.Interprets the results of physical, mathematical and applied research, including analysis and visualization of data from computational experiments, formulating specific recommendations in terms of the subject area of the phenomenon being studied;\n7.Apply fundamental principles of software development, including knowledge of programming languages, algorithms, data structures, and evaluation of their complexity, workload, and quality, as well as methods of artificial intelligence;\n8.Apply theoretical management concepts to solve practical problems;\n9.Use modern methods of intellectual analysis, parallel and distributed computing technologies for solving resource-intensive problems and for processing big data;\n10.Work in a team, tolerantly perceiving social, ethnic, religious and cultural differences, critically evaluating their activities, the activities of the team;",
+      "ru": "1.Демонстрировать математическую грамотность, логическое мышление и знания основных понятий и идей методов математики;\n2.Применять знания фундаментальной математики и естественно-научных дисциплин при разработке математических моделей исследуемых процессов и методов их решения;\n3.Исследовать математические модели для решения научных и инженерных задач с использованием современных языков и технологий программирования, включая методы и инструменты искусственного интеллекта;\n4.Выбирать обоснованно математические методы и модели, дорабатывая и используя их для решения поставленной задачи;\n5.Применять эффективные численные методы и алгоритмы в виде комплексов программ для проведения вычислительных экспериментов для решения прикладных задач на основе построенных математических моделей;\n6.Интерпретировать результаты физико-математических и прикладных исследований, включая анализ и визуализацию данных вычислительных экспериментов, формулируя конкретные рекомендации в терминах предметной области изучаемого явления;\n7.Применять фундаментальные принципы разработки программного обеспечения, включая знание языков программирования, алгоритмов, структур данных и оценку их сложности, трудоёмкости и качества, а также инструменты искусственного интеллекта;\n8.Применять теоретические концепции управления для решения практических задач;\n9.Применять современные методы интеллектуального анализа, технологии параллельных и распределенных вычислений для решения ресурсоемких задач и для обработки больших данных;\n10.Работать в команде, толерантно воспринимая социальные, этнические, конфессиональные и культурные различия, критически оценивая свою деятельность, деятельность команды;",
+      "kk": "1.Математикалық сауаттылықты, логикалық ойлауды және математика әдістерінің негізгі ұғымдары мен идеяларын білуді көрсету;\n2.Зерттелетін процестердің математикалық үлгілерін және оларды шешу әдістерін жасауда іргелі математика және жаратылыстану ғылымдарының білімін қолдану;\n3.Заманауи бағдарламалау тілдері мен технологияларын, жасанды интеллект әдістері мен құралдарын пайдалана отырып, ғылыми және инженерлік есептерді шешудің математикалық модельдерін зерттеу;\n4.Зерттеу есебін шешу үшін математикалық әдістер мен модельдерді орынды таңдап, нақтылай және қолдана білу;\n5.Математикалық модельдер негізінде құрылған қолданбалы есептерді шешу үшін есептеу эксперименттерін жүргізуде тиімді сандық әдістер мен алгоритмдерді бағдарламалық пакеттер түрінде қолдану;\n6.Есептеу эксперименттерінің деректерін талдау және визуализациялау арқылы зерттелетін құбылыстың пәндік саласы бойынша нақты ұсыныстарды тұжырымдау арқылы физикалық, математикалық және қолданбалы зерттеулердің нәтижелерін зерделеу;\n7.Бағдарламалау тілдерін, алгоритмдерді, деректер құрылымын және олардың күрделілігін, еңбек сыйымдылығын және сапасын бағалауды, сондай-ақ жасанды интеллект әдістерін білуді қоса алғанда, бағдарламалық қамтамасыз етуді әзірлеудің іргелі принциптерін қолдану;\n8.Басқарудың теориялық тұжырымдамаларын практикалық есептерді шешу үшін қолдану;\n9.Ресурсты көп қажет ететін есептерді шешу және үлкен деректерді өңдеу үшін интеллектуалды талдаудың заманауи әдістерін, параллельді және бөшектеп есептеу технологияларын қолдану;\n10.Әлеуметтік, этникалық, діни және мәдени ерекшеліктерді шыдамдылықпен қабылдай отырып, өзінің қызметін, ұжым қызметін сыни тұрғыдан бағалай отырып, топта жұмыс жасау;"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 95,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 95\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2441",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

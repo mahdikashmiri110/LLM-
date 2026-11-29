@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b04104-world-economy",
+  "university": "kaznu",
+  "code": "6B04104",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "World Economy",
+    "ru": "Мировая экономика",
+    "kk": "Әлемдік экономика"
+  },
+  "faculty": {
+    "slug": "kaznu-international-relations",
+    "name": {
+      "en": "International Relations",
+      "ru": "Международных отношений",
+      "kk": "Халықаралық қатынастар"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1692",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1692",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1692",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Forming in students the ability to solve organizational, managerial, and scientific research problems in the field of foreign economic activity of business companies in the real and financial sectors, state regulation of international economic relations in Kazakhstan. The program is aimed at training international economists who speak foreign languages and can meet the needs of the Kazakh and international labor market.",
+      "ru": "Формирование у студентов способностей решать организационно-управленческие и научно-исследовательские задачи в области внешнеэкономической деятельности бизнес-компаний реального и финансового сектора, государственного регулирования международных экономических отношений Казахстана. Подготовка экономистов-международников, владеющих иностранными языками и способных удовлетворить потребности казахстанского и международного рынка труда.",
+      "kk": "Студенттерде нақты және қаржы секторындағы бизнес-компаниялардың сыртқы экономикалық қызметі, Қазақстанның халықаралық экономикалық қатынастарын мемлекеттік реттеу саласындағы ұйымдастыру-басқару және ғылыми-зерттеу міндеттерін шешу қабілетін қалыптастыру. Бағдарлама шет тілдерін меңгерген және қазақстандық және халықаралық еңбек нарығының қажеттіліктерін қанағаттандыруға қабілетті халықаралық экономистерді даярлау."
+    },
+    "outcomes": {
+      "en": "1. Study, analyze, and summarize economic and statistical information from domestic sources and databases of international economic organizations and apply it to solve practical problems in the organization and management of foreign economic activity of enterprises (organizations) and international economic relations of Kazakhstan.\n2 Assess and compare the level of socio-economic development of countries around the world, develop proposals on ways for business companies to enter world markets, and directions for the development of international economic cooperation in Kazakhstan.\n3. Apply the norms of international legislation and the rules of participation in international economic and trade organizations and integration unions to implement effective international economic cooperation.\n4. Analyze the current state and prospects for the development of the world economy and assess its impact on the development of Kazakhstan&#x27;s economy and the activities of business companies focused on world markets.\n5. Analyze, calculate, and plan economic and financial indicators of enterprises&#x27; (organizations&#x27;) activities; master the methods of accounting and financial analysis.\n6. Compare and propose methods of conducting international economic transactions and settlements and assess the advantages and risks of business transactions in foreign markets.\n7. Compile analytical reviews, certificates, and presentations on issues and problems of Kazakh companies entering foreign markets and develop proposals for solving problems in Kazakhstan&#x27;s foreign economic relations.\n8. Analyze the factors of the external and internal environment that influence the effectiveness of a business company&#x27;s foreign activities, collect marketing information, and, taking into account the conditions of world commodity markets, offer effective solutions in the preparation and implementation of foreign trade transactions and negotiations with foreign partners.\n9. Participate in the organization and conduct of export-import operations, considering international conventions and norms; apply knowledge about the content of international logistics companies&#x27; activities, the structure of international transport and logistics systems, and the rules of customs tariff regulation.\n10. Proficient in English at a professional level and a second foreign language at a level sufficient for oral and written communication, using foreign languages to communicate with business partners and other representatives of different cultures and countries.\n11. Expand business and international economic cooperation opportunities based on modern information, communication, and digital technologies.\n12. Comply with ethical standards of communication, know and consider intercultural differences between representatives of different cultures and countries, follow the social and environmental responsibility principles of business, and participate in implementing sustainable development goals (SDGs). Be able to expand and deepen professional knowledge and develop leadership qualities independently.",
+      "ru": "1. Изучать, анализировать, обобщать экономическую и статистическую информацию из отечественных источников и базы данных международных экономических организаций, применять ее для решения практических задач в области организации и управления внешнеэкономической деятельности предприятий (организаций) и международных экономических отношений Казахстана.\n2 Оценивать и сравнивать уровень социально-экономического развития стран мира, вырабатывать предложения по способам выхода бизнес-компаний на мировые рынки и направлениям развития международного экономического сотрудничества Казахстана.\n3. Применять нормы международного законодательства и правила участия в международных экономических и торговых организациях и интеграционных союзах для осуществления эффективного международного экономического сотрудничества.\n4. Анализировать текущее состояние и перспективы развития мировой экономики, оценивать ее влияние на развитие экономики Казахстана и деятельность бизнес-компаний, ориентированных на мировые рынки.\n5. Анализировать, рассчитывать и планировать экономические и финансовые показатели деятельности предприятий (организаций), владеть методами ведения бухгалтерского учета и финансового анализа.\n6. Сравнивать и предлагать способы ведения международных экономических операций и расчетов, оценивать преимущества и риски деловых операций на зарубежных рынках.\n7. Составлять аналитические обзоры, справки, презентации по вопросам и проблемам выхода казахстанских компаний на зарубежные рынки, разрабатывать предложения по решению проблем в области внешнеэкономических отношений Казахстана.\n8. Анализировать факторы внешней и внутренней среды, влияющих на эффективность зарубежной деятельности бизнес-компании, осуществлять сбор маркетинговой информации и с учетом конъюнктуры мировых товарных рынков предлагать эффективные решения при подготовке и реализации внешнеторговых сделок, проведении переговоров с иностранными партнерами.\n9. Участвовать в организации и проведении экспортно-импортных операций с учетом международных конвенций и норм, применять знания о содержании деятельности международных логистических компаний, структуре международных транспортно-логистических систем и правилах таможенно-тарифного регулирования.\n10. Владеть английским языком на профессиональном уровне, а также вторым иностранным языком на уровне, достаточном для реализации устной и письменной речи, пользоваться иностранными языками как средством общения с деловыми партнерами и другими представителями разных культур и стран мира.\n11. На основе современных информационно-коммуникационных и цифровых технологий расширять возможности эффективного ведения бизнеса и международного экономического сотрудничества.\n12. Соблюдать этические нормы коммуникаций, знать и учитывать межкультурные различия между представителями разных культур и стран мира, следовать принципам социальной и экологической ответственности бизнеса, участвовать в реализации целей устойчивого развития (ЦУР). Уметь самостоятельно расширять и углублять профессиональные знания и формировать лидерские качества.",
+      "kk": "1. Отандық дереккөздерден және халықаралық экономикалық ұйымдардың деректер қорынан экономикалық және статистикалық ақпаратты зерделеу, талдау, жинақтау, оны кәсіпорындардың (ұйымдардың) сыртқы экономикалық қызметін және Қазақстанның халықаралық экономикалық қатынастарын ұйымдастыру мен басқару саласындағы практикалық міндеттерді шешу үшін қолдану.\n2 Әлем елдерінің әлеуметтік-экономикалық даму деңгейін бағалау және салыстыру, бизнес-компаниялардың әлемдік нарықтарға шығу тәсілдері және Қазақстанның халықаралық экономикалық ынтымақтастығын дамыту бағыттары бойынша ұсыныстар әзірлеу.\n3.Тиімді халықаралық экономикалық ынтымақтастықты жүзеге асыру үшін халықаралық заңнаманың нормаларын және халықаралық экономикалық және сауда ұйымдары мен интеграциялық одақтарға қатысу қағидаларын қолдану.\n4. Әлемдік экономиканың ағымдағы жай-күйі мен даму перспективаларын талдау, оның Қазақстан экономикасының дамуына және әлемдік нарықтарға бағдарланған бизнес-компаниялардың қызметіне әсерін бағалау.\n5. Кәсіпорындар (ұйымдар) қызметінің экономикалық және қаржылық көрсеткіштерін талдау, есептеу және жоспарлау, бухгалтерлік есеп және қаржылық талдау әдістерін меңгеру.\n6. Халықаралық экономикалық операциялар мен есеп айырысуды жүргізу тәсілдерін салыстыру және ұсыну, сыртқы нарықтардағы іскерлік операциялардың артықшылықтары мен тәуекелдерін бағалау.\n7. Қазақстандық компаниялардың шетелдік нарықтарға шығу мәселелері мен проблемалары бойынша талдамалық шолулар, анықтамалар, презентациялар жасау, Қазақстанның сыртқы экономикалық қатынастары саласындағы проблемаларды шешу жөнінде ұсыныстар әзірлеу.\n8. Бизнес-компанияның шетелдік қызметінің тиімділігіне әсер ететін сыртқы және ішкі орта факторларын талдау, маркетингтік ақпаратты жинауды жүзеге асыру және әлемдік тауар нарықтардың конъюнктурасын ескере отырып, сыртқы сауда мәмілелерін дайындау және жүзеге асыру, шетелдік әріптестермен келіссөздер жүргізу кезінде тиімді шешімдер ұсыну.\n9. Халықаралық конвенциялар мен нормаларды ескере отырып, экспорттық-импорттық операцияларды ұйымдастыруға және жүргізуге қатысу, халықаралық логистикалық компаниялар қызметінің мазмұны, халықаралық көліктік-логистикалық жүйелердің құрылымы және кедендік-тарифтік реттеу ережелері туралы білімді қолдану\n10. Ағылшын тілін кәсіби деңгейде, сондай-ақ екінші шет тілін ауызша және жазбаша тілді жүзеге асыруға жеткілікті деңгейде меңгеру, шет тілдерін іскер серіктестермен және әлемнің әртүрлі мәдениеттері мен елдерінің басқа да өкілдерімен қарым-қатынас құралы ретінде пайдалану.\n11. Заманауи ақпараттық-коммуникациялық және цифрлық технологиялар негізінде бизнесті тиімді жүргізу және халықаралық экономикалық ынтымақтастық мүмкіндіктерін кеңейту.\n12. Коммуникациялардың этикалық нормаларын сақтау, әлемнің түрлі мәдениеттері мен елдерінің өкілдері арасындағы мәдениетаралық айырмашылықтарды білу мен ескеру, бизнестің әлеуметтік және экологиялық жауапкершілігі қағидаттарын ұстану, тұрақты даму мақсаттарын (ТДМ) іске асыруға қатысу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1692",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

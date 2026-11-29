@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b10113-dentistry",
+  "university": "kaznu",
+  "code": "6B10113",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Dentistry",
+    "ru": "Стоматология",
+    "kk": "Стоматология"
+  },
+  "faculty": {
+    "slug": "kaznu-faculty-of-medicine-and-health",
+    "name": {
+      "en": "Faculty of Medicine and Health",
+      "ru": "Медицины и здравоохранения",
+      "kk": "Медицина және денсаулық сақтау"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2446",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2446",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2446",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training of highly qualified and competitive dentists with broad knowledge and skills, able to assimilate new objects of knowledge as well as generate new knowledge in the field of health care, able to provide individual primary and continuing medical care to children, individuals, families and the general population.",
+      "ru": "Подготовка высококвалифицированных и конкурентоспособных врачей – стоматологов, обладающих широкими знаниями и навыками, способных усваивать новые объекты знания, а также генерировать новые знания в области здравоохранения, способных обеспечить индивидуальную первичную и непрерывную медицинскую помощь детям, отдельным лицам, семьям и населению в целом.",
+      "kk": "Жеткілікті білімі мен дағдылары бар, білімнің жаңа объектілерін игеруге қабілетті, сондай-ақ денсаулық сақтау саласында балаларға, жеке тұлғаларға, отбасыларға және жалпы халыққа біріншлік жеке және үздіксіз медициналық көмек көрсетуге қабілетті жоғары білікті және бәсекеге қабілетті стоматолог-дәрігерлерді даярлау."
+    },
+    "outcomes": {
+      "en": "1. Apply detailed knowledge of the typical structure and functions of the human body at the level - from molecules, to cells, to organs and systems, to the body as a whole.\n2. Identify and solve problems affecting human health by applying knowledge of basic pathological processes and biological injuries in dental practice.\n3. Identify and interpret clinical symptoms and syndromes, collect information from patients and other sources of clinical relevance, laboratory and instrumental examination data from age-matched patients for the management of dental disease, including the initiation of appropriate interventions.\n4. Integrate clinical knowledge and skills to ensure a personalised approach in treating the dental patient and promoting their health according to their needs; make professional decisions based on analysis of the rationality of diagnosis and applying the principles of evidence-based and personalised medicine.\n5. Effectively build dynamic relationships between the dentist and the patient that take place before, during and after medical treatment, respecting the principles of ethics and deontology, based on knowledge of human behaviour, patient psychology in a culturally sensitive and racially sensitive manner.\n6. Work effectively in an interprofessional/multidisciplinary team with other healthcare professionals in organising and managing the treatment and diagnostic process; collect and communicate medical information verbally and in writing to provide safe and effective patient care.\n7. To provide effective and timely dental care, based on the principles of evidence-based medicine and humanity, applying legal regulations, for diseases in patients of all age groups, paying attention to its quality, safety.\n8. Provide timely and effective medical care for emergencies and life-threatening conditions, including emergencies, natural and man-made disasters and pandemics, in a humane, safe and effective manner.\n9. Apply knowledge of the rights, obligations and ways of protecting the rights of patients, including children as patients, in professional practice; apply knowledge of legal norms in the work of the dentist, ways and means of legal protection of health care professionals.\n10. Analyse and maintain necessary documentation in dental organisations, using modern information and digital technology and health information systems to solve professional problems and conduct research.\n11. Apply knowledge of the principles and methods of forming a healthy lifestyle of the individual and family, population health; apply knowledge of the complex of determinants of health and disease in order to prevent diseases of the maxillofacial region.\n12. To be committed to the highest standards of professional responsibility and integrity; to observe ethical principles in all professional interactions with patients, families, colleagues and the wider community, regardless of ethnicity, culture, gender, economic status or sexual orientation;\n13. To contribute to the improvement of the health care system, especially the dental system, to formulate and solve professional problems by applying modern management techniques based on advances in science and practice, to focus on professional development and lifelong learning\n14. Participate in scientific research aimed at advancing knowledge in the field of dental health and quality of life; strive for new knowledge, generate new knowledge; be capable of effective learning and transferring knowledge to others throughout professional life.",
+      "ru": "1. Применять детальные знания типичной структуры и функций организма человека на уровне - от молекул, клеток, до органов и систем, организма в целом.\n2. Выявлять и решать проблемы, влияющие на здоровье человека на основе применения знания об основных патологических процессах и биологических повреждениях в стоматологической практике.\n3. Выявлять и интерпретировать клинические симптомы и синдромы, собирать информацию от пациентов и других источников, имеющую клиническое значение, данные лабораторно-инструментальных методов исследования больных с заболеваниями в возрастном аспекте для управления стоматологическими заболеваниями, включая инициирование соответствующих вмешательств.\n4. Интегрировать клинические знания и навыки для обеспечения индивидуального подхода при лечении стоматологического пациента и укреплении его здоровья в соответствие с его потребностями; принимать профессиональные решения на основе анализа рациональности диагностики и применяя принципы доказательной и персонализированной медицины.\n5. Эффективно выстраивать динамические отношений между врачом-стоматологом и пациентом, которые происходят до, во время и после медицинского обращения с соблюдением принципов этики и деонтологии на основе знаний о человеческом поведении, психологии пациента с учетом культурных особенностей и расовой принадлежности.\n6. Эффективно работать в межпрофессиональной /мультидисциплинарной команде с другими специалистами здравоохранения при организации и управлении лечебно-диагностическим процессом; собирать и передавать медицинскую информацию в устной и письменной форме для оказания безопасной и эффективной помощи пациентам.\n7. Оказывать эффективную и своевременную стоматологическую помощь, опираясь на принципы доказательной медицины и гуманности, применяя правовые нормы, при заболеваниях у пациентов всех возрастных групп, уделяя внимание ее качеству, безопасности.\n8. Своевременно и эффективно оказывать медицинскую помощь при неотложных и угрожаемых жизни состояниях, в том числе при чрезвычайных ситуациях, катастрофах природного и техногенного характера, пандемии на приницпах гуманности, безопасности и эффективности.\n9. Применять знания о правах, обязанностях и способах защиты прав пациента, в том числе ребёнка как пациента, в профессиональной деятельности; применять знания о правовых нормах в работе врача-стоматолога, способах и средствах правовой защиты сотрудников системы здравоохранения.\n10. Анализировать и вести необходимую документацию в организациях стоматологического профиля, используя современные информационно-цифровые технологии и информационные системы здравоохранения для решения профессиональных задач и проведения научных исследований.\n11. Применять знания принципов и методов формирования здорового образа жизни человека и семьи, популяционного здоровья; применять знания комплекса факторов, определяющих здоровье и болезни с целью профилактики заболеваний челюстно-лицевой области.\n12. Быть приверженным самым высоким стандартам профессиональной ответственности и честности; соблюдать этические принципы во всех профессиональных взаимодействиях с пациентами, семьями, коллегами и обществом в целом, независимо от этнических признаков, культуры, пола, экономического статуса или сексуальной ориентации;\n13. Способствовать совершенствованию системы здравоохранения,особенно стоматологической, формулировать и решать профессиональные задачи, применяя современные управленческие технологии, основанные на достижениях науки и практики, фокусироваться на профессиональном совершенствовании и обучении на протяжении всей жизни\n14. Участвовать в научных исследованиях, направленных на продвижение знаний в области стоматологического здоровья и улучшения качества жизни; стремиться к новым знаниям, генерировать новые знания; быть способным к эффективному обучению и передачи знаний другим на протяжении всей профессиональной деятельности.",
+      "kk": "1. Адам ағзасының типтік құрылымы мен функциялары туралы егжей - тегжейлі білімді молекулалардан, жасушалардан, органдар мен жүйелерге, тұтастай алғанда дене деңгейінде қолдану;\n2. Стоматологиялық практикада негізгі патологиялық процестер мен биологиялық зақымданулар туралы білімді қолдану негізінде адам денсаулығына әсер ететін мәселелерді анықтау және шешу;\n3. Клиникалық симптомдар мен синдромдарды анықтау және түсіндіру, пациенттерден және клиникалық маңызы бар басқа көздерден ақпарат жинау, стоматологиялық ауруларды басқару үшін жас аспектісі бар науқастарды зерттеудің зертханалық-аспаптық әдістерінің деректері, соның ішінде тиісті араласуды бастау;\n4. Стоматологиялық науқасты емдеу және оның денсаулығын оның қажеттіліктеріне сәйкес нығайту кезінде жеке көзқарасты қамтамасыз ету үшін клиникалық білім мен дағдыларды біріктіру; диагностиканың ұтымдылығын талдау негізінде және дәлелді және жекелендірілген медицина принциптерін қолдану арқылы кәсіби шешімдер қабылдау;\n5. Адам мінез-құлқы, мәдени ерекшеліктері мен нәсілдік ерекшеліктерін ескере отырып, науқастың психологиясы туралы білімге негізделген этика мен деонтология принциптерін сақтай отырып, медициналық емдеуге дейін, оның барысында және одан кейін болатын стоматолог-дәрігер мен пациент арасындағы динамикалық қарым-қатынасты тиімді құру;\n6. Емдеу-диагностикалық процесті ұйымдастыру және басқару кезінде басқа денсаулық сақтау мамандарымен кәсіби /көпсалалы топта тиімді жұмыс істеу; пациенттерге қауіпсіз және тиімді көмек көрсету үшін медициналық ақпаратты ауызша және жазбаша түрде жинау және беру;\n7. Дәлелді медицина мен адамгершілік қағидаттарына сүйене отырып, барлық жастағы топтардағы науқастардағы аурулар кезінде құқықтық нормаларды қолдана отырып, оның сапасына, қауіпсіздігіне назар аудара отырып, тиімді және уақтылы стоматологиялық көмек көрсету;\n8. Шұғыл және өмірге қауіп төндіретін жағдайларда, оның ішінде төтенше жағдайлар, табиғи және техногендік сипаттағы апаттар, адамгершілік, қауіпсіздік және тиімділік қағидаттарындағы пандемия кезінде медициналық көмекті уақтылы және тиімді көрсету;\n9. Кәсіби қызметте пациенттің, оның ішінде баланың пациент ретіндегі құқықтары, міндеттері мен құқықтарын қорғау тәсілдері туралы білімді қолдану; стоматолог-дәрігердің жұмысында құқықтық нормалар, Денсаулық сақтау жүйесі қызметкерлерінің құқықтық қорғау тәсілдері мен құралдары туралы білімді қолдану;\n10. Кәсіби міндеттерді шешу және ғылыми зерттеулер жүргізу үшін заманауи ақпараттық-цифрлық технологиялар мен денсаулық сақтаудың ақпараттық жүйелерін пайдалана отырып, стоматологиялық бейіндегі ұйымдарда қажетті құжаттаманы талдау және жүргізу;\n11. Адам мен отбасының салауатты өмір салтын, халықтың денсаулығын қалыптастырудың принциптері мен әдістері туралы білімді қолдану; жақ-бет аймағының ауруларының алдын алу мақсатында денсаулық пен ауруды анықтайтын факторлар кешені туралы білімді қолдану;\n12. Кәсіби жауапкершілік пен адалдықтың ең жоғары стандарттарын ұстану; этникалық белгілеріне, мәдениетіне, жынысына, экономикалық мәртебесіне немесе жыныстық бағдарына қарамастан пациенттермен, отбасылармен, әріптестермен және жалпы қоғаммен барлық кәсіби қарым-қатынастарда этикалық принциптерді сақтау;\n13. Денсаулық сақтау жүйесін,әсіресе стоматологиялық жүйені жетілдіруге ықпал ету, ғылым мен практиканың жетістіктеріне негізделген заманауи басқару технологияларын қолдана отырып, кәсіби міндеттерді тұжырымдау және шешу, өмір бойы кәсіби жетілдіру мен оқытуға назар аудару;\n14. Стоматологиялық денсаулық саласындағы білімді ілгерілетуге және өмір сапасын жақсартуға бағытталған ғылыми зерттеулерге қатысу; жаңа білімге ұмтылу, жаңа білім қалыптастыру; кәсіби қызмет барысында білімді тиімді оқытуға және басқаларға беруге қабілетті болу;"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2446",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

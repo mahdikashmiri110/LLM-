@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b03203-public-relations",
+  "university": "kaznu",
+  "code": "6B03203",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Public Relations",
+    "ru": "Связи с общественностью",
+    "kk": "Қоғаммен байланыс"
+  },
+  "faculty": {
+    "slug": "kaznu-journalism",
+    "name": {
+      "en": "Journalism",
+      "ru": "Журналистики",
+      "kk": "Журналистика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/6987",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/6987",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/6987",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The formation of students&#x27; competencies for working as a public relations specialist after completing the educational program; getting the ability of performing professional functions on the basis of understanding the advanced achievements of public relations (PR) and communications; the formation of the ability to use classical and digital PR tools, and the skills to implement PR projects in Kazakhstan and abroad.",
+      "ru": "Формирование у студентов компетенций для работы специалистом по связям с общественностью после завершения образовательной программы, выполняющим профессиональные функции на основе понимания передовых достижений связи с общественностью (PR) и коммуникаций, умений пользоваться классическими и цифровыми PR-инструментами, навыков реализации PR-проектов в Казахстане и за рубежом.",
+      "kk": "Білім алушыларды білім беру бағдарламасын аяқтағаннан кейін қоғаммен байланыс маманы ретінде жұмыс істеу, қоғаммен байланыс (PR) және коммуникацияның озық жетістіктерін, классикалық және цифрлық PR құралдарын қолдана білу, Қазақстан мен шетелдерде PR жобаларын жүзеге асыру дағдыларын түсіну негізінде кәсіби функцияларды орындайтын құзіреттілікті қалыптастыру."
+    },
+    "outcomes": {
+      "en": "1. Able to provide communication with government agencies, professional communities, the media, bloggers, own the principles of business communication.\n2. They are able to organize and conduct events, increase the coverage of participants both through traditional regular communications and using digital technologies, artificial intelligence.\n3. They are able to model various types of advertising, draw up advertising offers for clients, and monetize communication services.\n4. They will be able to distinguish between the basic subjects and objects, types, functions and mechanisms of public relations (PR) in the world and in Kazakhstan, using the experience of Kazakhstani PR, updated by the National Association of Public Relations and the club «PR-shi», to interpret the problems of modern public relations in Kazakh, Russian, English and other languages.\n5. They are able to strengthen the appropriate image and business capital of the organization, brand of goods, services and countries, maintain a person’s reputation, mentality and spiritual values.\n6. Able to use the methods and techniques of public relations in politics, economics, society, culture, sports, ecology, intercultural communications, the most extraordinary forms: interactivity, convergence, synergy.\n7. They are able to prepare informational materials, letters, and appeals to authorities and answers to requests, create «socially significant information» and «news stories» using written, oral, online and combined tools for stakeholders and target audiences.\n8. They are able to support the work of the press service, press secretary and PR service of organizations of various ownership forms.\n9. They are able to carry out monitoring and analysis of legislative, political decisions and trends, assess public opinion, laws related to the communication sphere, and adhere to ethical principles.\n10. They are able to put into practice their knowledge in the field of social sciences and humanities that have a global importance.\n11. Able to carry out strategic planning in communications, the implementations of PR-activities based on the choice of concepts of competitiveness, in times of crisis and determine their effectiveness in the real sector and social networks.\n12. They are able to discuss professional problems, defend their point of view, draw conclusions, apply the skills of writing scientific and research texts, formulate logically sound proposals, recommendations, conclusions on specialized and related industries.",
+      "ru": "1. Способны обеспечивать коммуникации с государственными органами, профессиональными сообществами, СМИ, блогерами, владеть принципами делового общения.\n2. Способны организовывать и проводить мероприятия, увеличивать охват участников как за счет традиционных регулярных коммуникаций, так и применяя цифровые технологии, искусственный интеллект.\n3. Способны моделировать различные виды рекламы, составлять рекламные предложения дли клиентов, осуществлять монетизацию коммуникационных услуг.\n4. Способны различать базовые субъекты и объекты, виды, функции и механизмы связей с общественностью (PR) в мире и в Казахстане, используя опыт казахстанского PR, актуализированный Национальной Ассоциацией по связям с общественностью и клубом PR-шы, интерпретировать проблемы современных связей с общественностью на казахском, русском, английском и др. языках.\n5. Способны укреплять соответствующий имидж и деловой капитал организации, бренда товара, услуги и страны, поддерживать репутацию персоны, менталитет и духовные ценности.\n6. Способны использовать методы и приемы связей с общественностью в политике, экономике, социуме, культуре, спорте, экологии, межкультурных коммуникациях через новейшие формы: интерактивность, конвергенцию, синергию.\n7. Способны готовить информационные материалы, письма, обращения в органы власти и ответы на запросы, создавать «общественно-значимую информацию» и «новостийные поводы», используя письменные, устные, онлайн и комбинированные инструменты для стейкхолддеров и целевых аудиторий.\n8. Способны поддерживать работу пресс-службы, пресс-секретаря и PR-службы организаций различных форм собственности.\n9. Способны выполнять мониторинг и анализ законодательных, политических решений и тенденций, оценку общественного мнения, законы, касающиеся коммуникационной сферы, придерживаться этических принципов.\n10. Способны применять на практике знания в области общественно-гуманитарных наук, имеющие мировое значение.\n11. Способны осуществлять стратегическое планирование в коммуникациях, реализацию PR-активностей на основе выбора концепций конкурентоспособности, в условиях кризиса и определять их результативность в реальном секторе и соцсетях.\n12. Способны обсуждать профессиональные проблемы, отстаивать свою точку зрения, делать выводы, применять навыки написания научных и исследовательских текстов, формулировать логически обоснованные предложения, рекомендации, заключения по профильной и смежным отраслям.",
+      "kk": "1. Мемлекеттік органдармен, кәсіби қауымдастықтармен, БАҚ-мен, блогерлермен, жеке іскерлік байланыс қағидаттарымен байланыс орнатады.\n2. Іс-шараларды ұйымдастыра және өткізе алады, дәстүрлі жүйелі байланыс арқылы да, сандық технологияларды, жасанды интеллект қолдану арқылы да қатысушылардың санын көбейтеді.\n3. Жарнаманың әр түрлі түрлерін модельдеуге қабілетті, клиенттерге жарнамалық ұсыныстар жасай алады және байланыс қызметтерін монетизациялай алады.\n4. Жұртшылықпен байланыс жөніндегі Ұлттық ассоциямен және PR-шы клубымен жаңартылған қазақстандық PR тәжірибесін қолдана отырып, әлемдегі және Қазақстандағы қоғаммен байланыстың негізгі субъект және объектілерін, түрлерін, функциялары мен тетіктерін ажырата білу, қазақ тіліндегі, орыс, ағылшын және басқа да тілдердегі қазіргі қоғаммен байланыстардың мәселелерін түсіндіре алады.\n5. Компанияның тиісті беделі мен іскерлік капиталын, тауарлар, қызметтер және елдер брендін нығайтуға, адамның беделін, психикасы мен рухани құндылықтарын қолдауға қабілетті.\n6. Саясат, экономика, қоғам, мәдениет, спорт, экология, мәдениетаралық коммуникация, ең экстремалды формаларда: интерактивті, конвенция, синергия сияқты қоғамдық қатынастардың әдістері мен тәсілдерін қолданады.\n7. Анықтамалық материалдарды, хаттарды, органдарға үндеулерді дайындауға және сұрауларға жауап беруге, мүдделі тараптар мен мақсатты аудиторияға арналған жазбаша, ауызша, онлайн және аралас құралдардың көмегімен «әлеуметтік маңызды ақпарат» пен «жаңалықтар» құруға қабілетті.\n8. Әртүрлі меншік нысандарындағы ұйымдардың баспасөз қызметі, баспасөз хатшысы және PR қызметі жұмысын қолдайды.\n9. Заңнамалық, саяси шешімдер мен тенденцияларға мониторинг және талдау жүргізу, қоғамдық пікірді, байланыс саласына қатысты заңдарды бағалау, этикалық қағидаларды ұстанады.\n10. Ғаламдық маңызы бар әлеуметтік және гуманитарлық ғылымдар саласындағы білімді тәжірибеде қолдана алады.\n11. Байланыс саласындағы стратегиялық жоспарлауды, дағдарыс кезіндегі бәсекеге қабілеттілік тұжырымдамасын таңдауға негізделген PR іс-шараларын жүзеге асыруды және олардың нақты сектор мен әлеуметтік желілерде тиімділігін анықтайды.\n12. Кәсіби мәселелерді талқылауға, өз көзқарасын қорғауға, қорытынды шығаруға, ғылыми және зерттеу мәтіндерін жазу дағдыларын қолдана алады, мамандандырылған және сабақтас салалар бойынша логикалық негізделген ұсыныстар, қорытындылар жасай алады."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/6987",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

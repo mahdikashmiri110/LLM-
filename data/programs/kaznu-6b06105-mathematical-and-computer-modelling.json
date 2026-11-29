@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06105-mathematical-and-computer-modelling",
+  "university": "kaznu",
+  "code": "6B06105",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Mathematical and Computer Modelling",
+    "ru": "Математическое и компьютерное моделирование",
+    "kk": "Математикалық және компьютерлік модельдеу"
+  },
+  "faculty": {
+    "slug": "kaznu-mechanics-and-mathematics",
+    "name": {
+      "en": "Mechanics and Mathematics",
+      "ru": "Механико-математический",
+      "kk": "Механика-математика"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/6986",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/6986",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/6986",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The program is aimed to train competitive specialists with sufficient knowledge of mathematical modeling in the field of physics, chemistry, mechanics, economics, biomedicine and others who are able to develop typical mathematical models, develop software systems and analyze the results obtained. Preparing students for research, improvement and development of theories and methods of mathematical and computer modeling, for the practical application of the knowledge and results obtained in various sectors of the economy, as well as higher educational institutions and research centers. The following training areas are provided:\n– Mathematical modeling in biomedicine;\n– Financial engineering;\n– Mathematical modeling of continuous media.",
+      "ru": "Программа направлена на подготовку конкурентоспособных специалистов, обладающих достаточным знанием математического моделирования в области физики, химии, механики, экономики, биомедицины и др., способных разрабатывать типовые математические модели, разрабатывать программные комплексы и производить анализ полученных результатов. Подготовка студентов к проведению научных исследований, совершенствованию и разработке теорий и методов математического и компьютерного моделирования, к практическому применению полученных знаний и результатов в различных отраслях экономики, а также высших учебных заведений и научно-исследовательских центров. Предусмотрены следующие направления подготовки:\n– Математическое моделирование в биомедицине;\n– Финансовая инженерия;\n– Математическое моделирование сплошных сред..",
+      "kk": "Бағдарлама физика, химия, механика, экономика, биомедицина саласында математикалық модельдеуді жеткілікті білетін, типтік математикалық модельдерді әзірлеуге, бағдарламалық кешендерді әзірлеуге және алынған нәтижелерге талдау жасауға қабілетті бәсекеге қабілетті мамандарды дайындауға бағытталған. Студенттерді ғылыми зерттеулер жүргізуге, математикалық және компьютерлік модельдеудің теориялары мен әдістерін жетілдіруге және әзірлеуге, экономиканың түрлі салаларында, сондай-ақ жоғары оқу орындарында және ғылыми-зерттеу орталықтарында алынған білімдері мен нәтижелерін практикалық қолдануға дайындау.\nКелесі даярлау бағыттары қарастырылған:\n- Биомедицинадағы математикалық модельдеу;\n- Қаржылық инженерия;\n- Тұтас орталарды математикалық модельдеу."
+    },
+    "outcomes": {
+      "en": "1.To apply information technologies for the independent acquisition of new knowledge and skills, as well as for the expansion and deepening of scientific worldview.\n2.Formulate mathematical concepts, the meaning of mathematical and physical problems correctly and clearly\n3.Apply fundamental knowledge of mathematical analysis, algebra, geometry, discrete mathematics, differential equations, physics, mechanics, information and communication technologies to solve applied problems.\n4.To develop mathematical models of objects and phenomena with subsequent analysis and application of analytical and approximate methods based on fundamental knowledge in the field of natural and socio-economic sciences and artificial intelligence methods.\n5.Use the capabilities of computers, system administration, computer networks, operating systems, application and specialized programs to solve actual production problems.\n6.Develop software based on fundamental principles, covering programming, data structures, algorithms and evaluation of their complexity, complexity, quality and data management\n7.To use modern methods of intellectual analysis, high-performance computing technology, machine learning for processing big data.\n8.Effectively use abstractions and inductive reasoning in a variety of programming languages to solve computational problems and develop applications.\n9.Conduct a computational experiment, implementing effective numerical methods and algorithms based on software packages.\n10.Interpret the results of physical, mathematical and applied research, highlighting the applied aspect of the scientific problem and presenting the conclusions in the form of specific recommendations in terms of the subject area of the phenomenon being studied.\n11.Apply methods of mathematical and computer modeling, as well as develop software packages for solving scientific, applied, industrial and technological problems.\n12.Work in a team, tolerantly perceiving social, ethnic, religious and cultural differences, critically evaluating their activities, the activities of the team.",
+      "ru": "1.Применять информационные технологии для самостоятельного приобретения новых знаний и умений, а также для расширения и углубления научного мировоззрения.\n2.Формулировать математические понятия, смысл математических и физических задач корректно, ясно.\n3.Применять фундаментальные знания по математическому анализу, алгебре, геометрии, дискретной математике, дифференциальным уравнениям, физике, механике, информационно-коммуникационным технологиям для решения прикладных задач.\n4.Разрабатывать математические модели объектов и явлений с последующим анализом и применением аналитических и приближенных методов на основе фундаментальных знаний в области естественных и социально-экономических наук и инструментов искусственного интеллекта.\n5.Использовать возможности вычислительной техники, системного администрирования, компьютерных сетей, операционных систем, прикладных и специализированных программ для решения актуальных производственных проблем.\n6.Разрабатывать программное обеспечение на основе фундаментальных принципов, охватывая программирование, структуры данных, алгоритмы и оценку их сложности, трудоёмкости, качества и управление данными.\n7.Применять современные методы интеллектуального анализа, технологии высокопроизводительных вычислений, машинного обучения для обработки больших данных.\n8.Эффективно использовать абстракции и индуктивное мышление в различных языках программирования для решения вычислительных задач и разработки приложений.\n9.Проводить вычислительный эксперимент, реализуя эффективные численные методы и алгоритмы на основе программных комплексов\n10.Интерпретировать результаты физико-математических и прикладных исследований, выделяя прикладной аспект научной задачи и представляя выводы в виде конкретных рекомендаций в терминах предметной области изучаемого явления\n11.Применять методы математического и компьютерного моделирования при разработках прикладных программных пакетов для решения научных, прикладных и производственно-технологических задач.\n12.Работать в команде, толерантно воспринимая социальные, этнические, конфессиональные и культурные различия, критически оценивая свою деятельность, деятельность команды",
+      "kk": "1.Жаңа білім мен дағдыларды өз бетінше меңгеру үшін, сонымен қатар ғылыми дүниетанымын кеңейту және тереңдету үшін ақпараттық технологияларды қолдану.\n2.Математикалық ұғымдарды, математикалық және физикалық есептердің мағынасын дұрыс және анық тұжырымдау.\n3.Қолданбалы мәселелерді шешу үшін математикалық анализ, алгебра, геометрия, дискретті математика, дифференциалдық теңдеулер, физика, механика, ақпараттық және коммуникациялық технологиялар бойынша іргелі білімді қолдану.\n4.Жаратылыстану және әлеуметтік-экономикалық ғылымдар мен жасанды интеллект әдістері саласындағы іргелі білім негізінде Аналитикалық және жуықталған әдістерді кейіннен талдай және қолдана отырып, объектілер мен құбылыстардың математикалық модельдерін әзірлеу.\n5.Өзекті өндірістік проблемаларды шешу үшін есептеуіш техника, жүйелік әкімшілендіру, компьютерлік желілер, операциялық жүйелер, қолданбалы және арнайы мамандандырылған бағдарламалардың мүмкіндіктерін пайдалану.\n6.Программалауды, деректер құрылымдарын, алгоритмдерді және олардың күрделілігін, деректерді басқаруды бағалауды қамтитын іргелі принциптерге негізделген бағдарламалық қамтамасыз етуді әзірлеу\n7.Үлкен деректерді өңдеу үшін интеллектуалды талдау мен машиналық оқытудың заманауи әдістерін, жоғары өнімді есептеу технологияларын қолданыңыз\n8.Есептеу мәселелерін шешу және қосымшаларды әзірлеу үшін абстракциялар мен индуктивті ойлауды тиімді пайдалану.\n9.Тиімді сандық әдістер мен алгоритмдерді пайдаланып, бағдарламалық пакеттер негізінде есептеу эксперименттерін жүргізу\n10.Ғылыми мәселенің қолданбалы аспектісін көрсету және зерттелетін құбылыстың пәндік саласы бойынша нақты ұсыныстар арқылы физикалық, математикалық және қолданбалы зерттеулердің нәтижелерін интерпретациялау\n11.Ғылыми, қолданбалы және өндірістік-технологиялық есептерді шешу үшін қолданбалы бағдарламалық кешендерді әзірлеуде математикалық және компьютерлік модельдеу әдістерін қолдану\n12.Әлеуметтік, этникалық, діни және мәдени ерекшеліктерді шыдамдылықпен қабылдай отырып, олардың қызметін, ұжым қызметін сыни тұрғыдан бағалай отырып, топта жұмыс жасау"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 90,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 90\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/6986",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

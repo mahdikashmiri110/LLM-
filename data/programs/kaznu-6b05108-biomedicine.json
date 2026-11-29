@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05108-biomedicine",
+  "university": "kaznu",
+  "code": "6B05108",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Biomedicine",
+    "ru": "Биомедицина",
+    "kk": "Биомедицина"
+  },
+  "faculty": {
+    "slug": "kaznu-biology-and-biotechnology",
+    "name": {
+      "en": "Biology and Biotechnology",
+      "ru": "Биологии и биотехнологии",
+      "kk": "Биология және биотехнология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1449",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1449",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1449",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "To prepare a highly qualified specialist in the field of biomedicine, who owns modern scientific research methodology and skills to work on modern equipment for biology, medicine, biotechnology and other industries.",
+      "ru": "Подготовить высококвалифицированного специалиста в области биомедицины, владеющего современной методологией научного поиска и навыками работы на современном оборудовании для биологии, медицины, биотехнологии и других отраслей.",
+      "kk": "Биология, медицина, биотехнология және т.б. саладағы ғылыми ізденістегі заманауи әдістерді және құралдарды қолдана алатын, жоғарғы білікті мамандарды дайындау"
+    },
+    "outcomes": {
+      "en": "1.Apply knowledge of biology and related sciences, structure and functions of the human and animal organism, analyzing the functional state from cellular, tissue, organ, organ, system levels to the organism as a whole to understand the processes of the organism&#x27;s vital activity and its interaction with the environment;\n2. Integrate knowledge of physics, chemistry and biomedical sciences to implement biological and medical research using modern instrumentation: diagnostic imaging equipment, electrocardiographs, electroencephalographs, hematological and biochemical analyzers, biomedical measuring equipment, clinical measuring equipment, etc.\n3. To work effectively in an interprofessional/multidisciplinary team in biomedical research laboratories on modern biomedical equipment, using methods of medical biochemistry, biophysics, morpho-histological methods, biochemical and physiological methods of research of structural elements of cells, tissues, organs and organism of human and animals;\n4. Perform observation, collection of information and biological material by monitoring biological systems and standard laboratory procedures, utilizing biomedical equipment and documenting results;\n5. Analyze data from laboratory and instrumental research methods, critically evaluating medical information, determining the priority of relevant data to draw up a preliminary diagnostic plan and assess the functional state of the organism for the prevention, treatment and improvement of the prognosis of diseases from the standpoint of evidence-based biomedicine;\n6. Conduct pre-hospital instrumental diagnostics of the functional state of the organism using instrumental and hardware-software means, assessing the histophysiological state of various cellular, tissue and organ structures in humans and animals;\n7.Understand professional information in the field of circulation of medicines and biomedical products, applying knowledge of pharmaceutical care, drug formulations, herbal preparations and herbal medicines, their active ingredients and principles of use;\n8. Technically competent to perform procedures of biomedical research methods, conducting sanitary and hygienic treatment of therapeutic and diagnostic rooms of medical organizations, mastering the techniques of physiological research and medical procedures;\n9. To apply the acquired knowledge in practice in compliance with the principles of bioethics, guided in their activities by normative legal acts, taking into account current legislation; demonstrating teamwork skills; effectively building dynamic interpersonal relationships;\n10. Be able to apply their knowledge and abilities using IT-technologies and communication competencies in scientific and professional activities to enhance personal professional growth in a rapidly changing technological environment;\n11. They will be able to effectively use the acquired knowledge about the scientific and philosophical heritage, about traditional and modern problems of the history of national and world philosophy, using the teachings of Abai, as the basis of spirituality and intellectuality, formed on the principles of humanism and enlightenment in order to strengthen civic responsibility and form an anti-corruption worldview;\n12. Will be able to apply the knowledge gained about the basics of financial literacy and entrepreneurship to create their own business by analyzing financial and economic tools and understanding business planning mechanisms.",
+      "ru": "1. Применять на практике знания в области биологии и смежных наук, структуры и функций организма человека и животных, анализируя функциональное состояние, начиная с клеточного, тканевого, органного, системного уровней до организма в целом для понимания процессов жизнедеятельности организма и взаимодействия его с окружающей средой;\n2. Интегрировать знания по физике, химии и биомедицинским наукам для реализации биологических и медицинских исследований, используя современный инструментарий: оборудование по диагностической визуализации, электрокардиографы, электроэнцефалографы, гематологические и биохимические анализаторы, биомедицинскую измерительную технику, клиническую измерительную технику и др.\n3. Эффективно работать в межпрофессиональной/мультидисциплинарной команде в научно-исследовательских лабораториях биомедицинского направления на современном биомедицинском оборудовании, используя методы медицинской биохимии, биофизики, морфо-гистологические методы, биохимические и физиологические методы исследований структурных элементов клеток, тканей, органов и организма человека и животных;\n4. Производить наблюдение, сбор информации и биологического материала, проводя мониторинг биологических систем и стандартные лабораторные процедуры, используя биомедицинское оборудование и документируя результаты;\n5. Анализировать данные лабораторно-инструментальных методов исследования, критически оценивая медицинскую информацию, определяя приоритетность соответствующих данных для составления плана предварительной диагностики и оценки функционального состояния организма для профилактики, лечения и улучшения прогноза заболеваний с позиций доказательной биомедицины;\n6. Проводить доврачебную инструментальную диагностику функционального состояния организма с применением инструментальных и аппаратно-программных средств, оценивая гистофизиологическое состояние различных клеточных, тканевых и органных структур у человека и животных;\n7. Понимать профессиональную информацию в сфере обращения лекарственных средств и биомедицинских изделий, применяя знания по вопросам оказания фармацевтической помощи, по составу лекарственных препаратов, растительные препараты и лекарственные травы, их действующие вещества и принципы применения;\n8. Технически грамотно выполнять процедуры биомедицинских методов исследования, проводя санитарно-гигиеническую обработку лечебных и диагностических помещений медицинских организаций, владея техникой физиологических исследований и медицинских процедур;\n9. Применять в практической деятельности полученные знания с соблюдением принципов биоэтики, руководствуясь в своей деятельности нормативно-правовыми актами с учетом действующего законодательства; демонстрируя навыки работы в команде; эффективно выстраивая динамические межличностные отношения;\n10.Уметь применять свои знания и способности, используя IT-технологии и коммуникационные компетенции в научно-профессиональной деятельности для повышения личностного профессионального роста в быстро меняющейся технологической среде;\n11. Будут способны эффективно использовать полученные знания о научно-философском наследии, о традиционных и современных проблемах истории национальной и мировой философии, используя учение Абая, как основы духовности и интеллектуальности формирующиеся на принципах гуманизма и просвещения в целях укрепления гражданской ответственности и формирования анатикоррупционного мировоззрения;\n12. Будут способны применять полученные знания об основах финансовой грамотности и предпринимательства для создания собственного бизнеса, используя анализ финансово-экономических инструментов и понимание механизмов планирования бизнеса.",
+      "kk": "1.Биологиялық және сабақтас ғылымдар саласында, адам және жануарлар ағзасының құрылымы мен қызметтері, функционалдық жағдайын талдай отырып, жасушалық, ұлпа, мүше, жүйе деңгейінен бастап тұтастай алғанда организмнің өмірлік маңыздылығын онда болатын процестер мен қоршаған ортамен әрекеттесуін түсіну үшін білімдерін тәжірибеде қолдану;\n2.Заманауи құралдарды пайдалана отырып, биологиялық және медициналық зерттеулерді жүзеге асыру үшін физика, химия және биомедициналық ғылымдар бойынша білімдерін біріктіріп: диагностикалық бейнелеу жабдықтары, электрокардиографтар, электроэнцефалографтар, гематологиялық және биохимиялық анализаторлар, биомедициналық өлшеу жабдықтары, клиникалық өлшеу жабдықтарын және т.б. қолдана білу;\n3. Медициналық биохимия, биофизика әдістерін, морфо-гистологиялық әдістерді, адам мен жануарлардың жасушаларының, тіндерінің, мүшелері мен ағзаларының құрылымдық элементтерін зерттеудің биохимиялық және физиологиялық әдістерін пайдалана отырып, заманауи биомедициналық жабдықта биомедициналық бағыттағы ғылыми-зерттеу зертханаларында кәсіби/көпсалалы топта тиімді жұмыс істеу;\n4. Бақылау жүргізу, ақпарат және биологиялық материал жинау, биомедициналық жабдықтарды пайдалана отырып биологиялық жүйелердің мониторингін және стандартты зертханалық сараптамаларды жүргізіп, нәтижелерді құжаттау;\n5.Дәлелді биомедицина тұрғысынан аурулардың алдын алу, емдеу және болжамын жақсарту үшін алдын ала диагностика жоспарын құру және ағзаның функционалдық жағдайын бағалау үшін тиісті деректерге басымдық беру арқылы медициналық ақпаратты сыни бағалау арқылы зертханалық және аспаптық зерттеу әдістерінің деректерін талдау;\n6. Адам мен жануарлардағы әртүрлі жасуша, ұлпа және мүше құрылымдарының гистофизиологиялық жағдайын бағалай отырып, аспаптық және аппараттық-бағдарламалық құралдарды пайдаланып, ағзаның функционалдық күйін дәрігерге дейінгі аспаптық диагностика жүргізу;\n7. Фармацевтикалық көмек көрсету бойынша білімді қолдана отырып, дәрілік препараттардың құрамы, өсімдік препараттары мен дәрілік шөптер, олардың белсенді заттары және қолдану принциптері, дәрілік заттар мен биомедициналық бұйымдардың айналысы саласындағы кәсіби ақпаратты түсіну;\n8. Биомедициналық зерттеу әдістерінің техникалық сауатты рәсімдерін орындау, медициналық ұйымдардың бөлмелерін физиологиялық зерттеу әдістерін және медициналық рәсімдерді қолдана отырап, емдеу-диагностикалық, санитарлық-гигиеналық өңдеуді жүзеге асыруды меңгеру;\n9. Нормативтік-құқықтық актілерді басшылыққа ала отырып, биоэтика қағидаттарын сақтай отырып, қолданыстағы заңнаманы ескере отырып алған білімдерін практикалық қызметте қолдану; командада жұмыс істеу дағдыларын көрсету; динамикалық тұлғааралық қатынастарды тиімді құру;\n10. Технологияның тез дамуына байланысты жеке кәсіби өсуді арттыру үшін IT-технологиялар мен коммуникациялық құзыреттерді пайдалана отырып, өз білімдері мен қабілеттерін ғылыми және кәсіби қызметте қолдана білу;\n11. Кағидаларында қалыптасқан руханият пен зиялылықтың негізі ретінде Абай ілімін пайдалана отырып, ғылыми-философиялық мұралар туралы, ұлттық және әлемдік философия тарихының дәстүрлі және қазіргі мәселелері туралы алған білімдерін тиімді пайдалана алады. азаматтық жауапкершілікті күшейту және сыбайлас жемқорлыққа қарсы дүниетанымды қалыптастыру мақсатында гуманизм мен ағартушылық;\n12. Қаржылық-экономикалық құралдарды талдауды және бизнесті жоспарлау тетіктерін түсінуді пайдалана отырып, өз бизнесін құру үшін қаржылық сауаттылық пен кәсіпкерлік негіздері туралы алған білімдерін қолдануға қабілетті болады."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1449",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

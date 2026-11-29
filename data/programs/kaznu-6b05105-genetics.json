@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05105-genetics",
+  "university": "kaznu",
+  "code": "6B05105",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Genetics",
+    "ru": "Генетика",
+    "kk": "Генетика"
+  },
+  "faculty": {
+    "slug": "kaznu-biology-and-biotechnology",
+    "name": {
+      "en": "Biology and Biotechnology",
+      "ru": "Биологии и биотехнологии",
+      "kk": "Биология және биотехнология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1454",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1454",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1454",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The program is aimed at training a competitive expert possessing theoretical knowledge in field of general and molecular genetics and practical skills in conducting genetic research in the field and laboratory conditions; able to accomplish practical tasks in fields of biology, biomedicine, biotechnology, ecology, forensic studies, preservation of germplasm and other areas of professional activity which require the knowledge and skills of the expert in genetics.",
+      "ru": "Программа направлена на подготовку конкурентоспособного специалиста, обладающего теоретическими знаниями в области общей и молекулярной генетики и практическими навыками выполнения генетических исследований в полевых и лабораторных условиях; способного выполнять поставленные практические задачи в области биологии, биомедицины, биотехнологии, экологии, криминалистики, сохранения генофонда и в других сферах профессиональной деятельности, требующих знаний и навыков специалиста-генетика.",
+      "kk": "Бағдарлама жалпы және молекулярлық генетика саласындағы теориялық білімдерімен, далалық және зертханалық жағдайларда генетикалық зерттеулер жүргізудің практикалық дағдыларымен бәсекеге қабілетті; биология, биомедицина, биотехнология, экология, криминалистика, гендік қорды сақтау және генетик маманның білімі мен дағдыларын талап ететін кәсіби қызметтің басқа салаларында тәжірибелік міндеттерді орындауға қабілетті маманды даярлауға бағытталған."
+    },
+    "outcomes": {
+      "en": "1. Simulate further career through professional and personal education and plan educational route.\n2. Analyze molecular genetics, biochemical, morphophysiological phenomena of an organism;\n3. Apply modern methods of general and molecular genetics in breeding centers to create highly productive, resistant to adverse environmental factors, varieties of cultivated plants and highly productive breeds of farm animals;\n4. Carry out experiments with model organisms and test systems to determine genetic regulations;\n5. Assess the quality and safety of laboratory works at using genetic techniques in research and production centers and laboratories in consent with GLP rules and principles of bioethics;\n6. Make reasonable conclusions from the research results, presenting the material in oral, written, and graphic form;\n7. Imply modern techniques of general and molecular genetics in prenatal centers to provide diagnostics and prevention of inherited disorders and laboratories of extracorporal fertilization (ECF) to solve reproduction problems of the population;\n8. Evaluate genetic variability of the organisms under different environmental factors;\n9. Explain revealed heredity and variability on the molecular, cellular and whole-body levels;\n10. Perform genetic investigations in field and laboratory conditions using moderm equipment and calculation tools for genetic screening of the environment;\n11. Analyze research and technical information relevant to the topic of research based on modern information technologies;\n12. Use methods of molecular genetic examination in the criminalistics laboratories to the identity identification and determination of kinship; custom control of GMO as in laboratories of sanitary epidemiological surveillance;",
+      "ru": "1. Моделировать дальнейшую карьеру через профессиональное и личностное самообразование и планирование образовательного маршрута.\n2. Анализировать молекулярно-генетические, биохимические, морфофизиологические особенности организма;\n3. Применять современные методы общей и молекулярной генетики в селекционных центрах для создания высокопродуктивных, устойчивых к неблагоприятным факторам среды сортов культурных растений и высокопродуктивных пород сельскохозяйственных животных;\n4. Проводить эксперименты с модельными организмами и тест-системами для определения генетических закономерностей;\n5. Оценивать качество и безопасность работы при использовании генетических методов в научно-производственных центрах и лабораториях на соответствие правилам GLP и принципов биоэтики;\n6. Делать обоснованные выводы полученных результатов исследования, представляя материал в устной, письменной и графической форме, представляя материал в устной, письменной и графической форме;\n7. Применять современные методы общей и молекулярной генетики в перинатальных центрах для диагностики и профилактики наследственных патологий и лабораториях экстракорпорального оплодотворения (ЭКО) для решения проблем репродукции населения;\n8. Оценивать генетическую изменчивость организмов под действием различных факторов среды обитания;\n9. Объяснять проявления наследственности и изменчивости на молекулярном, клеточном и организменном уровнях;\n10. Осуществлять генетические исследования в полевых и лабораторных условиях на современном оборудовании и с использованием вычислительных средств для генетического мониторинга окружающей среды;\n11. Анализировать научную и научно-техническую информацию по тематике исследования на основе использования информационных технологий;\n12. Использовать методы молекулярно-генетической экспертизы в лабораториях криминалистики для идентификации личности и определения родства; контроля ГМО на таможне и в лабораториях санэпиднадзора;",
+      "kk": "1. Кәсіби және жеке, өз-өзімен білім алу арқылы болашақ карьерасын модельдеу және оқыту жолын жоспарлау.\n2. Молекулалық-генетикалық, биохимиялық, морфофизиологиялық ерекшеліктерді талдау;\n3. Селекциялық орталықтарда қолайсыз қоршаған орта факторларға төзімді мәдени өсімдіктердің өнімділігі жоғары сорттарын және ауылшаруашылығы жануарларының жоғары өнімді тұқымдарын шығару үшін жалпы және молекулалық генетиканың заманауи әдістерін қолдану;\n4. Генетикалық заңдылықтарды анықтайтын модельдік организмдер мен тест-жүйелермен эксперименттерді жүргізу;\n5. Ғылыми-өндірістік орталықтарда және зертханаларда GLP ережелері мен биоэтиканың қағидаттарына сәйкес генетикалық әдістемелерді қолдануда жұмыстардың қауіпсіздігін және сапасын бағалау;\n6. Материалды ауызша, жазбаша және графикалық түрде бере отырып, зерттеу нәтижелерінен негізделген қорытынды жасау;\n7. Перинатальды орталықтарда тұқым қуалаушылық ауруларды диагностикалау және алдын-алу үшін және сырттан тыс ұрықтандыру зертханаларында халықтың репродукция мәселелерін шешуде жалпы және молекулалық генетиканың қазіргі заманғы әдістерін қолдану;\n8. Тіршілік ортаның түрлі факторларына байланысты организмдердің генетикалық өзгергіштігін бағалау;\n9. Молекулалық, клеткалық және организм деңгейлерінде тұқымқуалаушылық және өзгергіштікті түсіндіру;\n10. Қоршаған ортаның генетикалық мониторингне қатысты генетикалық зерттеулердің заманауи жабдықтарын және есептеу құралдарын зертханалық және дала жағдайларында пайдаланып генетикалық зерттеулерді іске асыру;\n11. Информациялық технологияларды пайдалану негізінде ғылыми-зерттеу және ғылыми-техникалық ақпаратқа талдау жасау;\n12. Кеден және санитарлық-эпидемиялогиялық қадағалауда ГМО-ы бақылау үшін, криминалистика зертханаларында жеке адамды идентификациялау және туыс болуын анықтау үшін сараптамалардағы молекулалық-генетикалық әдістерін қолдану;"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1454",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

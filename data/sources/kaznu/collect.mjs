@@ -37,6 +37,17 @@ const PROGRAM_IDS = [
   1562, 1687, 1683, // Jurisprudence, International Law, International Relations
   1514, 1583, 1447, // Economics, Finance, Management
   1346, 1355, // Journalism, Psychology
+  // Added 2026-11-29 to cover more fields. Skipped on purpose: 1700/2025 (same
+  // code 6B07111 listed twice) and 1504/2346 (two "Public Health" programs) —
+  // ambiguous on the official list, see data/TODO.md.
+  1729, 1724, 2536, 2441, 6986, 1709, 1690, // Computer Eng., Info Security, Cryptology, Applied Math, Math & Computer Modelling, Robotics, Industrial Electronics
+  1438, 2654, 1454, 1453, 2119, 1449, 1628, // Physics & Astronomy, Nuclear Physics, Genetics, Microbiology, Neuroscience, Biomedicine, Geography
+  1535, 2446, 1854, // Pharmacy, Dentistry, Nursing
+  1446, 1418, // Electric Power Engineering, Chemical Engineering
+  1513, 1692, 6994, 1633, // Accounting & Audit, World Economy, Marketing & Business Analytics, Tourism
+  1413, 1398, 1351, 1363, 2053, // History, Philosophy, Sociology, Political Science, Social Work
+  1461, 1458, 2539, // Kazakh Philology, Translation (Western Languages), Foreign Philology (Chinese)
+  1396, 6987, // Design, Public Relations
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -155,10 +166,14 @@ async function main() {
       credits: null,
       isDemo: false,
       sources: Object.entries(byLang).map(([language, v]) => ({ url: v.url, language, collectedAt: v.collectedAt })),
-      sections: {
-        overview: pick("about"),
-        outcomes: pick("outcomes"),
-      },
+      // Only sections the page actually has: some official pages carry no
+      // description at all, and an empty section would claim text that isn't there.
+      sections: Object.fromEntries(
+        [
+          ["overview", pick("about")],
+          ["outcomes", pick("outcomes")],
+        ].filter(([, text]) => Object.keys(text).length > 0)
+      ),
       admission: Number.isFinite(score)
         ? [
             {

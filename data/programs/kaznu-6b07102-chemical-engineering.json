@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b07102-chemical-engineering",
+  "university": "kaznu",
+  "code": "6B07102",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Chemical Engineering",
+    "ru": "Химическая инженерия",
+    "kk": "Химиялық инженерия"
+  },
+  "faculty": {
+    "slug": "kaznu-chemistry-and-chemical-technology",
+    "name": {
+      "en": "Chemistry and Chemical Technology",
+      "ru": "Химии и химической технологии",
+      "kk": "Химия және химиялық технология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1418",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1418",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1418",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "To train bachelors for the fields of production of chemical, petrochemical, pharmaceutical, food and other related industries, industrial laboratories of analytical, environmental, sanitary and epidemiological, certification services.",
+      "ru": "Качественная подготовка бакалавров для сфер производства продуктов химической, нефтехимической, фармацевтической, пищевой и других смежных отраслей промышленности, производственных лабораторий аналитической, экологической, санитарно-эпидемиологической, сертификационной служб.",
+      "kk": "Химия, мұнай-химия, фармацевтика, тамақ және өнеркәсіптің басқа да аралас салаларының өнімдерін өндіру салалары, аналитикалық, экологиялық, санитарлық-эпидемиологиялық, сертификациялық қызметтердің өндірістік зертханалары үшін сапалы бакалавларды дайындау."
+    },
+    "outcomes": {
+      "en": "1. Formulate the principles and laws of natural and engineering sciences underlying modern chemical, petrochemical, electrochemical, biochemical, and other related technologies;\n2. Explain the principle and features of technological processes, equipment, software tools and regulations used in modern areas of chemical engineering;\n3. Interpret technical and design documentation of chemical-technological processes, technological schemes of the production and processing of substances and materials;\n4. Analyze the main characteristics of technological processes based on the fundamental laws of thermodynamics, kinetics, mass and heat transfer, material and energy balances of the production of common substances and materials;\n5. Perform the prediction, evaluation and diagnosis of the chemical, physical and mechanical properties of various substances and materials;\n6. Select the optimal parameters for the operation of equipment for specified technological processes of the production of chemicals and materials;\n7. Perform analytical control of raw materials and finished products, control of the compliance of objects and products of chemical engineering with international quality and safety standards;\n8. Model chemical engineering processes in order to optimize them in accordance with the type of the obtained product and applied tasks;\n9. Perform maintenance and control technological processes in order to obtain competitive products, reduce material and labor costs for their manufacture;\n10. Compose flow diagrams and design documentation using engineering graphics standards;\n11. Plan experimental work on the development of new technological processes for the production and processing of chemicals and materials, as well as for solving applied problems of chemical engineering;\n12. Participate in team project work to solve technological and engineering problems.",
+      "ru": "1. Формулировать принципы и законы естественных и инженерных наук, лежащих в основе современных химических, нефтехимических, электрохимических, биохимических и других смежных технологий;\n2. Объяснять принцип и особенности технологических процессов, оборудования, программных инструментов и регламентов, используемых в современных направлениях химической инженерии;\n3. Интерпретировать техническую и конструкторскую документацию химико-технологических процессов, технологические схемы получения и переработки веществ и материалов;\n4. Анализировать основные характеристики технологических процессов на основе фундаментальных законов термодинамики, кинетики, массо- и теплопереноса, материального и энергетического балансов получения распространенных веществ и материалов; ие; с учетом правовых и экологических аспектов на производстве;\n5. Проводить прогнозирование, оценку и диагностику химических, физических и механических свойств различных веществ и материалов;\n6. Выбирать оптимальные параметры эксплуатации оборудования для заданных технологических процессов получения химических веществ и материалов;\n7. Осуществлять аналитический контроль исходного сырья и готовой продукции, контроль соответствия объектов и продуктов химической инженерии международным стандартам качества и безопасности;\n8. Моделировать процессы химической инженерии с целью их оптимизации в соответствии с типом получаемой продукции и прикладными задачами;\n9. Осуществлять сопровождение и контроль технологических процессов с целью получения конкурентоспособной продукции, сокращения материальных и трудовых затрат на её изготовление;\n10. Составлять технологические схемы и конструкторскую документацию с применением стандартов инженерной графики;\n11. Планировать экспериментальные работы по освоению новых технологических процессов получения и переработки химических веществ и материалов, а также для решения прикладных задач химической инженерии;\n12. Участвовать в командных проектных работах для решения технологических и инженерных задач.",
+      "kk": "1. Заманауи химиялық, мұнай-химия, электрхимиялық, биохимиялық және басқа да аралас технологиялар негізінде жатқан жаратылыстану және инженерлік ғылымдарының принциптері мен заңдарын тұжырымдау;\n2. Химиялық инженерияның заманауи бағыттарында қолданылатын технологиялық процестердің, жабдықтардың, бағдарламалық құралдар мен регламенттердің принциптері мен ерекшеліктерін түсіндіру;\n3. Химиялық-технологиялық процестердің техникалық және конструкторлық құжаттамасын, заттар мен материалдарды алудың және өңдеудің технологиялық сызбаларын түсіндіру;\n4. Кең таралған заттар мен материалдарды алудың технологиялық процестердің негізгі сипаттамаларын термодинамика, кинетика, масса - және жылуалмасу, материалдық және энергетикалық баланстарының іргелі заңдарының негізінде талдау;үдерістерді басқару мен сүйемелдеуді жүзеге асыру;\n5. Әр түрлі заттар мен материалдардың химиялық, физикалық және механикалық қасиеттерін болжауды, бағалауды және диагностикалауды жүргізу;\n6. Химиялық заттар мен материалдарды алудың берілген технологиялық процестері үшін жабдықтарды пайдаланудың оңтайлы параметрлерін таңдау;мен заңдарын тұжырымдау;\n7. Бастапқы шикізат пен дайын өнімді аналитикалық бақылау, химиялық инженерияның объектілері мен өнімдерінің халықаралық сапа мен қауіпсіздік стандарттарына сәйкестігін бақылауды жүзеге асыру;\n8. Алынатын өнімнің түріне және қолданбалы міндеттерге сәйкес оларды оңтайландыру мақсатында химиялық инженерия процестерін моделдеу;\n9. Бәсекеге қабілетті өнім алу, оны дайындауға арналған материалдық және еңбек шығындарын қысқарту мақсатында технологиялық процестерді сүйемелдеуді және бақылауды жүзеге асыру;\n10. Инженерлік графика стандарттарын қолдануымен технологиялық схемалар мен конструкторлық құжаттаманы құру;\n11. Химиялық заттар мен материалдарды алудың және өңдеудің жаңа технологиялық процестерін игеру, сондай-ақ химиялық инженерияның қолданбалы міндеттерін шешу үшін тәжірибелік жұмыстарды жоспарлау;\n12. Технологиялық және инженерлік міндеттерді шешу үшін командалық жоба жұмыстарына қатысу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1418",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

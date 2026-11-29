@@ -1,0 +1,59 @@
+{
+  "slug": "kaznu-6b02314-foreign-philology-chinese-language",
+  "university": "kaznu",
+  "code": "6B02314",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Foreign Philology (chinese language)",
+    "ru": "Иностранная филология (китайский язык)",
+    "kk": "Шетел филологиясы (қытай тілі)"
+  },
+  "faculty": {
+    "slug": "kaznu-oriental-studies",
+    "name": {
+      "en": "Oriental Studies",
+      "ru": "Востоковедения",
+      "kk": "Шығыстану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2539",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2539",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2539",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {},
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2539",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

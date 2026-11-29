@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b02205-history",
+  "university": "kaznu",
+  "code": "6B02205",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "History",
+    "ru": "История",
+    "kk": "Тарих"
+  },
+  "faculty": {
+    "slug": "kaznu-history",
+    "name": {
+      "en": "History",
+      "ru": "Истории",
+      "kk": "Тарих"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1413",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1413",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1413",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The program is aimed at creating specialist competencies on the basis of an innovative approach to systemic historical education for professional activities in the field of education and science, the cultural and educational sphere, and the public administration sector.",
+      "ru": "Программа направлена на формирование компетенций специалиста на основе инновационного подхода к системному историческому образованию для профессиональной деятельности в области образования и науки, социально-культурной сфере, государственно-управленческом секторе.",
+      "kk": "Бағдарлама білім беру және ғылым, әлеуметтік-мәдени және мемлекеттік басқару саласындағы кәсіби қызметінде жүйелі тарихи білім берудің инновациялық тәсілдерінің негізінде мамандардың құзыреттерін қалыптастыруға бағытталған."
+    },
+    "outcomes": {
+      "en": "1. Demonstrate an understanding of the basis of socio-ethical values and social and legal norms of human life, contribute to the development of a general culture and socialization of the individual, navigate in various socio-economic, political and emergency situations, analyze socially significant problems and processes, reveal the logic of the general historical development of societies;\n2. Use the conceptual and terminological apparatus in the field of history and the methods of auxiliary historical disciplines in working with historical sources; to comprehend the essence of the theories of historical knowledge and the historical process and understand methods in historical science;\n3. Substantiate the content of methodological approaches in history, to analyze the content and laws of the most important phenomena and events of ancient, medieval, new and recent history;\n4. Interpret economic, political, social, cultural processes during the evolution of society; analyze the historical processes of the ancient, medieval, new, modern history of the countries of Europe, America and Central Asia and establish the causal relationships of the regional and local consequences of historical events;\n5. Evaluate the development trends of historical science and scientific schools in historiography; evaluate historical sources and their representativeness for assessing and describing historical reality;\n6. Identify general and specific methods of analysis of various types of sources (material, written) in the analysis of historical events; critically evaluate the causes and effects of historical events and events of national and universal history; identify the main trends in the historical development of regions and countries;\n7. Develop simulation models of historical events using computer modeling and informational support of historical, cultural and local history aspects of organizations and institutions;\n8. Give an expert opinion on socio-cultural projects and to conduct historical analogies, analysis of the socio-economic context, using various methods of analyzing and structuring information;\n9. to determine the methodological conditions for the successful solution of the main goals of education, coordination and development of the concept of training and organize the work of the group to achieve the result;\n10. Develop information support for historical, cultural and local history aspects in the activities of organizations and institutions, use methods to identify the historical, cultural and natural potential of the region, demonstrate knowledge of the bases of legislation on the protection and preservation of historical monuments;\n11. Evaluate analytical information taking into account the historical context for decision-making by state and local governments; develop historical and sociopolitical aspects in information and analytical centers, public and political organizations, mass media; develop and implement cultural and educational projects;\n12. Build professional relationships with colleagues and management; to use for their professional purposes the data of related sciences: sociology, economics, psychology; master new information technologies, adapt to non-standard situations, work in a team.",
+      "ru": "Демонстрировать понимание основы социально-этических ценностей и общественно-правовых норм жизнедеятельности человека, способствовать развитию общей культуры и социализации личности, ориентироваться в различных социально-экономических, политических и чрезвычайных ситуациях, анализировать социально-значимые проблемы и процессы, раскрывать логику общеисторического развития социумов;\n1. Использовать понятийно-терминологический аппарат в области истории, методы вспомогательных исторических дисциплин в работе с историческими источниками; осмысливать теории исторического познания и исторического процесса; понимать методы исторической науки.\n2. Обосновывать содержание методологических подходов в истории; анализировать закономерности важнейших явлений, событий древней, средневековой, новой и новейшей истории.\n3. Интерпретировать экономические, политические, общественные, культурные процессы в ходе эволюции общества; анализировать исторические процессы древней, средневековой, новой, новейшей истории стран Европы, Америки и Центральной Азии и устанавливать причинно-следственные связи региональных и локальных последствий исторических событий;\n4. Оценивать тенденции развития исторической науки и научных школ в историографии; давать оценку историческим источникам и их репрезентативности для оценки и описания исторической реальности;\n5. Выявить общие и особенные приемы анализа различных типов источников (вещественные, письменные) при анализе исторических событий; критически оценивать причины и следствия исторических явлений и событий отечественной и всеобщей истории; выявлять основные тенденции исторического развития регионов, стран;\n6. Разрабатывать имитационные модели исторических событий при помощи компьютерного моделирования и информационное обеспечение историко-культурных и краеведческих аспектов в деятельности организаций и учреждений;\n7. Давать экспертное заключение социально-культурным проектам и проводить исторические аналогии, анализ социально-экономического контекста, используя различные методы анализа и структурирования информации;\n8. Определять методические условия успешного решения основных целей образования, кооррдинация и разработка концепции обучения и организовывать работу группы по достижению результата;\n9. Разрабатывать информационное обеспечение историко-культурных и краеведческих аспектов в деятельности организаций и учреждений, использовать методы выявления историко-культурного и природного потенциала региона, демонстрировать знания основ законодательства об охране и сохранении исторических памятников;\n10. Оценивать аналитическую информацию с учетом исторического контекста для принятия решений органами государственного и местного управления; разрабатывать исторические и социально-политические аспекты в информационно-аналитических центрах, общественных и политических организациях, средствах массовой информации; разрабатывать и осуществлять культурно-просветительские проекты.\n11. Строить профессиональные отношения в коллективе; использовать в своих профессиональных целях данные смежных наук: социологии, экономики, психологии; осваивать новые информационные технологии; адаптироваться в нестандартных ситуациях, работать в команде.",
+      "kk": "1. Әлеуметтік-этикалық құндылықтары мен қоғамдық-құқықтық қатынастардың жеке адамның жалпы мәдениеті мен әлеуметтенуіне ықпал етуін түсіндіру, әртүрлі әлеуметтік-экономикалық, саяси және төтенше жағдайлар кезінде, әлеуметтік маңызды проблемалар мен процестерге талдау жасау, қоғамдардың жалпы тарихи даму логикасын ашу;\n2. Тарих саласындағы тұжырымдамалық және терминологиялық аппараттарды пайдалану, тарихи дереккөздермен жұмыс істеуде қосалқы тарихи пәндердің әдістері; теориялардың мәнін айшықтау; тарихи білім және тарихи үдеріс, тарих ғылымының әдістерінің мәнін түсіну;\n3. Тарихтағы әдістемелік тәсілдердің мазмұнын негіздеу, ең маңызды құбылыстардың мазмұны мен заңдарын, ежелгі, ортағасырлық, жаңа және қазіргі заман тарихи кезеңдерін талдау;\n4. Қоғамның эволюциялық дамуындағы экономикалық, саяси, әлеуметтік және мәдени процестерді түсіндіру; Еуропа, Америка және Орталық Азия елдерінің ежелгі, ортағасырлық, жаңа, қазіргі заманғы тарихының тарихи үдерістерін талдау және тарихи оқиғалардың аймақтық және локалды ерекшеліктерінің байланыстарын белгілеу;\n5. Тарих ғылымындағы тенденциялар мен ғылыми мектептердің дамуындағы тарихнамалық үрдістерді бағалау; тарихи шынайылықты бағалау және сипаттау үшін тарихи дереккөздерді қайта қарау;\n6. Тарихи оқиғаларды сиапттауда дереккөздерді (материалдық, жазбаша) талдаудың жалпы және нақты әдістерін анықтау; ұлттық және әлемдік тарихтың ортақ оқиғалары мен себептерін сыни түрде бағалау; аймақтың, елдердің тарихи дамуындағы негізгі үдерістерді айқындау;\n7. Тарихи оқиғалардың имитациялық үлгілерін компьютерлік модельдеу және тарихи-мәдени, өлкелік мекемелердің, ұйымдарға қатысты аспектілерін ақпараттық қолдау;\n8. Әлеуметтік-мәдени жобалар бойынша сараптамалық пікір қалыптастыру және тарихи байланыста талдау, әлеуметтік-экономикалық контексті ақпараттарды талдау және құрылымдаудың түрлі әдістерін қолдану;\n9. Білім берудің негізгі мақсаттарын табысты шешудің әдістемелік шарттарын анықтау, оқыту тұжырымдамасын әзірлеу және дайындау және нәтижеге жету бойынша топтың жұмысын ұйымдастыру;\n10. Мекемелер мен бірлестіктер қызметіне тарихи-мәдени және өлкетанушлық аспектілермен ақпараттық қамтамасыз етуді әзірлеу, аймақтың тарихи-мәдени және табиғи әлеуетін анықтауда қолданылатын тәсілдер, тарихи ескерткіштерді сақтау мен заңнамалық қорғау негізін білу;\n11. Мемлекеттік және жергілікті басқару органдарының шешімдер қабылдау үшін тарихи контексті ескере отырып, аналитикалық ақпаратты бағалау; ақпараттық-аналитикалық орталықтардың, қоғамдық және саяси ұйымдардың, бұқаралық ақпарат құралдарының тарихи және әлеуметтік-саяси аспектілерін дамыту; мәдени және білім беру жобаларын әзірлеу және енгізу;\n12. Әріптестермен және басқармамен кәсіби қарым-қатынас орнату; өздерінің кәсіби мақсаттарында әлеуметтану, экономика, психология бойынша сабақтас ғылымдар туралы мәліметтерді пайдалану; жаңа ақпараттық технологияларды меңгеру, стандартты емес жағдайларға бейімделу, командада жұмыс істеу."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1413",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

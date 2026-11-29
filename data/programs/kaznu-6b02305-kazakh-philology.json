@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b02305-kazakh-philology",
+  "university": "kaznu",
+  "code": "6B02305",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Kazakh Philology",
+    "ru": "Казахская филология",
+    "kk": "Қазақ филологиясы"
+  },
+  "faculty": {
+    "slug": "kaznu-philological",
+    "name": {
+      "en": "Philological",
+      "ru": "Филологический",
+      "kk": "Филология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1461",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1461",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1461",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The program is aimed to the formation of a philologist-researcher who owns the scientific and theoretical basis of Kazakh linguistics at the bachelor&#x27;s level, a clerk in the state language in state and public organisations, a proofreader, editor, copywriter, PR manager in the media, a specialist working in Internet communication centers and language learning centers.",
+      "ru": "Программа направлена на формирование филолога-исследователя, владеющего научно- теоретической базой Казахского языкознания на уровне бакалавра, делопроизводителя на государственном языке в государственных и общественных организациях, корректора, редактора, копирайтера, PR-менеджера в средствах массовой информации, специалиста работающего в центрах интернет коммуникаций и в центрах обучения языкам.",
+      "kk": "Бағдарлама бакалавр деңгейінде Қазақ тіл білімінің ғылыми-теориялық базасын меңгерген филолог-зерттеуші, мемлекеттік және қоғамдық ұйымдарда мемлекеттік тілде іс-жүргізуші, бұқаралық ақпарат құралдарында корректор, редактор, копирайтер, PR-менеджер, интернеттік коммуникация, тіл үйрету орталықтарында қызмет істейтін маман қалыптастыруға бағытталған."
+    },
+    "outcomes": {
+      "en": "1.Forms its own opinion about new directions, new scientific conclusions, and current problems of linguistics and literary studies.\n2.Distinguishes the formation and development of the Kazakh language, the connections between ancient and modern languages, the origin of words, grammatical and linguistic changes.\n3.Analyzes the phonetic and phonological patterns of the Kazakh language, the composition of words, features of word formation, transformations of sentence structure and logical and grammatical types of sentences in accordance with communicative requirements.\n4.Masters the basic units of the text, edits the text, distinguishes types of philological analysis.\n5.Conducts research on functional, communicative, pragmatic, cognitive features of the Kazakh national literary language.\n6.Evaluates discourse, media text from a linguopragmatic point of view.\n7.Develops modern innovative ideas, principles of interlanguage and intercultural communication.\n8.Can prepare scientific papers, textbooks, methodological guidelines, dictionaries in the field of linguistics and literary studies in scientific research, academic and educational institutions.\n9.Edits scientific, technical, socio-political, economic, fiction, materials in correspondence with foreign institutions and enterprises.\n10.Effectively uses methods and means of obtaining, storing, and processing information in the field of mass media.\n11.Is proficient in writing abstracts, philological explanations, analytical essays, review abstracts, scientific reports, educational and research projects, scientific reports, abstracts of articles, philological comments in government institutions and organizations.\n12.Can conduct a scientific examination of the stages of development, culture, language, social and interpersonal relations of the Kazakh society.",
+      "ru": "1.Формируется собственное мнение о новых направлениях, новых научных выводах, актуальных проблемах языкознания и литературоведения.\n2.Различает становление и развитие казахского языка, связи между древними и современными языками, происхождение слов, грамматические и лингвистические изменения.\n3.Анализирует фонетические и фонологические закономерности казахского языка, состав слов, особенности словообразования, преобразования структуры предложения и логико-грамматических типов предложения в соответствии с коммуникативными требованиями.\n4.Овладевает основными единицами текста, редактирует текст, различает виды филологического анализа.\n5.Проводит исследования функциональных, коммуникативных, прагматических, когнитивных особенностей казахского национального литературного языка.\n6.Оценивает дискурс, медиа-текст с лингвопрагматической точки зрения.\n7.Осваивает современные инновационные идеи, принципы межъязыкового и межкультурного общения.\n8.Готовить научные труды, учебники, методические указания, словари в области языкознания и литературоведения в научных исследованиях, академических институтах и учебных заведениях.\n9.Редактирует научную, техническую, социально-политическую, экономическую, художественную литературу, материалы в переписке с загранучреждениями и предприятиями\n10.Эффективно использует методы и средства получения, хранения, обработки информации в сфере СМИ.\n11.Владеет написанием рефератов, филологических пояснений, аналитических эссе, обзорно-рефератов, научных отчетов, учебно-исследовательских проектов, научных докладов, тезисов статей, филологических комментариев в государственных учреждениях и организациях.\n12.Проводит научную экспертизу этапов развития, культуры, языка, социальных и межличностных отношений Казахского общества.",
+      "kk": "1.Тіл білімі мен әдебиеттану саласындағы жаңа бағыттар, жаңа ғылыми тұжырымдар, өзекті мәселелері туралы өзіндік пікірі қалыптасады.\n2.Қазақ тілінің қалыптасуы мен дамуы, көне тілдер мен қазіргі тілдердің арасындағы байланыстар, сөздердің шығу тегі, грамматикалық және лингвистикалық өзгерістерді ажыратады.\n3.Қазақ тілінің фонетикалық және фонологиялық заңдылықтарын, сөз құрамын, сөзжасамдық ерекшеліктерін, сөйлемнің құрылымдық, логико-грамматикалық типтерінің коммуникативтік талаптар дәрежесіне сай түрленуін талдайды.\n4.Мәтіннің негізгі бірліктерін меңгеріп, мәтінді редакциялайды, филологиялық талдау түрлерін ажыратады.\n5.Қазақ ұлттық әдеби тілінің функционалдық, коммуникативтік, прагматикалық, когнитивтік ерекшеліктеріне зерттеу жүргізеді.\n6.Дискурсты, медиа-мәтінді лингвопрагматикалық тұрғыдан бағалайды.\n7.Қазіргі инновациялық идеяларды, тіларалық және мәдениетаралық қарым-қатынас қағидаларын меңгереді.\n8.Ғылыми зерттеу, академиялық институттарда және оқу орындарында тіл білімі саласы мен әдебиеттануға қатысты ғылыми еңбектер, оқулықтар, әдістемелік нұсқаулықтар, сөздіктер даярлай алады.\n9.Ғылыми, техникалық, әлеуметтік-саяси, экономикалық, көркем әдебиеттерді, шетелдік мекемелермен және кәсіпорындармен хат алмасудағы материалдарды редакциялайды.\n10.БАҚ саласында ақпарат алу, сақтау, өңдеу әдістері мен құралдарын тиімді пайдаланады.\n11.Мемлекеттік мекемелер мен ұйымдарда рефераттар, филологиялық түсіндірмелер, аналитикалық эссе, шолу-рефераттар, ғылыми есептер, оқу-зерттеу жобаларын, ғылыми баяндамалар, мақалалардың тезистерін, филологиялық пікірлер жазуды меңгереді.\n12.Қазақ қоғамы дамуының кезеңдері, мәдениеті, тілі, әлеуметтік және тұлғааралық қарым-қатынастары туралы ғылыми тұрғыдан сараптама жасай алады."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 80,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 80\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1461",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

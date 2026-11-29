@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b06301-information-security-systems",
+  "university": "kaznu",
+  "code": "6B06301",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Information Security Systems",
+    "ru": "Системы информационной безопасности",
+    "kk": "Ақпараттық қауіпсіздік жүйелері"
+  },
+  "faculty": {
+    "slug": "kaznu-information-technology-and-artificial-intelligence",
+    "name": {
+      "en": "Information Technology and Artificial Intelligence",
+      "ru": "Информационных технологий и искусственного интеллекта",
+      "kk": "Ақпараттық технологиялар және жасанды интеллект"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1724",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1724",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1724",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the educational program «6B06301 - Information Security Systems» is to train competitive specialists in the field of information security who are able to demonstrate advanced knowledge in the field of information technology security, computer and network security, security management, data security in information systems.",
+      "ru": "Целью образовательной программы «6B06301 - Системы информационной безопасности» является подготовка конкурентоспособных специалистов в области информационной безопасности, способных продемонстрировать передовые знания в области безопасности информационных технологий, обеспечении компьютерной и сетевой безопасности, управлении безопасностью, обеспечении безопасности данных в информационных системах.",
+      "kk": "«6B06301 - Ақпараттық қауіпсіздік жүйелері» білім беру бағдарламасының мақсаты ақпараттық технологиялар қауіпсіздігі, компьютерлік және желілік қауіпсіздікті қамтамасыз ету, қауіпсіздікті басқару, ақпараттық жүйелердегі деректердің қауіпсіздігін қамтамасыз ету саласындағы озық білімдерін көрсетуге қабілетті ақпараттық қауіпсіздік саласындағы бәсекеге қабілетті мамандарды даярлау болып табылады."
+    },
+    "outcomes": {
+      "en": "1.Use the provisions of security standards and their role in data and resource protection;\n2.Apply mathematical methods of coding, cryptography and cryptanalysis in data protection problems;\n3.Apply the basic provisions of normative legal acts in the field of information security;\n4.Use programming languages and tools to develop secure software and mobile applications;\n5.Use risk management principles to assess threats, vulnerabilities, countermeasures and impact on risks in information systems;\n6.Troubleshoot, maintain, and update enterprise-level information security systems;\n7.Continuously monitor the network and provide real-time security solutions;\n8.Plan, implement, and perform security audits of operating systems and applications;\n9.Plan incident response, disaster recovery, and business continuity as part of information security;\n10.Design components of information security systems;\n11.To evaluate the risk management policy information security and applications;\n12.To demonstrate knowledge of the basic laws of functioning and development of nature and society, the ability to adequately navigate in various socio-economic, socio-legal, ethical, political and emergency situations.",
+      "ru": "1.Использовать положения стандартов обеспечения безопасности и их роль в защите данных и ресурсов;\n2.Применять математические методы кодирования, криптографии и криптоанализа в задачах защиты данных;\n3.Применять основные положения нормативных правовых актов в области информационной безопасности;\n4.Использовать языки программирования и инструментарий для разработки безопасного программного обеспечения и мобильных приложений;\n5.Использовать принципы управления рисками для оценки угроз, уязвимостей, контрмер и воздействия на риски в информационных системах;\n6.Устранять неполадки, обслуживать и обновлять системы информационной безопасности на уровне предприятия;\n7.Осуществлять постоянный мониторинг сети и предоставлять решения безопасности в реальном времени;\n8.Планировать, внедрять и выполнять аудит безопасности операционных систем и приложений;\n9.Планировать реагирование на инциденты, аварийное восстановление и непрерывность бизнеса в рамках информационной безопасности;\n10.Проектировать компоненты систем защиты информации;\n11.Оценивать политики управления рисками безопасности информации и приложений;\n12.Продемонстрировать знание основных закономерностей функционирования и развития природы и общества, умение адекватно ориентироваться в различных социально-экономических, общественно-правовых, этических, политических и чрезвычайных ситуациях.",
+      "kk": "1.Қауіпсіздікті қамтамасыз ету стандарттарының ережелерін және олардың ақпараттар мен ресурстарды қорғаудағы рөлін пайдалану;\n2.Деректерді қорғау міндеттерінде кодтаудың, криптографияның және криптоанализдің математикалық әдістерін қолдану;\n3.Ақпараттық қауіпсіздік саласындағы нормативтік құқықтық актілердің негізгі ережелерін қолдану;\n4.Қауіпсіз бағдарламалық қамтамасыз ету мен мобильді қосымшаларды әзірлеу үшін программалау тілдері мен құралдарын пайдалану;\n5.Ақпараттық жүйелердегі қауіп-қатерлерді, осал тұстарын, қарсы өлшемдерді және тәуекелдерге әсер етуді бағалау үшін тәуекелдерді басқару принциптерін қолдану;\n6.Ақауларды жою, кәсіпорын деңгейінде ақпараттық қауіпсіздік жүйесіне қызмет көрсету және оларды жаңарту;\n7.Желінің тұрақты мониторингін жүзеге асыру және нақты уақытта қауіпсіздік шешімдерін ұсыну;\n8.Операциялық жүйелер мен қосымшалардың қауіпсіздік аудитін жоспарлау, енгізу және орындау;\n9.Ақпараттық қауіпсіздік шеңберінде оқиғаларға әрекет етуді, авариялық қалпына келтіруді және бизнестің үздіксіздігін жоспарлау;\n10.Ақпаратты қорғау жүйесінің компоненттерін жобалау;\n11.Ақпарат пен қосымшалардың қауіпсіздік тәуекелдерін басқару саясатын бағалау;\n12.Табиғат пен қоғамның дамуы мен дамуының негізгі заңдарын білу, әртүрлі әлеуметтік-экономикалық, әлеуметтік-құқықтық, этикалық, саяси және төтенше жағдайларда жан-жақты шараларды өткізу қабілетін көрсету."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 95,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 95\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1724",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

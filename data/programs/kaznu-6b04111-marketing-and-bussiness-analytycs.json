@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b04111-marketing-and-bussiness-analytycs",
+  "university": "kaznu",
+  "code": "6B04111",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Marketing and Bussiness Analytycs",
+    "ru": "Маркетинг и бизнес-аналитика",
+    "kk": "Маркетинг және бизнес-аналитика"
+  },
+  "faculty": {
+    "slug": "kaznu-high-school-of-economics-and-business",
+    "name": {
+      "en": "High School of Economics and Business",
+      "ru": "Высшая школа экономики и бизнеса",
+      "kk": "Экономика және бизнес жоғары мектебі"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/6994",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/6994",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/6994",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "The purpose of the \"Marketing and Bussiness Analytics\" EP (Educational Program) is to train highly qualified and competitive specialists with knowledge and practical skills in marketing, business analytics, and digital technologies, who are capable of analyzing data and market processes, developing and implementing marketing strategies, making sound managerial decisions, conducting scientific research, and effectively performing professional activities in organizations across various sectors of the economy",
+      "ru": "Цель ОП «Маркетинг и бизнес-аналитика» – подготовка высококвалифицированных и конкурентоспособных специалистов, обладающих знаниями и практическими навыками в области маркетинга, бизнес-аналитики и цифровых технологий, способных осуществлять анализ данных и рыночных процессов, разрабатывать и реализовывать маркетинговые стратегии, принимать обоснованные управленческие решения, проводить научные исследования и эффективно выполнять профессиональную деятельность в организациях различных сфер экономики.",
+      "kk": "«Маркетинг және бизнес-аналитика» ББ (Білім беру бағдарламасының) мақсаты – маркетинг, бизнес-аналитика және цифрлық технологиялар саласында білімі мен практикалық дағдылары бар, деректер мен нарықтық процестерді талдауға, маркетингтік стратегияларды әзірлеуге және іске асыруға, негізделген басқарушылық шешімдер қабылдауға, ғылыми зерттеулер жүргізуге және экономиканың әртүрлі салаларындағы ұйымдарда кәсіби қызметті тиімді жүзеге асыруға қабілетті жоғары білікті әрі бәсекеге қабілетті мамандарды даярлау."
+    },
+    "outcomes": {
+      "en": "1.Applying the basic concepts, principles, and approaches of the humanities and social sciences in solving educational and professional tasks, considering legal, ethical, cultural, social, and environmental aspects\n2.Applying the basic concepts, principles, and methods of economic and managerial disciplines to analyze economic processes, solve professional tasks, and make informed managerial decisions, considering financial, quantitative, organizational, and regulatory aspects.\n3.Applying e-commerce analytics and digital marketing tools to analyze consumer behavior, evaluate the effectiveness of marketing programs, and develop digital solutions that facilitate informed marketing decisions and strategies in a competitive environment.\n4.Developing strategies for digital marketing communications and advertising campaigns using Digital and AI marketing tools to effectively engage with the target audience\n5.Apply the main tools for the implementation of the international marketing mix using positioning and brand management methods\n6.Modeling and optimizing marketing processes in the development, promotion, and commercialization of products and services using analytical tools and AI marketing technologies.\n7.Analyzing customer data using marketing and CRM analytics tools to identify target audience needs and preferences, segment customers, and justify marketing decisions\n8.Plan to increase the consumer&#x27;s susceptibility to information through positive emotions with the help of new event technologies\n9.Assessing marketing risks and developing promotional programs using neuromarketing tools to enhance interaction effectiveness with the target audience\n10.Conducting an economic evaluation of marketing decisions, investment, and innovative marketing projects, accounting for product quality management and the identification, assessment, and mitigation of marketing risks.\n11.Applying digital technologies, trade marketing tools, and marketing metrics to monitor performance and evaluate the viability of marketing decisions.\n12.To analyze the interrelations between the functional strategies of an organization using business analytics methods and digital business technologies to justify and develop effective marketing decisions",
+      "ru": "1.Применять основные понятия, принципы и подходы гуманитарных, социальных направлений при решении учебных и профессиональных задач с учетом правовых, этических, культурных, социальных и экологических аспектов\n2.Применять основные понятия, принципы и методы экономических и управленческих дисциплин для анализа экономических процессов, решения профессиональных задач и принятия обоснованных управленческих решений с учетом финансовых, количественных, организационных и нормативных аспектов\n3.Применять инструменты e-commerce-аналитики и digital-маркетинга для анализа поведения потребителей, оценки эффективности маркетинговых программ и разработки цифровых решений, способствующих принятию обоснованных маркетинговых решений и стратегий в условиях конкурентной борьбы\n4.Разрабатывать стратегии цифровых маркетинговых коммуникаций и рекламных кампаний с применением инструментов Digital- и AI-маркетинга для эффективного взаимодействия с целевой аудиторией\n5.Применять основные инструменты реализации комплекса международного маркетинга с использованием методов позиционирования и управления брендами\n6.Моделировать и совершенствовать маркетинговые процессы в области разработки, продвижения и реализации продуктов и услуг с использованием аналитических инструментов и технологий AI-маркетинга\n7.Анализировать клиентские данные с применением инструментов маркетинговой и CRM-аналитики для выявления потребностей и предпочтений целевой аудитории, сегментации клиентов и обоснования маркетинговых решений\n8.Планировать повышение восприимчивости потребителя к информации через положительные эмоции с помощью новых ивент-технологий\n9.Оценивать маркетинговые риски и разрабатывать программы продвижения с применением инструментов нейромаркетинга для повышения эффективности взаимодействия с целевой аудиторией\n10.Осуществлять экономическую оценку маркетинговых решений, инвестиционных и инновационных маркетинговых проектов с учетом управления качеством продукта и идентификации, оценки и минимизации маркетинговых рисков\n11.Применять цифровые технологии, инструменты трейд-маркетинга и маркетинговые метрики для мониторинга эффективности и оценки целесообразности маркетинговых решений\n12.Анализировать взаимосвязи между функциональными стратегиями организации с применением методов бизнес-аналитики и цифровых бизнес-технологий для обоснования и разработки эффективных маркетинговых решений",
+      "kk": "1.Құқықтық, әдептік (этикалық), мәдени, әлеуметтік және экологиялық аспектілерді ескере отырып, оқу және кәсіби міндеттерді шешуде гуманитарлық, әлеуметтік бағыттардың негізгі ұғымдарын, ұстанымдары мен тәсілдерін қолдану.\n2.Қаржылық, сандық, ұйымдастырушылық және нормативтік аспектілерді ескере отырып, экономикалық процестерді талдау, кәсіби міндеттерді шешу және негізделген басқарушылық шешімдер қабылдау үшін экономикалық және басқарушылық пәндердің негізгі ұғымдарын, ұстанымдары мен әдістерін қолдану\n3.Бәсекелестік күрес жағдайында негізделген маркетингтік шешімдер мен стратегияларды қабылдауға ықпал ететін цифрлық шешімдерді әзірлеу, маркетингтік бағдарламалардың тиімділігін бағалау және тұтынушылар мінез-құлқын талдау үшін e-commerce-аналитика мен digital-маркетинг құралдарын қолдану.\n4.Мақсатты аудиториямен тиімді өзара әрекеттесу үшін Digital- және AI-маркетинг құралдарын қолдана отырып, цифрлық маркетингтік коммуникациялар мен жарнамалық науқандардың стратегияларын әзірлеу\n5.Позициялау және брендті басқару әдістерін пайдалана отырып, халықаралық маркетинг кешенін енгізудің негізгі құралдарын қолдану\n6.Аналитикалық құралдар мен AI-маркетинг технологияларын пайдалана отырып, өнімдер мен қызметтерді әзірлеу, жылжыту және өткізу саласындағы маркетингтік процестерді үлгілеу (модельдеу) және жетілдіру\n7.Мақсатты аудиторияның қажеттіліктері мен қалауларын анықтау, клиенттерді сегменттеу және маркетингтік шешімдерді негіздеу үшін маркетингтік және CRM-аналитика құралдарын қолдана отырып, клиенттік деректерді талдау\n8.Жаңа іс-шаралар технологияларының көмегімен оң эмоциялар арқылы тұтынушының ақпаратқа бейімділігін арттыру\n9.Мақсатты аудиториямен өзара әрекеттесу тиімділігін арттыру үшін нейромаркетинг құралдарын қолдана отырып, маркетингтік тәуекелдерді бағалау және жылжыту бағдарламаларын әзірлеу\n10.Өнім сапасын басқаруды, сондай-ақ маркетингтік тәуекелдерді сәйкестендіруді (анықтауды), бағалауды және азайтуды ескере отырып, маркетингтік шешімдерге, инвестициялық және инновациялық маркетингтік жобаларға экономикалық бағалау жүргізу\n11.Маркетингтік шешімдердің мақсатқа сәйкестігін бағалау және тиімділігіне мониторинг жүргізу үшін цифрлық технологияларды, трейд-маркетинг құралдары мен маркетингтік метрикаларды қолдану.\n12.Тиімді маркетингтік шешімдерді негіздеу және әзірлеу мақсатында бизнес-аналитика мен цифрлық бизнес-технологиялар әдістерін қолдана отырып, ұйымның функционалдық стратегиялары арасындағы өзара байланыстарды талдау"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/6994",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05107-microbiology",
+  "university": "kaznu",
+  "code": "6B05107",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Microbiology",
+    "ru": "Микробиология",
+    "kk": "Микробиология"
+  },
+  "faculty": {
+    "slug": "kaznu-biology-and-biotechnology",
+    "name": {
+      "en": "Biology and Biotechnology",
+      "ru": "Биологии и биотехнологии",
+      "kk": "Биология және биотехнология"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1453",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/1453",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/1453",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "High-quality training of microbiology specialists for laboratories of food and pharmaceutical industries, bacteriological laboratories of medical organizations and laboratories whose activities are related to sanitary and microbiological research.",
+      "ru": "Качественная подготовка специалистов микробиологов для лабораторий предприятий пищевой и фармацевтической промышленности, бактериологических лабораторий медицинских организаций и лабораторий, деятельность которых связана с санитарно-микробиологическими исследованиями.",
+      "kk": "Тамақ және фармацевтикалық өнеркәсіп зертханалары, медициналық ұйымдардың бактериологиялық зертханалары және қызметі санитарлық микробиологиялық зерттеулермен байланысты зертханалар үшін микробиологтарды сапалы дайындау."
+    },
+    "outcomes": {
+      "en": "1. To conduct a comparative analysis of the principles of systematics and nomenclature of pro- and eukaryotic microbes, their cellular organization, biophysical and biochemical processes occurring in a microbial cell, the structure and properties of viruses, their genetic characteristics;\n2. Apply knowledge of the morphological, physiological and biochemical features of the functioning of microbio-objects in laboratory and industrial conditions;\n3. To analyze the principles and methods of monitoring environmental objects, the possibility of the existence of prokaryotes in different conditions and their global ecological role;\n4. To have the skills to work with live cultures of microbes, microscopic preparations, nutrient media, laboratory microbiological equipment;\n5. Compare adequate methods for determining the antimicrobial activity of medical immunobiological and anti-infective drugs;\n6. Interpret the fundamentals of philosophical knowledge, the main stages and patterns of historical development in order to understand the social significance of one&#x27;s activities;\n7. To possess the methods of bacteriological and sanitary-microbiological research, the theoretical foundations of chemotherapy, immunology and vaccinal prevention of infectious diseases of humans and animals;\n8. Differentiate pathogenic, opportunistic and sanitary-indicative microorganisms, causative agents of food toxic infections by their biological properties and impact on human health, epidemiological safety of the environment and food products;\n9. Model biological processes and interpret the results obtained during microbiological, molecular biological and immunological studies of biological fluids, virus-containing materials and pure microbial cultures;\n10.Demonstrate knowledge of how microbes interact with each other in nature and in the food production process in order to comply with the requirements of the Hazard Analysis and Critical Control Point (HACCP) system;\n11. Analyse the principles of microorganism distribution in nature, their role in the transformation of substances, the effects of environmental factors on prokaryotic cells, and the characteristics of soil, water and air microflora;\n12. Use the basic laws of natural sciences in professional activities, apply methods of mathematical analysis and modeling, theoretical and experimental research.",
+      "ru": "1. Проводить сравнительный анализ принципов систематики и номенклатуры про- и эукариотных микробов, их клеточной организации, биофизических и биохимических процессов, протекающих в микробной клетке, строения и свойств вирусов, их генетических особенностей;\n2. Применять знания о морфологических, физиологических и биохимических особенностях функционирования микробиообъектов в лабораторных и промышленных условиях;\n3. Анализировать принципы и способы микробиологического мониторинга объектов окружающей среды, возможности существования прокариот в разных условиях и их глобальную экологическую роль;\n4. Владеть навыками работы с живыми культурами микробов, микроскопическими препаратами, питательными средами, лабораторным микробиологическим оборудованием;\n5. Сравнивать адекватные способы определения антимикробной активности медицинских иммунобиологических и противоинфекционных препаратов;\n6. Интерпретировать основы философских знаний, главные этапы и закономерности исторического развития для осознания социальной значимости своей деятельности;\n7. Владеть методами бактериологического и санитарно-микробиологического исследования, теоретическими основами химиотерапии, иммунологии и вакцинопрофилактики инфекционных заболеваний человека и животных;\n8. Дифференцировать патогенные, условно-патогенные и санитарно-показательные микроорганизмы, возбудители пищевых токсикоинфекций по их биологическим свойствам и влиянию на здоровье человека, эпидемическую безопасность окружающей среды и пищевых продуктов;\n9. Моделировать биологические процессы и интерпретировать полученные результаты при проведении микробиологических, молекулярно-биологических и иммунологических исследований биологических жидкостей, вирус-содержащих материалов и чистых культур микробов;\n10. Демонстрировать знания взаимодействия микробов друг с другом в природе и в процессе производства пищевых продуктов с целью выполнения требований системы анализа, оценки и управления опасными факторами (система ХАССП);\n11. Анализировать принципы распространения микроорганизмов в природе, их роли в превращении веществ, действия факторов внешней среды на прокариотические клетки, характеристики микрофлоры почвы, воды и воздуха;\n12. Использовать основные законы естественнонаучных дисциплин в профессиональной деятельности, применять методы математического анализа и моделирования, теоретического и экспериментального исследования;",
+      "kk": "1. Про- және эукариотты микробтардың, олардың жасушалық ұйымдарының, микробтық жасушалардағы биофизикалық және биохимиялық үдерістердің, жүйенің вирустың құрылымы мен қасиеттерінің, олардың гендік сипаттамаларының жүйелілігін және номенклатурасын салыстырмалы талдау жүргізу;\n2. Лабораториялық және өндірістік жағдайларда микробиоидтардың жұмыс істеуінің морфологиялық, физиологиялық және биохимиялық ерекшеліктерін білу;\n3. Экологиялық объектілерді бақылаудың принциптері мен әдістерін, әртүрлі жағдайларда прокариоттардың болу мүмкіндігін және олардың жаһандық экологиялық рөлін талдау;\n4. Микробтардың, микроскопиялық препараттардың, қоректік заттардың, зертханалық микробиологиялық құралдардың дақылдармен жұмыс істеу дағдысын меңгеру;\n5. Медициналық иммунобиологиялық және антибактериалды препараттардың микробқа қарсы белсенділігін анықтаудың жеткілікті әдістерін салыстыру;\n6. Өз қызметінің әлеуметтік маңыздылығын түсіну үшін философиялық білімнің негіздерін, тарихи дамудың негізгі кезеңдері мен заңдылықтарын түсіндіру;\n7. Адамдар мен жануарлардың бактериологиялық және санитарлық-микробиологиялық зерттеу әдістерін, химиотерапияның теориялық негіздерін, иммунологиясын және вакцинаның алдын-алуын меңгеру;\n8. Патогенді, шартты және санитарлық-индикативтік микроорганизмдерді, тағамдық токсикалық инфекциялардың қоздырғыштарын олардың биологиялық қасиеттері мен адам денсаулығына әсері, қоршаған ортаның және тамақ өнімдерінің эпидемиологиялық қауіпсіздігі бойынша ажырату;\n9. Биологиялық процестерді модельдеу және биологиялық сұйықтықтарды, құрамында вирусы бар материалдарды және таза микробтық дақылдарды микробиологиялық, молекулалық биологиялық және иммунологиялық зерттеулер кезінде алынған нәтижелерді интерпретациялау;\n10. Қауіпті талдау, бағалау және бақылау нүктесі (HACCP) жүйесінің талаптарын қанағаттандыру үшін табиғатта және тамақ өнімдерін өндіру кезінде микробтардың бір-бірімен әрекеттесуі туралы білімдерін көрсету;\n11. Микроорганизмдердің табиғатта таралу принциптерін, олардың заттардың өзгеруіндегі рөлін, қоршаған орта факторларының прокариот жасушаларына әсерін, топырақ, су, ауа микрофлорасының ерекшеліктерін талдау;\n12. Жаратылыстану ғылымдарының негізгі заңдылықтарын кәсіби қызметте пайдалану, математикалық талдау және модельдеу әдістерін, теориялық және эксперименттік зерттеулерді қолдану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/1453",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

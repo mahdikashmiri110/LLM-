@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b05315-nuclear-physics",
+  "university": "kaznu",
+  "code": "6B05315",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Nuclear Physics",
+    "ru": "Ядерная физика",
+    "kk": "Ядролық физика"
+  },
+  "faculty": {
+    "slug": "kaznu-of-physics-and-technology",
+    "name": {
+      "en": "of Physics and Technology",
+      "ru": "Физико-технический",
+      "kk": "Физика-техникалық"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2654",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2654",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2654",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Training highly qualified specialists in the field of nuclear and particle physics, proficient in dosimetric and radiometric control methods to ensure radiation safety during radiation-hazardous operations, capable of handling nuclear technologies safely, and equipped with the necessary skills to solve scientific and technological problems.",
+      "ru": "Подготовка высококвалифицированных специалистов в области физики атомного ядра и элементарных частиц, владеющих методами дозиметрического и радиометрического контроля для обеспечения радиационной безопасности при проведении радиационно-опасных работ, способных обеспечить безопасное обращение с ядерными технологиями и обладающих необходимыми навыками для решения научных и технологических задач.",
+      "kk": "Ядролық технологиялармен қауіпсіз жұмыс істеуді қамтамасыз етуге қабілетті, ғылыми және технологиялық міндеттерді шешу үшін қажетті дағдыларға ие радиациялық қауіпті жұмыстарды жүргізу кезінде радиациялық қауіпсіздікті қамтамасыз ету үшін дозиметриялық және радиометриялық бақылау әдістерін меңгерген атом ядросы және элементар бөлшектер физикасы саласында жоғары білікті мамандарды даярлау."
+    },
+    "outcomes": {
+      "en": "ON1 Apply fundamental theoretical knowledge of general, theoretical, and nuclear physics to solve professional tasks, including explaining the physical principles of radioactivity, nuclear reactions, and the interaction of radiation with matter.\nON2 Apply ionizing radiation measurement methods, including selection and use of dosimetric equipment, in accordance with radiation safety requirements.\nON3 Analyze the radiation situation at nuclear facilities using spectrometric, dosimetric and radiochemical methods, as well as statistical processing and metrological control of ionizing radiation measurement results.\nON4 Participate in the development of a radiation monitoring and monitoring program at enterprises and organizations working with sources of ionizing radiation.\nON5 Apply legislative, sanitary and environmental standards in the field of radiation safety and radiation monitoring in professional activities.\nON6 Justify the methods of protection against ionizing radiation, including the calculation of the optimal thickness of protective materials, shielding and organization of controlled areas.\nON7 Apply mathematical and chemical laws to calculate, process, and analyze the results of experimental and theoretical studies of physico-technical processes.\nON8 Apply interdisciplinary knowledge in philosophy, law, ecology, inclusion, entrepreneurship, scientific research and financial literacy to solve pressing social and professional problems.\nON9 Apply methods for monitoring, measuring and recording reactor operating parameters using appropriate instrumentation and software.\nON10 Work as part of an interdisciplinary team when performing work on radiation monitoring, rehabilitation and decontamination of radiation-contaminated areas, maintenance of equipment with ionizing radiation sources.\nON11 Use information and communication technologies, numerical methods, artificial intelligence tools, and specialized software and mathematical applications in professional activities to analyze and numerically solve physical problems, employing computer systems for data collection, storage, processing, and modeling.",
+      "ru": "ON1 Использовать базовые теоретические знания фундаментальных разделов общей, теоретической и ядерной физики для решения профессиональных задач, включая объяснение физических основ радиоактивности, ядерных реакций и взаимодействия излучений с веществом.\nON2 Применять методы измерения ионизирующего излучения, включая выбор и использование дозиметрической аппаратуры, в соответствии с требованиями радиационной безопасности.\nON3 Анализировать радиационную обстановку на ядерно-технических объектах с использованием спектрометрических, дозиметрических и радиохимических методов, а также статистической обработки и метрологического контроля результатов измерений ионизирующего излучения.\nON4 Участвовать в разработке программы радиационного контроля и мониторинга на предприятиях и в организациях, работающих с источниками ионизирующего излучения.\nON5 Применять законодательные, санитарные и экологические нормы в области радиационной безопасности и радиационного контроля в профессиональной деятельности.\nON6 Обосновывать методы защиты от ионизирующего излучения, включая расчет оптимальной толщины защитных материалов, экранирование и организацию контролируемых зон.\nON7 Использовать математические и химические законы для расчёта, обработки и анализа результатов экспериментальных и теоретических исследований физико-технических процессов.\nON8 Применять междисциплинарные знания в области философии, права, экологии, инклюзии, предпринимательства, научных исследований и финансовой грамотности для решения актуальных социальных и профессиональных задач.\nON9 Применять методы контроля, измерения и регистрации параметров работы реактора с использованием соответствующего контрольно-измерительного оборудования и программного обеспечения.\nON10 Работать в составе междисциплинарной команды при выполнении работ по радиационному мониторингу, реабилитации и дезактивации радиационно загрязнённых территорий, техническому обслуживанию оборудования с ИИИ.\nON11 Использовать информационно-коммуникационные технологии, численные методы, средства искусственного интеллекта и специализированное программно-математическое обеспечение в профессиональной деятельности для анализа и численного решения физических задач с применением компьютерных систем для сбора, хранения, обработки данных и моделирования.",
+      "kk": "ON1 Кәсіби мәселелерді шешу үшін жалпы, теориялық және ядролық физиканың іргелі бөлімдері бойынша негізгі теориялық білімді пайдалану, соның ішінде радиоактивтіліктің физикалық негіздерін, ядролық реакцияларды және сәулеленудің затпен әрекеттесуін түсіндіру.\nON2 Радиациялық қауіпсіздік талаптарына сәйкес дозиметрлік аппаратураны таңдау мен пайдалануды қоса алғанда, иондаушы сәулеленуді өлшеу әдістерін қолдану.\nON3 Спектрометриялық, дозиметриялық және радиохимиялық әдістерді, сондай-ақ иондаушы сәулеленуді өлшеу нәтижелерін статистикалық өңдеу мен метрологиялық бақылауды пайдалана отырып, ядролық-техникалық объектілердегі радиациялық жағдайды талдау.\nON4 Иондаушы сәулелену көздерімен жұмыс істейтін кәсіпорындар мен ұйымдарда радиациялық бақылау және мониторинг бағдарламасын әзірлеуге қатысу.\nON5 Кәсіби қызметте радиациялық қауіпсіздік және радиациялық бақылау саласындағы заңнамалық, санитарлық және экологиялық нормаларды қолдану.\nON6 Иондаушы сәулеленуден қорғау әдістерін негіздеу, олардың ішіне қорғау материалдардың тиімді қалындығын есептеу, сәулелердің экрандау мен бақыланатын аумақтардың ұйымдастыруы кіреді.\nON7 Физика-техникалық процестердің эксперименттік және теориялық зерттеулерінің нәтижелерін есептеу, өңдеу және талдау үшін математикалық және химиялық заңдарды қолдану.\nON8 Өзекті әлеуметтік және кәсіби міндеттерді шешу үшін философия, құқық, экология, инклюзия, кәсіпкерлік, ғылыми зерттеулер және қаржылық сауаттылық саласындағы пәнаралық білімді қолдану.\nON9 Тиісті бақылау-өлшеу жабдығы мен бағдарламалық қамтамасыз етуді пайдалана отырып, реактор жұмысының параметрлерін бақылау, өлшеу және тіркеу әдістерін қолдану.\nON10 Пәнаралық команда құрамында радиациялық мониторинг, радиациямен ластанған аумақтарды оңалту мен дезактивациялау, иондаушы сәулелену көздері бар жабдықтарға технологиялық қызмет көрсету жұмыстарын орындау.\nON11 Деректерді жинау, сақтау, өңдеу және модельдеу үшін компьютерлік жүйелерді қолдана отырып, физикалық есептерді талдау және сандық шешу үшін кәсіби қызметте ақпараттық-коммуникациялық технологияларды, сандық әдістерді, жасанды интеллект құралдарын және мамандандырылған бағдарламалық-математикалық қамтамасыз етуді қолдану."
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2654",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

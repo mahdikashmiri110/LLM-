@@ -1,0 +1,70 @@
+{
+  "slug": "kaznu-6b11401-social-work",
+  "university": "kaznu",
+  "code": "6B11401",
+  "degreeLevel": "bachelor",
+  "name": {
+    "en": "Social Work",
+    "ru": "Социальная работа",
+    "kk": "Әлеуметтік жұмыс"
+  },
+  "faculty": {
+    "slug": "kaznu-philosophy-and-political-science",
+    "name": {
+      "en": "Philosophy and Political Science",
+      "ru": "Философии и политологии",
+      "kk": "Философия және саясаттану"
+    }
+  },
+  "iscedField": null,
+  "instructionLanguages": [],
+  "durationYears": null,
+  "credits": null,
+  "isDemo": false,
+  "sources": [
+    {
+      "url": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2053",
+      "language": "en",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/ru/education_programs/bachelor/speciality/2053",
+      "language": "ru",
+      "collectedAt": "2026-11-29"
+    },
+    {
+      "url": "https://welcome.kaznu.kz/kz/education_programs/bachelor/speciality/2053",
+      "language": "kk",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "sections": {
+    "overview": {
+      "en": "Providing high-quality training of qualified social work professionals who provide social assistance to various categories of clients in difficult life situations, organizing and coordinating social work with individuals and groups in need of special assistance; conducting analytical and research activities; involved in organizational and management activities in the system of social institutions",
+      "ru": "Обеспечение качественной подготовки квалифицированных специалистов по социальной работе, оказывающих социальную помощь различным категориям клиентов, находящихся в трудной жизненной ситуации, организующего и координирующего социальную работу с лицами и группами, нуждающимися в особой помощи; проводящих аналитико-исследовательскую деятельность; участвующих в организационно-управленческой деятельности в системе социальных учреждений",
+      "kk": "Өмірлік қиын жағдайда жүрген, ерекше көмекке мұқтаж тұлғалармен және топтармен әлеуметтік жұмысты ұйымдастыратын және үйлестіретін, талдау-зерттеу қызметін жүргізетін, әлеуметтік мекемелер жүйесінде ұйымдастыру-басқару қызметіне қатысатын клиенттердің түрлі санаттарына әлеуметтік көмек көрсететін әлеуметтік жұмыс бойынша білікті мамандарды сапалы даярлауды қамтамасыз ету"
+    },
+    "outcomes": {
+      "en": "1.Demonstrate the ability to distinguish and explain the basic concepts, theories, functions and mechanisms of social work, their use in interacting with people in difficult life situations\n2.To determine the strategy of self-development, social information management based on various models of scientific knowledge, the teachings of al-Farabi, the formation of an anti-corruption culture, entrepreneurship skills, environmental management, ensuring the safety of human life, research methods, the basics of financial literacy\n3.Apply basic methods and technologies of social work in various professional situations\n4.Evaluate from the point of view of professional ethics the specifics of a particular case when working with a client, the research data of the problem, taking into account the sociological, psychological, economic, legal components\n5.To carry out mediation, socio-preventive, consulting and socio-psychological activities on the problems of socialization and rehabilitation of persons in difficult life situations\n6.Coordinate the actions of specialists and services in order to solve the psychological, interpersonal, social problems of the client and his environment\n7.Expand the client&#x27;s ability to independently provide for their basic life needs by mobilizing their own strength, physical, mental and social resources\n8.To monitor the provision of special social services, assessment and quality control of the provision of social services, social security and social assistance measures based on the achievements of modern qualimetry and standardization\n9.Develop programs of social interaction with the client through the possibilities of social advertising and other means of influencing the client\n10.Participate in social projects using methods of forecasting, designing and modeling processes and phenomena in the field of social work, expert evaluation of social projects\n11.Analyze and maintain the necessary documentation and document management in the departments of organizations implementing social protection measures for citizens\n12.To show the ability to independently choose methods and means for the implementation of social tasks",
+      "ru": "1.Проявлять способность в различии и объяснении основных понятий, теорий, функций и механизмов социальной работы, их использовании при взаимодействии с людьми, попавшими в трудную жизненную ситуацию\n2.Определять стратегию саморазвития, управления социальной информацией на основе различных моделей научного познания, учения аль-Фараби, формирования антикоррупционной культуры, навыков предпринимательства, рационального природопользования, обеспечения безопасности жизнедеятельности человека, методов научных исследований, основ финансовой грамотности\n3.Применять базовые методы и технологии социальной работы, в различных профессиональных ситуациях\n4.Оценивать с точки зрения профессиональной этики особенности конкретного случая при работе с клиентом, данные исследований проблемы, учитывая социологическую, психологическую, экономическую, правовую составляющие\n5.Осуществлять посредническую, социально-профилактическую, консультационную и социально-психологическую деятельность по проблемам социализации и реабилитации лиц, попавших в трудную жизненную ситуацию\n6.Координировать действия специалистов и служб с целью решения психологических, межличностных, социальных проблем клиента, его окружения\n7.Расширять возможности клиента по самостоятельному обеспечению своих основных жизненных потребностей, путем мобилизации собственных сил, физических, психических и социальных ресурсов\n8.Проводить мониторинг по оказанию специальных социальных услуг, осуществления оценки и контроля качества оказания социальных услуг, социального обеспечения и мер социальной помощи на основе достижений современной квалиметрии и стандартизации\n9.Разрабатывать программы социального взаимодействия с клиентом через возможности социальной рекламы и других средств воздействия на клиента\n10.Участвовать в социальных проектах, используя методики прогнозирования, проектирования и моделирования процессов и явлений в области социальной работы, экспертной оценке социальных проектов\n11.Анализировать и вести необходимую документацию и организацию документооборота в подразделениях организаций, реализующих меры социальной защиты граждан\n12.Проявлять способность самостоятельно выбирать методы и средства по реализации социальных задач",
+      "kk": "1.Әлеуметтік жұмыстың негізгі ұғымдарын, теорияларын, функциялары мен тетіктерін ажырату мен түсіндіруде, оларды өмірлік қиын жағдайға тап болған адамдармен өзара іс-қимыл кезінде пайдалануда қабілеттілік көрсетуге\n2.Ғылыми танымның, әл-Фараби оқуының, сыбайлас жемқорлыққа қарсы мәдениетті, кәсіпкерлік дағдыларын қалыптастырудың, табиғатты ұтымды пайдаланудың, адам тіршілігінің қауіпсіздігін қамтамасыз етудің, ғылыми зерттеулер әдістерінің, қаржылық сауаттылық негіздерінің әртүрлі модельдері негізінде өзін-өзі дамыту, әлеуметтік ақпаратты басқару стратегиясын айқындауға\n3.Әртүрлі кәсіби жағдайларда әлеуметтік жұмыстың базалық әдістері мен технологияларын қолдануға\n4.Клиенттермен жұмыс істеу кезінде нақты жағдайдың ерекшеліктерін, зерттеу деректерін, әлеуметтік, психологиялық, экономикалық, құқықтық құрамдас бөліктерін ескере отырып, кәсіби этика тұрғысынан бағалауға\n5.Өмірлік қиын жағдайға тап болған адамдарды әлеуметтендіру және оңалту мәселелері бойынша делдалдық, әлеуметтік-профилактикалық, консультациялық және әлеуметтік-психологиялық қызметті жүзеге асыруға\n6.Клиенттің, оның ортасының психологиялық, тұлғааралық, әлеуметтік мәселелерін шешу мақсатында мамандар мен қызметтердің іс-әрекеттерін үйлестіруге\n7.Клиенттің өз күштерін, физикалық, психикалық және әлеуметтік ресурстарын жұмылдыру арқылы өзінің негізгі өмірлік қажеттіліктерін өз бетінше қамтамасыз ету мүмкіндіктерін кеңейтуге\n8.Арнаулы әлеуметтік қызметтер көрсету, әлеуметтік қызметтер көрсету сапасын бағалау мен бақылауды, әлеуметтік қамсыздандыруды және қазіргі заманғы квалиметрия мен стандарттау жетістіктері негізінде әлеуметтік көмек шараларын жүзеге асыру бойынша мониторинг жүргізуге\n9.Әлеуметтік жарнама және клиентке әсер етудің басқа құралдары арқылы клиентпен әлеуметтік өзара әрекеттесу бағдарламаларын әзірлеуге\n10.Әлеуметтік жұмыс саласындағы процестер мен құбылыстарды болжау, жобалау және модельдеу, әлеуметтік жобаларды сараптамалық бағалау әдістемелерін пайдалана отырып, әлеуметтік жобаларға қатысуға\n11.Азаматтарды әлеуметтік қорғау шараларын іске асыратын ұйымдардың бөлімшелерінде қажетті құжаттаманы және құжат айналымын ұйымдастыруды талдау және жүргізуге\n12.Әлеуметтік міндеттерді жүзеге асырудың әдістері мен құралдарын өз бетінше таңдау қабілетін көрсетуге қабілетті болады"
+    }
+  },
+  "admission": [
+    {
+      "year": 2026,
+      "exam": "UNT",
+      "track": "paid",
+      "subjectCombinations": [],
+      "minTotalScore": 70,
+      "minSubjectScores": null,
+      "notes": "Page titled \"Admissions 2026\" shows \"Passing score (paid education): 70\". The page lists a UNT certificate among the admission documents but does not name the exam next to the score, and publishes neither the grant score nor the required UNT subjects.",
+      "sourceUrl": "https://welcome.kaznu.kz/en/education_programs/bachelor/speciality/2053",
+      "collectedAt": "2026-11-29"
+    }
+  ],
+  "courses": [],
+  "careers": [],
+  "skills": [],
+  "faq": []
+}

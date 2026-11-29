@@ -54,8 +54,10 @@ Each program page (`welcome.kaznu.kz/{en,ru,kz}/education_programs/bachelor/spec
 9. Tuition fees (not shown on the pages read).
 
 ## Coverage
-10. Only **20 of 146** bachelor's programs are in `data/programs/`. Add more by extending `PROGRAM_IDS` in `sources/kaznu/collect.mjs`, or by writing files by hand.
+10. Only **53 of 146** bachelor's programs are in `data/programs/` (33 added 2026-11-29). Add more by extending `PROGRAM_IDS` in `sources/kaznu/collect.mjs`, or by writing files by hand.
 11. The official list has two entries with the same code (6B07111 "Space Engineering and Technologies", IDs 1700 and 2025), and two Biology and two Public Health programs with different codes. Ask which entries are current before adding them.
+
+12. **Foreign Philology (Chinese language), 6B02314:** the official page has no "About the program" or "Graduate model" text in any language (only contacts and the document list, checked 2026-11-29). The program is stored with its name, code, faculty and score, but it can't be matched on interests until a description is added.
 
 ## Site notes
 - `welcome.kaznu.kz/robots.txt` redirects in a loop, so the site publishes no crawling rules. `www.kaznu.kz` had an expired TLS certificate on 2026-11-07.
